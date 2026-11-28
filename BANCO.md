@@ -2,15 +2,15 @@
 
 Checks [its website](https://bancocasino.sk/ba/en) together with King's, about every 10 minutes. All times are **Czech time** (same as Poland and Slovakia). Back to [King's](README.md).
 
-**Last check:** 2026-11-28 21:30 — ✅ OK  
-**Checks so far:** 6636 successful out of 7184 (since 2026-10-10)
+**Last check:** 2026-11-28 21:40 — ✅ OK  
+**Checks so far:** 6637 successful out of 7185 (since 2026-10-10)
 
-## Tables running at 2026-11-28 21:30
+## Tables running at 2026-11-28 21:40
 
 No tables were running.
 
-*The whole list (Banco also shows its Košice casino; the numbers above are Bratislava only):* Košice: NLH €1/3 8 players (buy-in €100)  
-**Tournaments running:** Saturday Ladies Night: 44/71 players, level 7, blinds 500/1000, buy-in €30, €3000 GTD
+*The whole list (Banco also shows its Košice casino; the numbers above are Bratislava only):* Košice: NLH €1/3 6 players (buy-in €100), NLH €1/3 0 players (buy-in €100), NLH €1/3 5 players (buy-in €100)  
+**Tournaments running:** Saturday Ladies Night: 44/73 players, level 7, blinds 500/1000, buy-in €30, €3000 GTD
 
 **Note:** Since 13 Oct the tracker reads Banco's cash list and its live tournaments straight from where its page gets them; before that, its page's scripts didn't run in the tracker's browser, so those checks show as errors.
 
@@ -131,7 +131,7 @@ Seated players at each game's tables. 0 = that game wasn't running.
 | 18:00 | 🟨 31% | 🟥 0% | 🟨 48% | 🟥 0% | 🟥 21% | 185 |
 | 19:00 | 🟨 32% | 🟥 0% | 🟨 50% | 🟥 1% | 🟥 19% | 185 |
 | 20:00 | 🟨 42% | 🟥 0% | 🟨 46% | 🟥 3% | 🟥 19% | 183 |
-| 21:00 | 🟨 54% | 🟥 3% | 🟨 52% | 🟥 3% | 🟥 20% | 184 |
+| 21:00 | 🟨 54% | 🟥 3% | 🟨 51% | 🟥 3% | 🟥 19% | 185 |
 | 22:00 | 🟨 60% | 🟥 3% | 🟨 47% | 🟥 3% | 🟥 15% | 176 |
 | 23:00 | 🟨 59% | 🟥 3% | 🟨 33% | 🟥 3% | 🟥 14% | 177 |
 
@@ -141,9 +141,9 @@ Average seated players per check on each kind of day, in total and for NLH and O
 
 | Days | Dates | Checks | Players | NLH | Omaha | vs normal, same hour |
 |:--|:--|--:|--:|--:|--:|--:|
-| Normal days | 13 Oct – 28 Nov (31 days) | 4359 | 4.7 | 2.6 | 1.5 | -0.0 |
+| Normal days | 13 Oct – 28 Nov (31 days) | 4360 | 4.7 | 2.6 | 1.5 | -0.0 |
 | 🎪 PPC festival | 4–16 Nov (13 days) | 1846 | 16.1 | 12.0 | 4.0 | +11.4 |
-| 📅 Public holidays | 23 Oct – 1 Nov (3 days) | 431 | 3.2 | 1.8 | 1.3 | -1.5 |
+| 📅 Public holidays | 23 Oct – 1 Nov (3 days) | 431 | 3.2 | 1.8 | 1.3 | -1.4 |
 
 ## All games seen
 
