@@ -2,14 +2,14 @@
 
 Prague's tables come in the same King's data feed as Rozvadov's, so they're read at every check (about every 10 minutes) without any extra visits, together with Prague's tournament clocks. All times are **Czech time** (same as Poland). Back to [King's Rozvadov](README.md).
 
-**Last check:** 2026-11-29 00:30 — ✅ OK  
-**Last 24 h:** 145 of 145 checks OK, longest gap 0 h 10 min · **Collecting since:** 2026-10-17 (5843 good checks)
+**Last check:** 2026-11-29 00:40 — ✅ OK  
+**Last 24 h:** 145 of 145 checks OK, longest gap 0 h 10 min · **Collecting since:** 2026-10-17 (5844 good checks)
 
-## Tables running at 2026-11-29 00:30
+## Tables running at 2026-11-29 00:40
 
 No tables were running.
 
-**Tournaments in play:** King's Prague Saturday Monsterstack (NLH, €100, 10 of 59 left, level 18, blinds 10000/20000/20000)
+**Tournaments in play:** King's Prague Saturday Monsterstack (NLH, €100, 9 of 59 left, level 18, blinds 10000/20000/20000)
 
 ## Festivals and schedule
 
@@ -25,7 +25,7 @@ No Omaha tournaments on the schedule in the next 14 days.
 
 Day, hour and average seated players (only day-hour slots seen on at least 2 different dates).
 
-- **NLH:** Fri 23:00 (7) · Sat 00:00 (7) · Sun 00:00 (6)
+- **NLH:** Fri 23:00 (7) · Sat 00:00 (7) · Sat 01:00 (6)
 
 ## Average players by hour
 
@@ -66,7 +66,7 @@ Seated players at each game's tables. 0 = that game wasn't running.
 
 | Hour | NLH €2/4 | NLH €5/10 | PLO €2/2 | PLO5 €5/5 | Checks |
 |:--|--:|--:|--:|--:|--:|
-| 00:00 | 🟨 46% | 🟥 0% | 🟥 5% | 🟥 0% | 243 |
+| 00:00 | 🟨 45% | 🟥 0% | 🟥 5% | 🟥 0% | 244 |
 | 01:00 | 🟨 38% | 🟥 0% | 🟥 4% | 🟥 0% | 240 |
 | 02:00 | 🟥 19% | 🟥 1% | 🟥 0% | 🟥 1% | 247 |
 | 03:00 | 🟥 3% | 🟥 0% | 🟥 0% | 🟥 0% | 237 |
@@ -97,7 +97,7 @@ Average seated players per check on each kind of day, in total and for NLH and O
 
 | Days | Dates | Checks | Players | NLH | Omaha | vs normal, same hour |
 |:--|:--|--:|--:|--:|--:|--:|
-| Normal days | 17 Oct – 29 Nov (42 days) | 5596 | 0.8 | 0.7 | 0.0 | -0.0 |
+| Normal days | 17 Oct – 29 Nov (42 days) | 5597 | 0.8 | 0.7 | 0.0 | -0.0 |
 | 📅 Public holidays | 28 Oct – 17 Nov (2 days) | 247 | 0.0 | 0.0 | 0.0 | -0.9 |
 
 ## All games seen
@@ -115,7 +115,7 @@ The most recent ones. The game is read from the tournament's name.
 
 | Tournament | Game | Buy-in | Entries | Seen |
 |:--|:--|--:|--:|:--|
-| King's Prague Saturday Monsterstack | NLH | €100 | 90 | 2026-10-17 20:40 → 11-29 00:30 |
+| King's Prague Saturday Monsterstack | NLH | €100 | 90 | 2026-10-17 20:40 → 11-29 00:40 |
 | German Poker Masters 1MILLION - Day 1 PRAGUE | NLH | €285 | 62 | 2026-11-27 19:10 → 11-28 03:40 |
 | Satellite to GPM ME - Day 1 PRAGUE | NLH | €40 | 90 | 2026-11-27 16:00 → 11-27 19:30 |
 | King's Prague Mystery Bounty Thursday | NLH | €100 | 68 | 2026-10-22 19:10 → 11-27 04:50 |
