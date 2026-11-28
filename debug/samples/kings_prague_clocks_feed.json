@@ -1,5 +1,5 @@
 {
- "saved_on": "2026-11-28",
+ "saved_on": "2026-11-29",
  "records": 2,
  "fields": [
   "activePause",
@@ -49,97 +49,14 @@
  ],
  "sample": [
   {
-   "referenceTime": "2026-11-27T23:59:53.300",
-   "name": "German Poker Masters €1MILLION - Day 1 PRAGUE",
-   "fullName": "German Poker Masters €1MILLION - Day 1 PRAGUE",
-   "tournamentName": "German Poker Masters €1MILLION",
-   "notes": "15% ITM MC 570€ • played till 10% • ",
-   "color": "#880e4f",
-   "background": "kings_cards_with_chips.jpg",
-   "status": "RUNNING",
-   "isPaused": false,
-   "currency": "EUR",
-   "effectivePrizePool": 1000000,
-   "guaranteeInEffect": true,
-   "overlay": null,
-   "reEntryMaxCount": null,
-   "startingStack": 50000,
-   "openRegistration": true,
-   "lateRegistrationUntilLevel": 10,
-   "expectedLastLevel": 20,
-   "start": "2026-11-27T19:10:03",
-   "pausedSeconds": 0,
-   "pausedMillis": 0,
-   "flightGameTimeDelta": 0,
-   "stickerText": "♠♥♦♣ 15x KINGS MILLION EUROPEAN POKER PACKAGES (3500€) included in prizepool and 5 of them as chipleader bonus for Day 1A/B part 2 ♠♥♦♣\n\n15% of players ITM (min. cash 570€)\nDay 1 is played down to the last 10% of the field ♠♥♦♣\n\nThe tournament is played as a multi-stack format – if you play multiple flights, only your biggest stack advances to DAY 2 ♠♥♦♣\n\nChipleader of the flight will receive a bonus King's Million European Poker Championship Super Main Event ticket (1.150€) ♦♣♠♥",
-   "totalEntries": 58,
-   "activePlayers": 26,
-   "totalChipCount": 2900000,
-   "averageStack": 111538,
-   "nextBreakStart": "2026-11-28T00:45:03.400",
-   "nextBreakSeconds": 600,
-   "entryValue": 285,
-   "serviceFee": 0,
-   "bountyValue": null,
-   "payoutPositions": null,
-   "currentLevel": {
-    "start": "2026-11-27T23:45:03.400",
-    "gameEnd": "2026-11-28T00:15:03.400",
-    "levelEnd": "2026-11-28T00:15:03.400",
-    "sb": 1000,
-    "bb": 2000,
-    "number": 9,
-    "gameSeconds": 1800,
-    "breakSeconds": 0,
-    "limits": "",
-    "ante": 2000
-   },
-   "nextLevels": [
-    {
-     "sb": 1500,
-     "bb": 3000,
-     "number": 10,
-     "gameSeconds": 1800,
-     "breakSeconds": 600,
-     "limits": "",
-     "ante": 3000
-    },
-    {
-     "sb": 2000,
-     "bb": 4000,
-     "number": 11,
-     "gameSeconds": 1200,
-     "breakSeconds": 0,
-     "limits": "",
-     "ante": 4000
-    }
-   ],
-   "softPauseEnd": null,
-   "activePause": null,
-   "plannedEnd": null,
-   "winningStructureType": "STANDARD",
-   "levelCount": 20,
-   "reEntryCountLimit": null,
-   "subName": "15% ITM MC 570€ • played till 10% • ",
-   "availableTickets": {
-    "buyIn": 285,
-    "serviceFee": 0,
-    "addon": null,
-    "rebuy": null,
-    "addOnLimit": null,
-    "reBuyLimit": null
-   },
-   "tournament_id": 13954
-  },
-  {
-   "referenceTime": "2026-11-28T00:00:46.193",
+   "referenceTime": "2026-11-29T00:00:41.713",
    "name": "King's Prague Saturday Monsterstack",
    "fullName": "King's Prague Saturday Monsterstack",
    "tournamentName": "King's Prague Saturday Monsterstack",
    "notes": "(1x KOK Highroller tkt incl.)",
    "color": "#33691e",
    "background": "chips_all_in_kings.jpg",
-   "status": "READY_FOR_PUBLICATION",
+   "status": "RUNNING",
    "isPaused": false,
    "currency": "EUR",
    "effectivePrizePool": 8000,
@@ -147,43 +64,103 @@
    "overlay": null,
    "reEntryMaxCount": null,
    "startingStack": 100000,
-   "openRegistration": true,
+   "openRegistration": false,
    "lateRegistrationUntilLevel": 12,
    "expectedLastLevel": null,
-   "start": "2026-11-28T15:00:00",
-   "pausedSeconds": null,
-   "pausedMillis": null,
-   "flightGameTimeDelta": null,
+   "start": "2026-11-28T15:10:01",
+   "pausedSeconds": 0,
+   "pausedMillis": 0,
+   "flightGameTimeDelta": 0,
    "stickerText": " ♣♠️♦♥️ 1x KoK Prague Highroller ticket incl. 500€ - 9.1.2027 - 50.000€ GTD ♣♠️♦♥️ 🍀GOOD LUCK🍀♣♠️♦♥️ 🍀 HODNĚ ŠTĚSTÍ 🍀♣♠️♦",
-   "totalEntries": 0,
-   "activePlayers": 0,
-   "totalChipCount": 0,
-   "averageStack": 0,
-   "nextBreakStart": null,
-   "nextBreakSeconds": null,
+   "totalEntries": 59,
+   "activePlayers": 11,
+   "totalChipCount": 5900000,
+   "averageStack": 536364,
+   "nextBreakStart": "2026-11-29T01:00:01.889",
+   "nextBreakSeconds": 900,
    "entryValue": 100,
    "serviceFee": 0,
    "bountyValue": null,
-   "payoutPositions": null,
-   "currentLevel": null,
-   "nextLevels": [
+   "payoutPositions": [
     {
-     "sb": 200,
-     "bb": 400,
-     "number": 1,
-     "gameSeconds": 1800,
-     "breakSeconds": 0,
-     "limits": "",
-     "ante": 400
+     "from": 1,
+     "to": 1,
+     "amount": 1866,
+     "label": "ticket"
     },
     {
-     "sb": 200,
-     "bb": 500,
-     "number": 2,
+     "from": 2,
+     "to": 2,
+     "amount": 1350,
+     "label": null
+    },
+    {
+     "from": 3,
+     "to": 3,
+     "amount": 871,
+     "label": null
+    },
+    {
+     "from": 4,
+     "to": 4,
+     "amount": 659,
+     "label": null
+    },
+    {
+     "from": 5,
+     "to": 5,
+     "amount": 510,
+     "label": null
+    },
+    {
+     "from": 6,
+     "to": 6,
+     "amount": 398,
+     "label": null
+    },
+    {
+     "from": 7,
+     "to": 7,
+     "amount": 317,
+     "label": null
+    },
+    {
+     "from": 8,
+     "to": 8,
+     "amount": 249,
+     "label": null
+    }
+   ],
+   "currentLevel": {
+    "start": "2026-11-29T00:00:01.889",
+    "gameEnd": "2026-11-29T00:30:01.889",
+    "levelEnd": "2026-11-29T00:30:01.889",
+    "sb": 8000,
+    "bb": 16000,
+    "number": 17,
+    "gameSeconds": 1800,
+    "breakSeconds": 0,
+    "limits": "",
+    "ante": 16000
+   },
+   "nextLevels": [
+    {
+     "sb": 10000,
+     "bb": 20000,
+     "number": 18,
+     "gameSeconds": 1800,
+     "breakSeconds": 900,
+     "limits": "",
+     "ante": 20000
+    },
+    {
+     "sb": 15000,
+     "bb": 30000,
+     "number": 19,
      "gameSeconds": 1800,
      "breakSeconds": 0,
      "limits": "",
-     "ante": 500
+     "ante": 30000
     }
    ],
    "softPauseEnd": null,
@@ -202,6 +179,78 @@
     "reBuyLimit": null
    },
    "tournament_id": 14252
+  },
+  {
+   "referenceTime": "2026-11-29T00:00:41.795",
+   "name": "King's Prague Sunday Knockout (Bounty 25€)",
+   "fullName": "King's Prague Sunday Knockout (Bounty 25€)",
+   "tournamentName": "King's Prague Sunday Knockout (Bounty 25€)",
+   "notes": "(1x KOK Highroller tkt incl.)",
+   "color": "#33691e",
+   "background": "chips_all_in_kings.jpg",
+   "status": "READY_FOR_PUBLICATION",
+   "isPaused": false,
+   "currency": "EUR",
+   "effectivePrizePool": 6000,
+   "guaranteeInEffect": true,
+   "overlay": null,
+   "reEntryMaxCount": null,
+   "startingStack": 40000,
+   "openRegistration": true,
+   "lateRegistrationUntilLevel": 10,
+   "expectedLastLevel": null,
+   "start": "2026-11-29T17:00:00",
+   "pausedSeconds": null,
+   "pausedMillis": null,
+   "flightGameTimeDelta": null,
+   "stickerText": null,
+   "totalEntries": 0,
+   "activePlayers": 0,
+   "totalChipCount": 0,
+   "averageStack": 0,
+   "nextBreakStart": null,
+   "nextBreakSeconds": null,
+   "entryValue": 55,
+   "serviceFee": 0,
+   "bountyValue": 25,
+   "payoutPositions": null,
+   "currentLevel": null,
+   "nextLevels": [
+    {
+     "sb": 100,
+     "bb": 200,
+     "number": 1,
+     "gameSeconds": 1200,
+     "breakSeconds": 0,
+     "limits": "",
+     "ante": 200
+    },
+    {
+     "sb": 100,
+     "bb": 300,
+     "number": 2,
+     "gameSeconds": 1200,
+     "breakSeconds": 0,
+     "limits": "",
+     "ante": 300
+    }
+   ],
+   "softPauseEnd": null,
+   "activePause": null,
+   "plannedEnd": null,
+   "winningStructureType": "STANDARD",
+   "levelCount": null,
+   "reEntryCountLimit": null,
+   "subName": "(1x KOK Highroller tkt incl.)",
+   "availableTickets": {
+    "buyIn": 55,
+    "serviceFee": 0,
+    "addon": null,
+    "rebuy": null,
+    "addOnLimit": null,
+    "reBuyLimit": null
+   },
+   "tournament_id": 14253
   }
  ]
 }
