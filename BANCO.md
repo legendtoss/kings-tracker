@@ -2,15 +2,15 @@
 
 Checks [its website](https://bancocasino.sk/ba/en) together with King's, about every 10 minutes. All times are **Czech time** (same as Poland and Slovakia). Back to [King's](README.md).
 
-**Last check:** 2026-11-28 22:20 — ✅ OK  
-**Checks so far:** 6641 successful out of 7189 (since 2026-10-10)
+**Last check:** 2026-11-28 22:30 — ✅ OK  
+**Checks so far:** 6642 successful out of 7190 (since 2026-10-10)
 
-## Tables running at 2026-11-28 22:20
+## Tables running at 2026-11-28 22:30
 
 No tables were running.
 
 *The whole list (Banco also shows its Košice casino; the numbers above are Bratislava only):* Košice: NLH €1/3 7 players (buy-in €100), NLH €1/3 0 players (buy-in €100), NLH €1/3 5 players (buy-in €100)  
-**Tournaments running:** Saturday Ladies Night: 40/85 players, level 9, blinds 800/1600, buy-in €30, €3000 GTD
+**Tournaments running:** Saturday Ladies Night: 38/87 players, level 10, blinds 1000/2000, buy-in €30, €3000 GTD
 
 **Note:** Since 13 Oct the tracker reads Banco's cash list and its live tournaments straight from where its page gets them; before that, its page's scripts didn't run in the tracker's browser, so those checks show as errors.
 
@@ -132,7 +132,7 @@ Seated players at each game's tables. 0 = that game wasn't running.
 | 19:00 | 🟨 32% | 🟥 0% | 🟨 50% | 🟥 1% | 🟥 19% | 185 |
 | 20:00 | 🟨 42% | 🟥 0% | 🟨 46% | 🟥 3% | 🟥 19% | 183 |
 | 21:00 | 🟨 53% | 🟥 3% | 🟨 51% | 🟥 3% | 🟥 19% | 186 |
-| 22:00 | 🟨 59% | 🟥 3% | 🟨 46% | 🟥 3% | 🟥 15% | 179 |
+| 22:00 | 🟨 59% | 🟥 3% | 🟨 46% | 🟥 3% | 🟥 15% | 180 |
 | 23:00 | 🟨 59% | 🟥 3% | 🟨 33% | 🟥 3% | 🟥 14% | 177 |
 
 ## Festivals, holidays and normal days
@@ -141,7 +141,7 @@ Average seated players per check on each kind of day, in total and for NLH and O
 
 | Days | Dates | Checks | Players | NLH | Omaha | vs normal, same hour |
 |:--|:--|--:|--:|--:|--:|--:|
-| Normal days | 13 Oct – 28 Nov (31 days) | 4364 | 4.7 | 2.6 | 1.5 | -0.0 |
+| Normal days | 13 Oct – 28 Nov (31 days) | 4365 | 4.7 | 2.6 | 1.5 | -0.0 |
 | 🎪 PPC festival | 4–16 Nov (13 days) | 1846 | 16.1 | 12.0 | 4.0 | +11.4 |
 | 📅 Public holidays | 23 Oct – 1 Nov (3 days) | 431 | 3.2 | 1.8 | 1.3 | -1.4 |
 
