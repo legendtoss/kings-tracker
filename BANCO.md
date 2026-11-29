@@ -2,10 +2,10 @@
 
 Checks [its website](https://bancocasino.sk/ba/en) together with King's, about every 10 minutes. All times are **Czech time** (same as Poland and Slovakia). Back to [King's](README.md).
 
-**Last check:** 2026-11-29 19:50 — ✅ OK  
-**Checks so far:** 6770 successful out of 7318 (since 2026-10-10)
+**Last check:** 2026-11-29 20:00 — ✅ OK  
+**Checks so far:** 6771 successful out of 7319 (since 2026-10-10)
 
-## Tables running at 2026-11-29 19:50
+## Tables running at 2026-11-29 20:00
 
 ```
 Dealer's Choice  €2/2     8 players
@@ -133,7 +133,7 @@ Seated players at each game's tables. 0 = that game wasn't running.
 | 17:00 | 🟥 23% | 🟥 0% | 🟨 47% | 🟥 0% | 🟥 23% | 188 |
 | 18:00 | 🟨 30% | 🟥 0% | 🟨 46% | 🟥 0% | 🟥 24% | 191 |
 | 19:00 | 🟨 31% | 🟥 0% | 🟨 49% | 🟥 1% | 🟥 22% | 191 |
-| 20:00 | 🟨 42% | 🟥 0% | 🟨 46% | 🟥 3% | 🟥 19% | 183 |
+| 20:00 | 🟨 41% | 🟥 0% | 🟨 46% | 🟥 3% | 🟥 20% | 184 |
 | 21:00 | 🟨 53% | 🟥 3% | 🟨 51% | 🟥 3% | 🟥 19% | 186 |
 | 22:00 | 🟨 58% | 🟥 3% | 🟨 45% | 🟥 3% | 🟥 15% | 182 |
 | 23:00 | 🟨 60% | 🟥 3% | 🟨 32% | 🟥 3% | 🟥 13% | 183 |
@@ -144,7 +144,7 @@ Average seated players per check on each kind of day, in total and for NLH and O
 
 | Days | Dates | Checks | Players | NLH | Omaha | vs normal, same hour |
 |:--|:--|--:|--:|--:|--:|--:|
-| Normal days | 13 Oct – 29 Nov (32 days) | 4493 | 4.7 | 2.5 | 1.6 | +0.0 |
+| Normal days | 13 Oct – 29 Nov (32 days) | 4494 | 4.7 | 2.5 | 1.6 | -0.0 |
 | 🎪 PPC festival | 4–16 Nov (13 days) | 1846 | 16.1 | 12.0 | 4.0 | +11.4 |
 | 📅 Public holidays | 23 Oct – 1 Nov (3 days) | 431 | 3.2 | 1.8 | 1.3 | -1.4 |
 
@@ -159,7 +159,7 @@ Average seated players per check on each kind of day, in total and for NLH and O
 | PLO €2/5 | 0% of checks | Sun around 23:00 | 2026-11-09 03:30 |
 | PLO 4/5 €5/5 | 1% of checks | Mon around 07:00 | 2026-11-16 11:10 |
 | PLO €25/50 | 1% of checks | Thu around 20:00 | 2026-11-12 06:40 |
-| Dealer's Choice €2/2 | 6% of checks | Sun around 17:00 | 2026-11-29 19:50 |
+| Dealer's Choice €2/2 | 6% of checks | Sun around 17:00 | 2026-11-29 20:00 |
 
 ---
 The numbers count Bratislava only (Banco's list also shows Košice, kept in words above). Banco shows no seat counts, so tables show players only.
