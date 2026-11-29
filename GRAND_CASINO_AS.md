@@ -2,17 +2,17 @@
 
 Reads [Grand Casino Aš's live cash games](https://www.grandcasinoas.eu/en/poker/poker-live) every 10 minutes and its [current tournaments](https://www.grandcasinoas.eu/en/poker) every 30 minutes. All times are **Czech time** (same as Poland). Back to [King's](README.md).
 
-**Last check:** 2026-11-29 05:50 — ✅ OK  
-**Last 24 h:** 145 of 145 checks OK, longest gap 0 h 10 min · **Collecting since:** 2026-10-10 (7221 good checks)
+**Last check:** 2026-11-29 06:00 — ✅ OK  
+**Last 24 h:** 145 of 145 checks OK, longest gap 0 h 10 min · **Collecting since:** 2026-10-10 (7222 good checks)
 
-## Cash games at 2026-11-29 05:50
+## Cash games at 2026-11-29 06:00
 
 ```
 NLH      €1/2     running
 PLO/NLH           waiting
 ```
 
-**Tournaments in play at 2026-11-29 05:30:** Isar Poker Main Event (NLH, €150, 4 of 488 left, level 26, blinds 125000/250000/250000)
+**Tournaments in play at 2026-11-29 06:00:** Isar Poker Main Event (NLH, €150, 2 of 488 left, level 28, blinds 200000/400000/400000)
 
 ## Festivals and schedule
 
@@ -36,7 +36,7 @@ Average number of running tables (Grand Casino Aš shows which games run, not ho
 | 03:00 | 0.0 | 0.0 | 0.0 | 0.0 | 0.5 | 1.2 | 2.6 | 0.6 |
 | 04:00 | 0.0 | 0.0 | 0.0 | 0.0 | 0.5 | 1.0 | 1.5 | 0.4 |
 | 05:00 | 0.0 | 0.0 | 0.0 | 0.0 | 0.4 | 0.5 | 0.7 | 0.2 |
-| 06:00 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.2 | 0.0 | 0.0 |
+| 06:00 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.2 | 0.1 | 0.0 |
 | 07:00 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 |
 | 08:00 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 |
 | 09:00 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 |
@@ -67,7 +67,7 @@ Average number of running tables (Grand Casino Aš shows which games run, not ho
 | 03:00 | 🟥 22% | 🟥 0% | 🟥 2% | 🟥 6% | 🟥 1% | 176 |
 | 04:00 | 🟥 23% | 🟥 0% | 🟥 2% | 🟥 2% | 🟥 0% | 181 |
 | 05:00 | 🟥 17% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 180 |
-| 06:00 | 🟥 3% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 175 |
+| 06:00 | 🟥 4% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 176 |
 | 07:00 | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 175 |
 | 08:00 | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 174 |
 | 09:00 | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 175 |
@@ -92,9 +92,9 @@ Average running tables per check on each kind of day, in total and for NLH and O
 
 | Days | Dates | Checks | Tables | NLH | Omaha | vs normal, same hour |
 |:--|:--|--:|--:|--:|--:|--:|
-| Normal days | 10 Oct – 29 Nov (30 days) | 4207 | 0.3 | 0.3 | 0.0 | -0.0 |
+| Normal days | 10 Oct – 29 Nov (30 days) | 4208 | 0.3 | 0.3 | 0.0 | -0.0 |
 | ↳ with an Omaha tournament on the schedule | 30 Oct – 27 Nov (3 days) | 432 | 0.7 | 0.6 | 0.0 | +0.4 |
-| ↳ without one | 10 Oct – 29 Nov (27 days) | 3775 | 0.3 | 0.2 | 0.0 | -0.0 |
+| ↳ without one | 10 Oct – 29 Nov (27 days) | 3776 | 0.3 | 0.2 | 0.0 | -0.0 |
 | 🎪 PLO festival | 15–18 Oct (4 days) | 578 | 0.5 | 0.3 | 0.1 | +0.2 |
 | 🎪 GRND festival | 4–15 Nov (12 days) | 1718 | 1.2 | 1.0 | 0.2 | +0.9 |
 | 📅 Public holidays | 28 Oct – 18 Nov (5 days) | 718 | 0.4 | 0.4 | 0.0 | +0.1 |
@@ -105,7 +105,7 @@ The most recent ones. The game is read from the tournament's name.
 
 | Tournament | Game | Buy-in | Entries | Seen |
 |:--|:--|--:|--:|:--|
-| Isar Poker Main Event | NLH | €150 | 488 | 2026-11-28 13:00 → 11-29 05:30 |
+| Isar Poker Main Event | NLH | €150 | 488 | 2026-11-28 13:00 → 11-29 06:00 |
 | StackAttack NLH | NLH | €100 | 198 | 2026-11-28 19:00 → 11-29 04:30 |
 | Stackattack PLO | PLO | €100 | 122 | 2026-11-27 20:00 → 11-28 04:00 |
 | Bullets Mystery Bounty | NLH | €150 | 313 | 2026-11-27 18:00 → 11-28 03:30 |
