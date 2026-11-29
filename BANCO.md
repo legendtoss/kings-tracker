@@ -2,10 +2,10 @@
 
 Checks [its website](https://bancocasino.sk/ba/en) together with King's, about every 10 minutes. All times are **Czech time** (same as Poland and Slovakia). Back to [King's](README.md).
 
-**Last check:** 2026-11-29 06:10 — ✅ OK  
-**Checks so far:** 6688 successful out of 7236 (since 2026-10-10)
+**Last check:** 2026-11-29 06:20 — ✅ OK  
+**Checks so far:** 6689 successful out of 7237 (since 2026-10-10)
 
-## Tables running at 2026-11-29 06:10
+## Tables running at 2026-11-29 06:20
 
 ```
 PLO 4/5  €2/2     8 players
@@ -119,7 +119,7 @@ Seated players at each game's tables. 0 = that game wasn't running.
 | 03:00 | 🟨 50% | 🟥 4% | 🟨 28% | 🟥 3% | 🟥 7% | 187 |
 | 04:00 | 🟨 41% | 🟥 3% | 🟥 22% | 🟥 3% | 🟥 4% | 184 |
 | 05:00 | 🟨 35% | 🟥 3% | 🟥 13% | 🟥 3% | 🟥 2% | 185 |
-| 06:00 | 🟨 25% | 🟥 5% | 🟥 8% | 🟥 3% | 🟥 0% | 181 |
+| 06:00 | 🟨 25% | 🟥 5% | 🟥 8% | 🟥 3% | 🟥 0% | 182 |
 | 07:00 | 🟥 17% | 🟥 6% | 🟥 1% | 🟥 2% | 🟥 0% | 179 |
 | 08:00 | 🟥 7% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 180 |
 | 09:00 | 🟥 3% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 178 |
@@ -144,7 +144,7 @@ Average seated players per check on each kind of day, in total and for NLH and O
 
 | Days | Dates | Checks | Players | NLH | Omaha | vs normal, same hour |
 |:--|:--|--:|--:|--:|--:|--:|
-| Normal days | 13 Oct – 29 Nov (32 days) | 4411 | 4.7 | 2.6 | 1.6 | -0.0 |
+| Normal days | 13 Oct – 29 Nov (32 days) | 4412 | 4.7 | 2.6 | 1.6 | -0.0 |
 | 🎪 PPC festival | 4–16 Nov (13 days) | 1846 | 16.1 | 12.0 | 4.0 | +11.4 |
 | 📅 Public holidays | 23 Oct – 1 Nov (3 days) | 431 | 3.2 | 1.8 | 1.3 | -1.4 |
 
@@ -155,7 +155,7 @@ Average seated players per check on each kind of day, in total and for NLH and O
 | NLH €1/3 | 42% of checks | Thu around 01:00 | 2026-11-29 00:00 |
 | NLH €2/5 | 4% of checks | Sat around 07:00 | 2026-11-11 18:10 |
 | PLO €2/2 | 0% of checks | Thu around 02:00 | 2026-11-05 03:30 |
-| PLO 4/5 €2/2 | 30% of checks | Tue around 18:00 | 2026-11-29 06:10 |
+| PLO 4/5 €2/2 | 30% of checks | Tue around 18:00 | 2026-11-29 06:20 |
 | PLO €2/5 | 0% of checks | Sun around 23:00 | 2026-11-09 03:30 |
 | PLO 4/5 €5/5 | 1% of checks | Mon around 07:00 | 2026-11-16 11:10 |
 | PLO €25/50 | 1% of checks | Thu around 20:00 | 2026-11-12 06:40 |
