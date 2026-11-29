@@ -4116,3 +4116,4 @@
 2026-11-29 16:30,Sun,16,ok,0,1,PLO/NLH [WAITING],1,17,"[{""name"":""Isar Shutdown"",""game"":""NLH"",""status"":""RUNNING"",""left"":17,""entries"":68,""buyin"":70,""prizepool"":5000,""currency"":""EUR"",""level"":17,""blinds"":""6000/12000/12000"",""avg_stack"":200000,""start_stack"":50000,""late_reg_open"":false,""start"":""29.11. 12:00""}]",
 2026-11-29 16:40,Sun,16,ok,0,1,PLO/NLH [WAITING],,,,
 2026-11-29 16:50,Sun,16,ok,0,1,PLO/NLH [WAITING],,,,
+2026-11-29 17:00,Sun,17,ok,0,1,PLO/NLH [WAITING],1,13,"[{""name"":""Isar Shutdown"",""game"":""NLH"",""status"":""BREAK"",""left"":13,""entries"":68,""buyin"":70,""prizepool"":5000,""currency"":""EUR"",""avg_stack"":261538,""start_stack"":50000,""late_reg_open"":false,""start"":""29.11. 12:00""}]",
