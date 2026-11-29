@@ -2,14 +2,14 @@
 
 Reads [Card Casino's live cash-game list](https://www.cardcasino.sk/en/cashgames/) together with King's, about every 10 minutes. All times are **Czech time** (same as Poland and Slovakia). Back to [King's](README.md).
 
-**Last check:** 2026-11-29 17:10 — ✅ OK (live list)  
-**Last 24 h:** 126 of 145 checks OK, longest gap 0 h 10 min · **Collecting since:** 2026-10-10 (6328 good checks)
+**Last check:** 2026-11-29 17:20 — ✅ OK (live list)  
+**Last 24 h:** 126 of 145 checks OK, longest gap 0 h 10 min · **Collecting since:** 2026-10-10 (6329 good checks)
 
-## Tables running at 2026-11-29 17:10
+## Tables running at 2026-11-29 17:20
 
 ```
-NLH  €5/5     8/8 players
 NLH  €5/5     7/8 players
+NLH  €5/5     8/8 players
 ```
 **NLH:** 15 players at 2 tables
 
@@ -23,7 +23,7 @@ No Omaha tournaments on the schedule in the next 14 days.
 
 ## Busiest times so far
 
-*Normal days only: 1731 checks during festivals, cash-game events or public holidays are compared separately in “Festivals, holidays and normal days” below.*
+*Normal days only: 1732 checks during festivals, cash-game events or public holidays are compared separately in “Festivals, holidays and normal days” below.*
 
 Day, hour and average seated players (only day-hour slots seen on at least 2 different dates).
 
@@ -132,7 +132,7 @@ Average seated players per check on each kind of day, in total and for NLH and O
 | Normal days | 12 Oct – 25 Nov (37 days) | 4597 | 4.9 | 3.5 | 1.2 | -0.0 |
 | 💵 Cash game days: NLH/PLO/PLO5 from €10/20 | 10–11 Oct (2 days) | 240 | 11.9 | 6.2 | 5.7 | +7.5 |
 | 🎪 Main Event week | 20–25 Oct (6 days) | 771 | 8.5 | 7.0 | 1.4 | +3.5 |
-| 💵 Cash game days: NLH/PLO €5/5 | 26–29 Nov (4 days) | 463 | 8.0 | 6.2 | 1.4 | +3.2 |
+| 💵 Cash game days: NLH/PLO €5/5 | 26–29 Nov (4 days) | 464 | 8.0 | 6.2 | 1.4 | +3.2 |
 | 📅 Public holidays | 26 Oct – 1 Nov (2 days) | 257 | 5.9 | 4.2 | 1.7 | +1.0 |
 
 ## All games seen
@@ -142,7 +142,7 @@ Average seated players per check on each kind of day, in total and for NLH and O
 | NLH €1/2 | 22% of checks | Tue around 21:00 | 2026-11-29 05:10 |
 | NLH €1/3 | 15% of checks | Sun around 02:00 | 2026-11-23 08:20 |
 | NLH €2/5 | 1% of checks | Thu around 23:00 | 2026-11-21 01:10 |
-| NLH €5/5 | 3% of checks | Thu around 21:00 | 2026-11-29 17:10 |
+| NLH €5/5 | 3% of checks | Thu around 21:00 | 2026-11-29 17:20 |
 | PLO €2/2 | 6% of checks | Sun around 01:00 | 2026-11-29 05:00 |
 | PLO €5/5 | 10% of checks | Tue around 02:00 | 2026-11-28 05:40 |
 | PLO €5/10 | 1% of checks | Mon around 21:00 | 2026-11-17 09:00 |
