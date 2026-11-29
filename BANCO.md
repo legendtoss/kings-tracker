@@ -2,14 +2,17 @@
 
 Checks [its website](https://bancocasino.sk/ba/en) together with King's, about every 10 minutes. All times are **Czech time** (same as Poland and Slovakia). Back to [King's](README.md).
 
-**Last check:** 2026-11-29 16:20 — ✅ OK  
-**Checks so far:** 6749 successful out of 7297 (since 2026-10-10)
+**Last check:** 2026-11-29 16:30 — ✅ OK  
+**Checks so far:** 6750 successful out of 7298 (since 2026-10-10)
 
-## Tables running at 2026-11-29 16:20
+## Tables running at 2026-11-29 16:30
 
-No tables were running.
+```
+Dealer's Choice  €2/2     4 players
+```
+**Dealer's Choice:** 4 players at 1 table
 
-*The whole list (Banco also shows its Košice casino; the numbers above are Bratislava only):* no games listed  
+*The whole list (Banco also shows its Košice casino; the numbers above are Bratislava only):* Bratislava: Dealer's Choice €2/2 4 players (buy-in €100)  
 **Tournaments running:** none
 
 **Note:** Since 13 Oct the tracker reads Banco's cash list and its live tournaments straight from where its page gets them; before that, its page's scripts didn't run in the tracker's browser, so those checks show as errors.
@@ -126,7 +129,7 @@ Seated players at each game's tables. 0 = that game wasn't running.
 | 13:00 | 🟥 3% | 🟥 0% | 🟥 3% | 🟥 0% | 🟥 0% | 192 |
 | 14:00 | 🟥 15% | 🟥 0% | 🟨 26% | 🟥 0% | 🟥 4% | 192 |
 | 15:00 | 🟥 15% | 🟥 0% | 🟨 26% | 🟥 0% | 🟥 13% | 191 |
-| 16:00 | 🟥 18% | 🟥 0% | 🟨 41% | 🟥 0% | 🟥 19% | 188 |
+| 16:00 | 🟥 18% | 🟥 0% | 🟨 41% | 🟥 0% | 🟥 20% | 189 |
 | 17:00 | 🟥 24% | 🟥 0% | 🟨 48% | 🟥 0% | 🟥 20% | 182 |
 | 18:00 | 🟨 31% | 🟥 0% | 🟨 48% | 🟥 0% | 🟥 21% | 185 |
 | 19:00 | 🟨 32% | 🟥 0% | 🟨 50% | 🟥 1% | 🟥 19% | 185 |
@@ -141,7 +144,7 @@ Average seated players per check on each kind of day, in total and for NLH and O
 
 | Days | Dates | Checks | Players | NLH | Omaha | vs normal, same hour |
 |:--|:--|--:|--:|--:|--:|--:|
-| Normal days | 13 Oct – 29 Nov (32 days) | 4472 | 4.7 | 2.5 | 1.6 | -0.0 |
+| Normal days | 13 Oct – 29 Nov (32 days) | 4473 | 4.7 | 2.5 | 1.6 | -0.0 |
 | 🎪 PPC festival | 4–16 Nov (13 days) | 1846 | 16.1 | 12.0 | 4.0 | +11.4 |
 | 📅 Public holidays | 23 Oct – 1 Nov (3 days) | 431 | 3.2 | 1.8 | 1.3 | -1.4 |
 
@@ -149,14 +152,14 @@ Average seated players per check on each kind of day, in total and for NLH and O
 
 | Game | Running in | Most often | Last seen |
 |:--|--:|:--|:--|
-| NLH €1/3 | 42% of checks | Thu around 01:00 | 2026-11-29 00:00 |
+| NLH €1/3 | 41% of checks | Thu around 01:00 | 2026-11-29 00:00 |
 | NLH €2/5 | 4% of checks | Sat around 07:00 | 2026-11-11 18:10 |
 | PLO €2/2 | 0% of checks | Thu around 02:00 | 2026-11-05 03:30 |
 | PLO 4/5 €2/2 | 30% of checks | Tue around 18:00 | 2026-11-29 08:30 |
 | PLO €2/5 | 0% of checks | Sun around 23:00 | 2026-11-09 03:30 |
 | PLO 4/5 €5/5 | 1% of checks | Mon around 07:00 | 2026-11-16 11:10 |
 | PLO €25/50 | 1% of checks | Thu around 20:00 | 2026-11-12 06:40 |
-| Dealer's Choice €2/2 | 6% of checks | Thu around 16:00 | 2026-11-27 19:00 |
+| Dealer's Choice €2/2 | 6% of checks | Thu around 16:00 | 2026-11-29 16:30 |
 
 ---
 The numbers count Bratislava only (Banco's list also shows Košice, kept in words above). Banco shows no seat counts, so tables show players only.
