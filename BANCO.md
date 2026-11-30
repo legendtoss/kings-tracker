@@ -2,19 +2,19 @@
 
 Checks [its website](https://bancocasino.sk/ba/en) together with King's, about every 10 minutes. All times are **Czech time** (same as Poland and Slovakia). Back to [King's](README.md).
 
-**Last check:** 2026-11-30 23:20 — ✅ OK  
-**Checks so far:** 6934 successful out of 7483 (since 2026-10-10)
+**Last check:** 2026-11-30 23:30 — ✅ OK  
+**Checks so far:** 6935 successful out of 7484 (since 2026-10-10)
 
-## Tables running at 2026-11-30 23:20
+## Tables running at 2026-11-30 23:30
 
 ```
 NLH      €1/3     8 players
 NLH      €1/3     8 players
-PLO 4/5  €2/2     4 players
+PLO 5/6  €5/5     2 players
 ```
-**NLH:** 16 players at 2 tables · **PLO 4/5:** 4 players at 1 table
+**NLH:** 16 players at 2 tables · **PLO 5/6:** 2 players at 1 table
 
-*The whole list (Banco also shows its Košice casino; the numbers above are Bratislava only):* Bratislava: PLO 4/5 €2/2 4 players (buy-in €100), NLH €1/3 8 players (buy-in €100), NLH €1/3 8 players (buy-in €100)  
+*The whole list (Banco also shows its Košice casino; the numbers above are Bratislava only):* Bratislava: PLO 5/6 €5/5 2 players (buy-in €200), NLH €1/3 8 players (buy-in €100), NLH €1/3 8 players (buy-in €100)  
 **Tournaments running:** none
 
 **Note:** Since 13 Oct the tracker reads Banco's cash list and its live tournaments straight from where its page gets them; before that, its page's scripts didn't run in the tracker's browser, so those checks show as errors.
@@ -113,32 +113,32 @@ Seated players at each game's tables. 0 = that game wasn't running.
 
 🟩 most of the time · 🟨 sometimes · 🟥 rarely
 
-| Hour | NLH €1/3 | NLH €2/5 | PLO 4/5 €2/2 | PLO €25/50 | Dealer's Choice €2/2 | Checks |
-|:--|--:|--:|--:|--:|--:|--:|
-| 00:00 | 🟨 62% | 🟥 6% | 🟥 22% | 🟥 3% | 🟥 12% | 191 |
-| 01:00 | 🟨 62% | 🟥 6% | 🟥 19% | 🟥 3% | 🟥 9% | 193 |
-| 02:00 | 🟨 58% | 🟥 4% | 🟥 18% | 🟥 3% | 🟥 9% | 199 |
-| 03:00 | 🟨 49% | 🟥 4% | 🟨 27% | 🟥 3% | 🟥 7% | 193 |
-| 04:00 | 🟨 39% | 🟥 3% | 🟥 21% | 🟥 3% | 🟥 4% | 190 |
-| 05:00 | 🟨 34% | 🟥 3% | 🟥 13% | 🟥 3% | 🟥 2% | 191 |
-| 06:00 | 🟥 24% | 🟥 5% | 🟥 9% | 🟥 3% | 🟥 0% | 191 |
-| 07:00 | 🟥 16% | 🟥 6% | 🟥 4% | 🟥 2% | 🟥 0% | 191 |
-| 08:00 | 🟥 6% | 🟥 0% | 🟥 2% | 🟥 0% | 🟥 0% | 192 |
-| 09:00 | 🟥 3% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 190 |
-| 10:00 | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 190 |
-| 11:00 | 🟥 1% | 🟥 0% | 🟥 1% | 🟥 0% | 🟥 0% | 191 |
-| 12:00 | 🟥 4% | 🟥 0% | 🟥 4% | 🟥 0% | 🟥 0% | 199 |
-| 13:00 | 🟥 3% | 🟥 0% | 🟥 3% | 🟥 0% | 🟥 0% | 198 |
-| 14:00 | 🟥 15% | 🟥 0% | 🟨 25% | 🟥 0% | 🟥 7% | 198 |
-| 15:00 | 🟥 14% | 🟥 0% | 🟨 25% | 🟥 0% | 🟥 16% | 197 |
-| 16:00 | 🟥 17% | 🟥 0% | 🟨 42% | 🟥 0% | 🟥 20% | 197 |
-| 17:00 | 🟨 25% | 🟥 0% | 🟨 48% | 🟥 0% | 🟥 22% | 193 |
-| 18:00 | 🟨 32% | 🟥 0% | 🟨 48% | 🟥 0% | 🟥 23% | 197 |
-| 19:00 | 🟨 34% | 🟥 0% | 🟨 50% | 🟥 1% | 🟥 21% | 197 |
-| 20:00 | 🟨 42% | 🟥 0% | 🟨 46% | 🟥 3% | 🟥 21% | 195 |
-| 21:00 | 🟨 55% | 🟥 3% | 🟨 51% | 🟥 3% | 🟥 21% | 198 |
-| 22:00 | 🟨 61% | 🟥 3% | 🟨 45% | 🟥 3% | 🟥 17% | 194 |
-| 23:00 | 🟨 62% | 🟥 3% | 🟨 32% | 🟥 3% | 🟥 16% | 192 |
+| Hour | NLH €1/3 | NLH €2/5 | PLO 4/5 €2/2 | PLO 5/6 €5/5 | PLO €25/50 | Dealer's Choice €2/2 | Checks |
+|:--|--:|--:|--:|--:|--:|--:|--:|
+| 00:00 | 🟨 62% | 🟥 6% | 🟥 22% | 🟥 0% | 🟥 3% | 🟥 12% | 191 |
+| 01:00 | 🟨 62% | 🟥 6% | 🟥 19% | 🟥 0% | 🟥 3% | 🟥 9% | 193 |
+| 02:00 | 🟨 58% | 🟥 4% | 🟥 18% | 🟥 0% | 🟥 3% | 🟥 9% | 199 |
+| 03:00 | 🟨 49% | 🟥 4% | 🟨 27% | 🟥 0% | 🟥 3% | 🟥 7% | 193 |
+| 04:00 | 🟨 39% | 🟥 3% | 🟥 21% | 🟥 0% | 🟥 3% | 🟥 4% | 190 |
+| 05:00 | 🟨 34% | 🟥 3% | 🟥 13% | 🟥 0% | 🟥 3% | 🟥 2% | 191 |
+| 06:00 | 🟥 24% | 🟥 5% | 🟥 9% | 🟥 0% | 🟥 3% | 🟥 0% | 191 |
+| 07:00 | 🟥 16% | 🟥 6% | 🟥 4% | 🟥 0% | 🟥 2% | 🟥 0% | 191 |
+| 08:00 | 🟥 6% | 🟥 0% | 🟥 2% | 🟥 0% | 🟥 0% | 🟥 0% | 192 |
+| 09:00 | 🟥 3% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 190 |
+| 10:00 | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 190 |
+| 11:00 | 🟥 1% | 🟥 0% | 🟥 1% | 🟥 0% | 🟥 0% | 🟥 0% | 191 |
+| 12:00 | 🟥 4% | 🟥 0% | 🟥 4% | 🟥 0% | 🟥 0% | 🟥 0% | 199 |
+| 13:00 | 🟥 3% | 🟥 0% | 🟥 3% | 🟥 0% | 🟥 0% | 🟥 0% | 198 |
+| 14:00 | 🟥 15% | 🟥 0% | 🟨 25% | 🟥 0% | 🟥 0% | 🟥 7% | 198 |
+| 15:00 | 🟥 14% | 🟥 0% | 🟨 25% | 🟥 0% | 🟥 0% | 🟥 16% | 197 |
+| 16:00 | 🟥 17% | 🟥 0% | 🟨 42% | 🟥 0% | 🟥 0% | 🟥 20% | 197 |
+| 17:00 | 🟨 25% | 🟥 0% | 🟨 48% | 🟥 0% | 🟥 0% | 🟥 22% | 193 |
+| 18:00 | 🟨 32% | 🟥 0% | 🟨 48% | 🟥 0% | 🟥 0% | 🟥 23% | 197 |
+| 19:00 | 🟨 34% | 🟥 0% | 🟨 50% | 🟥 0% | 🟥 1% | 🟥 21% | 197 |
+| 20:00 | 🟨 42% | 🟥 0% | 🟨 46% | 🟥 0% | 🟥 3% | 🟥 21% | 195 |
+| 21:00 | 🟨 55% | 🟥 3% | 🟨 51% | 🟥 0% | 🟥 3% | 🟥 21% | 198 |
+| 22:00 | 🟨 61% | 🟥 3% | 🟨 45% | 🟥 0% | 🟥 3% | 🟥 17% | 194 |
+| 23:00 | 🟨 62% | 🟥 3% | 🟨 32% | 🟥 1% | 🟥 3% | 🟥 16% | 193 |
 
 ## Festivals, holidays and normal days
 
@@ -146,7 +146,7 @@ Average seated players per check on each kind of day, in total and for NLH and O
 
 | Days | Dates | Checks | Players | NLH | Omaha | vs normal, same hour |
 |:--|:--|--:|--:|--:|--:|--:|
-| Normal days | 13 Oct – 30 Nov (33 days) | 4657 | 4.8 | 2.6 | 1.6 | +0.0 |
+| Normal days | 13 Oct – 30 Nov (33 days) | 4658 | 4.8 | 2.6 | 1.6 | +0.0 |
 | 🎪 PPC festival | 4–16 Nov (13 days) | 1846 | 16.1 | 12.0 | 4.0 | +11.3 |
 | 📅 Public holidays | 23 Oct – 1 Nov (3 days) | 431 | 3.2 | 1.8 | 1.3 | -1.5 |
 
@@ -154,12 +154,13 @@ Average seated players per check on each kind of day, in total and for NLH and O
 
 | Game | Running in | Most often | Last seen |
 |:--|--:|:--|:--|
-| NLH €1/3 | 41% of checks | Thu around 01:00 | 2026-11-30 23:20 |
+| NLH €1/3 | 41% of checks | Thu around 01:00 | 2026-11-30 23:30 |
 | NLH €2/5 | 4% of checks | Sat around 07:00 | 2026-11-11 18:10 |
 | PLO €2/2 | 0% of checks | Thu around 02:00 | 2026-11-05 03:30 |
 | PLO 4/5 €2/2 | 30% of checks | Tue around 18:00 | 2026-11-30 23:20 |
 | PLO €2/5 | 0% of checks | Sun around 23:00 | 2026-11-09 03:30 |
 | PLO 4/5 €5/5 | 1% of checks | Mon around 07:00 | 2026-11-16 11:10 |
+| PLO 5/6 €5/5 | 0% of checks | Mon around 23:00 | 2026-11-30 23:30 |
 | PLO €25/50 | 1% of checks | Thu around 20:00 | 2026-11-12 06:40 |
 | Dealer's Choice €2/2 | 7% of checks | Sun around 17:00 | 2026-11-30 15:50 |
 
