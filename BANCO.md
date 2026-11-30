@@ -2,10 +2,10 @@
 
 Checks [its website](https://bancocasino.sk/ba/en) together with King's, about every 10 minutes. All times are **Czech time** (same as Poland and Slovakia). Back to [King's](README.md).
 
-**Last check:** 2026-11-30 07:50 — ✅ OK  
-**Checks so far:** 6842 successful out of 7390 (since 2026-10-10)
+**Last check:** 2026-11-30 08:00 — ✅ OK  
+**Checks so far:** 6843 successful out of 7391 (since 2026-10-10)
 
-## Tables running at 2026-11-30 07:50
+## Tables running at 2026-11-30 08:00
 
 No tables were running.
 
@@ -118,7 +118,7 @@ Seated players at each game's tables. 0 = that game wasn't running.
 | 05:00 | 🟨 34% | 🟥 3% | 🟥 13% | 🟥 3% | 🟥 2% | 191 |
 | 06:00 | 🟥 24% | 🟥 5% | 🟥 9% | 🟥 3% | 🟥 0% | 191 |
 | 07:00 | 🟥 16% | 🟥 6% | 🟥 4% | 🟥 2% | 🟥 0% | 191 |
-| 08:00 | 🟥 6% | 🟥 0% | 🟥 2% | 🟥 0% | 🟥 0% | 186 |
+| 08:00 | 🟥 6% | 🟥 0% | 🟥 2% | 🟥 0% | 🟥 0% | 187 |
 | 09:00 | 🟥 3% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 184 |
 | 10:00 | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 184 |
 | 11:00 | 🟥 1% | 🟥 0% | 🟥 1% | 🟥 0% | 🟥 0% | 185 |
@@ -141,7 +141,7 @@ Average seated players per check on each kind of day, in total and for NLH and O
 
 | Days | Dates | Checks | Players | NLH | Omaha | vs normal, same hour |
 |:--|:--|--:|--:|--:|--:|--:|
-| Normal days | 13 Oct – 30 Nov (33 days) | 4565 | 4.7 | 2.5 | 1.5 | +0.0 |
+| Normal days | 13 Oct – 30 Nov (33 days) | 4566 | 4.7 | 2.5 | 1.5 | +0.0 |
 | 🎪 PPC festival | 4–16 Nov (13 days) | 1846 | 16.1 | 12.0 | 4.0 | +11.4 |
 | 📅 Public holidays | 23 Oct – 1 Nov (3 days) | 431 | 3.2 | 1.8 | 1.3 | -1.4 |
 
