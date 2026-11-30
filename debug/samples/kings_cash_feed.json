@@ -1,6 +1,6 @@
 {
- "saved_on": "2026-11-30",
- "records": 14,
+ "saved_on": "2026-12-01",
+ "records": 3,
  "fields": [
   "gameProfile",
   "gameType",
@@ -15,10 +15,10 @@
  "sample": [
   {
    "status": "PLAYING",
-   "startTime": "2026-11-29T21:05:59",
-   "startPlayingTime": "2026-11-29T21:08:06",
+   "startTime": "2026-11-30T23:44:06",
+   "startPlayingTime": "2026-11-30T23:44:10",
    "seatCount": 8,
-   "playerCount": 5,
+   "playerCount": 8,
    "gameType": {
     "id": 9,
     "name": "Omaha Poker"
@@ -35,8 +35,8 @@
     "blindsFormatted": "€ 5/5"
    },
    "table": {
-    "id": 26,
-    "name": "PK40",
+    "id": 34,
+    "name": "PK48",
     "type": "CASH_GAME",
     "zone": {
      "id": 8,
@@ -47,72 +47,8 @@
   },
   {
    "status": "PLAYING",
-   "startTime": "2026-11-29T17:57:38",
-   "startPlayingTime": "2026-11-29T18:02:07",
-   "seatCount": 8,
-   "playerCount": 8,
-   "gameType": {
-    "id": 10,
-    "name": "No Limit Holdem"
-   },
-   "gameProfile": {
-    "id": 142,
-    "name": "NLH 2-4",
-    "params": {
-     "smallBlind": 2,
-     "bigBlind": 4,
-     "buyInMin": null,
-     "buyInMax": null
-    },
-    "blindsFormatted": "€ 2/4"
-   },
-   "table": {
-    "id": 33,
-    "name": "PK47",
-    "type": "CASH_GAME",
-    "zone": {
-     "id": 8,
-     "name": "FABERGE"
-    }
-   },
-   "venue": 1
-  },
-  {
-   "status": "PLAYING",
-   "startTime": "2026-11-29T06:53:31",
-   "startPlayingTime": "2026-11-29T06:53:35",
-   "seatCount": 8,
-   "playerCount": 8,
-   "gameType": {
-    "id": 10,
-    "name": "No Limit Holdem"
-   },
-   "gameProfile": {
-    "id": 147,
-    "name": "NLH 1-2",
-    "params": {
-     "smallBlind": 1,
-     "bigBlind": 2,
-     "buyInMin": null,
-     "buyInMax": null
-    },
-    "blindsFormatted": "€ 1/2"
-   },
-   "table": {
-    "id": 42,
-    "name": "PK56",
-    "type": "CASH_GAME",
-    "zone": {
-     "id": 8,
-     "name": "FABERGE"
-    }
-   },
-   "venue": 1
-  },
-  {
-   "status": "PLAYING",
-   "startTime": "2026-11-29T06:53:46",
-   "startPlayingTime": "2026-11-29T06:53:50",
+   "startTime": "2026-11-30T19:03:12",
+   "startPlayingTime": "2026-11-30T19:17:00",
    "seatCount": 8,
    "playerCount": 7,
    "gameType": {
@@ -143,10 +79,10 @@
   },
   {
    "status": "PLAYING",
-   "startTime": "2026-11-29T12:23:41",
-   "startPlayingTime": "2026-11-29T12:27:45",
+   "startTime": "2026-11-30T20:11:33",
+   "startPlayingTime": "2026-11-30T20:13:22",
    "seatCount": 8,
-   "playerCount": 7,
+   "playerCount": 8,
    "gameType": {
     "id": 10,
     "name": "No Limit Holdem"

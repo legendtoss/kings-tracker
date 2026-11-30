@@ -2,10 +2,10 @@
 
 Checks [its website](https://bancocasino.sk/ba/en) together with King's, about every 10 minutes. All times are **Czech time** (same as Poland and Slovakia). Back to [King's](README.md).
 
-**Last check:** 2026-11-30 23:50 — ✅ OK  
-**Checks so far:** 6937 successful out of 7486 (since 2026-10-10)
+**Last check:** 2026-12-01 00:00 — ✅ OK  
+**Checks so far:** 6938 successful out of 7487 (since 2026-10-10)
 
-## Tables running at 2026-11-30 23:50
+## Tables running at 2026-12-01 00:00
 
 ```
 NLH      €1/3     8 players
@@ -21,7 +21,7 @@ PLO 5/6  €5/5     2 players
 
 ## Festivals and schedule
 
-- **Coming up:** 🎪 **Masters festival**, 1–7 Dec (festival) — €170 main event 1–7 Dec; €550 SPT Challenger 4–5 Dec; €550 10-Game Mix 4–6 Dec · Omaha: €250 PLO Masters Main Event 8-Max (3–5 Dec); €60 PLO Nightly Turbo (2 Dec 21:00); €150 NLH/PLO level of each (3 Dec 21:00); €130 PLO Masters Mystery Bounty (4 Dec 16:00); €150 Big O Masters (5 Dec 19:00); €60 PLO 4/5/6 Masters 7-Max (6 Dec 20:00)
+- **Now:** 🎪 **Masters festival**, 1–7 Dec (festival) — €170 main event 1–7 Dec; €550 SPT Challenger 4–5 Dec; €550 10-Game Mix 4–6 Dec · Omaha: €250 PLO Masters Main Event 8-Max (3–5 Dec); €60 PLO Nightly Turbo (2 Dec 21:00); €150 NLH/PLO level of each (3 Dec 21:00); €130 PLO Masters Mystery Bounty (4 Dec 16:00); €150 Big O Masters (5 Dec 19:00); €60 PLO 4/5/6 Masters 7-Max (6 Dec 20:00)
 
 **Omaha tournaments in the next 14 days** (from `hendonmob.txt`):
 
@@ -40,7 +40,7 @@ PLO 5/6  €5/5     2 players
 
 ## Busiest times so far
 
-*Normal days only: 2277 checks during festivals, cash-game events or public holidays are compared separately in “Festivals, holidays and normal days” below.*
+*Normal days only: 2278 checks during festivals, cash-game events or public holidays are compared separately in “Festivals, holidays and normal days” below.*
 
 Day, hour and average seated players (only day-hour slots seen on at least 2 different dates).
 
@@ -148,19 +148,20 @@ Average seated players per check on each kind of day, in total and for NLH and O
 |:--|:--|--:|--:|--:|--:|--:|
 | Normal days | 13 Oct – 30 Nov (33 days) | 4660 | 4.8 | 2.6 | 1.6 | +0.0 |
 | 🎪 PPC festival | 4–16 Nov (13 days) | 1846 | 16.1 | 12.0 | 4.0 | +11.3 |
+| 🎪 Masters festival | 1 Dec (1 day) | 1 | 18.0 | 16.0 | 2.0 | +9.0 |
 | 📅 Public holidays | 23 Oct – 1 Nov (3 days) | 431 | 3.2 | 1.8 | 1.3 | -1.5 |
 
 ## All games seen
 
 | Game | Running in | Most often | Last seen |
 |:--|--:|:--|:--|
-| NLH €1/3 | 41% of checks | Thu around 01:00 | 2026-11-30 23:50 |
+| NLH €1/3 | 41% of checks | Thu around 01:00 | 2026-12-01 00:00 |
 | NLH €2/5 | 4% of checks | Sat around 07:00 | 2026-11-11 18:10 |
 | PLO €2/2 | 0% of checks | Thu around 02:00 | 2026-11-05 03:30 |
 | PLO 4/5 €2/2 | 30% of checks | Tue around 18:00 | 2026-11-30 23:20 |
 | PLO €2/5 | 0% of checks | Sun around 23:00 | 2026-11-09 03:30 |
 | PLO 4/5 €5/5 | 1% of checks | Mon around 07:00 | 2026-11-16 11:10 |
-| PLO 5/6 €5/5 | 0% of checks | Mon around 23:00 | 2026-11-30 23:50 |
+| PLO 5/6 €5/5 | 0% of checks | Mon around 23:00 | 2026-12-01 00:00 |
 | PLO €25/50 | 1% of checks | Thu around 20:00 | 2026-11-12 06:40 |
 | Dealer's Choice €2/2 | 7% of checks | Sun around 17:00 | 2026-11-30 15:50 |
 
