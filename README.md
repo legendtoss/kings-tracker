@@ -2,23 +2,24 @@
 
 Checks King's live cash games and tournaments about every 10 minutes and updates this page by itself. All times are **Czech time** (same as Poland). Also tracking: [King's Prague](KINGS_PRAGUE.md) · [Card Casino Šamorín](CARD_CASINO.md) · [Grand Casino Aš](GRAND_CASINO_AS.md) · [Banco Casino Bratislava](BANCO.md) · [Olympic Park Tallinn](OLYMPIC_TALLINN.md) · [Olympic Voodoo Riga](OLYMPIC_RIGA.md) · [Olympic Casino Vilnius](OLYMPIC_VILNIUS.md).
 
-**Right now:** King's: 3 tables, 17 players · [King's Prague](KINGS_PRAGUE.md): 0 tables, 0 players · [Card Casino Šamorín](CARD_CASINO.md) 💵 Cash game days: NLH/PLO €5/5: 1 table, 8 players · [Grand Casino Aš](GRAND_CASINO_AS.md): 0 tables running · [Olympic Park Tallinn](OLYMPIC_TALLINN.md): couldn't be read at 19:00 · [Olympic Voodoo Riga](OLYMPIC_RIGA.md): blocked at 19:00 · [Olympic Vilnius](OLYMPIC_VILNIUS.md): couldn't be read at 19:00 · [Banco](BANCO.md): 3 tables, 23 players
+**Right now:** King's: 4 tables, 19 players · [King's Prague](KINGS_PRAGUE.md): 0 tables, 0 players · [Card Casino Šamorín](CARD_CASINO.md) 💵 Cash game days: NLH/PLO €5/5: 1 table, 8 players · [Grand Casino Aš](GRAND_CASINO_AS.md): 0 tables running · [Olympic Park Tallinn](OLYMPIC_TALLINN.md): couldn't be read at 19:00 · [Olympic Voodoo Riga](OLYMPIC_RIGA.md): blocked at 19:00 · [Olympic Vilnius](OLYMPIC_VILNIUS.md): couldn't be read at 19:00 · [Banco](BANCO.md): 3 tables, 23 players
 
 **🎯 Omaha right now:** King's Rozvadov: PLO5 €5/5 (2 players) · [Banco Casino Bratislava](BANCO.md): PLO 4/5 €2/2 ×2 (15 players)
 
-**Last check:** 2026-11-30 19:00 — ✅ OK (data feed)  
-**Last 24 h:** 145 of 145 checks OK, longest gap 0 h 10 min · **Collecting since:** 2026-10-06 (7435 good checks)
+**Last check:** 2026-11-30 19:10 — ✅ OK (data feed)  
+**Last 24 h:** 145 of 145 checks OK, longest gap 0 h 10 min · **Collecting since:** 2026-10-06 (7436 good checks)
 
-## Tables running at 2026-11-30 19:00
+## Tables running at 2026-11-30 19:10
 
 ```
 NLH   €1/2     7/8 players
 NLH   €1/2     8/8 players
+NLH   €1/2     2/8 players
 PLO5  €5/5     2/8 players
 ```
-**NLH:** 15 players at 2 tables · **PLO5:** 2 players at 1 table
+**NLH:** 17 players at 3 tables · **PLO5:** 2 players at 1 table
 
-**Tournaments in play:** German Poker Masters 1MILLION - Final Day (NLH, €285, 15 of 4121 left, level 32, blinds 250000/500000/500000) · GPM High Roller - Final Day (NLH, €600, 12 of 271 left, level 19, blinds 30000/60000/60000) · GPM Knockout Closer (Bounty 50 ) (NLH, €100, €50 bounty, 91 of 154 left, late reg open, level 6, blinds 400/800/800)
+**Tournaments in play:** German Poker Masters 1MILLION - Final Day (NLH, €285, 15 of 4121 left, level 32, blinds 250000/500000/500000) · GPM High Roller - Final Day (NLH, €600, 12 of 271 left, level 19, blinds 30000/60000/60000) · GPM Knockout Closer (Bounty 50 ) (NLH, €100, €50 bounty, 90 of 164 left, late reg open, level 6, blinds 400/800/800)
 
 ## Festivals and schedule
 
@@ -182,7 +183,7 @@ Seated players at each game's tables. 0 = that game wasn't running.
 | 16:00 | 🟩 96% | 🟨 32% | 🟥 2% | 🟨 62% | 🟨 43% | 🟥 3% | 🟥 4% | 🟥 0% | 224 |
 | 17:00 | 🟩 95% | 🟨 31% | 🟥 7% | 🟨 71% | 🟨 58% | 🟥 3% | 🟥 4% | 🟥 0% | 221 |
 | 18:00 | 🟩 98% | 🟨 45% | 🟥 7% | 🟨 70% | 🟨 63% | 🟥 3% | 🟥 4% | 🟥 0% | 224 |
-| 19:00 | 🟩 97% | 🟨 52% | 🟥 6% | 🟨 72% | 🟨 68% | 🟥 2% | 🟥 7% | 🟥 0% | 221 |
+| 19:00 | 🟩 97% | 🟨 52% | 🟥 6% | 🟨 72% | 🟨 68% | 🟥 2% | 🟥 7% | 🟥 0% | 222 |
 | 20:00 | 🟩 99% | 🟨 56% | 🟥 4% | 🟨 71% | 🟨 71% | 🟥 3% | 🟥 8% | 🟥 0% | 220 |
 | 21:00 | 🟩 99% | 🟨 56% | 🟥 7% | 🟨 71% | 🟨 60% | 🟥 3% | 🟥 12% | 🟥 0% | 222 |
 | 22:00 | 🟩 99% | 🟨 51% | 🟥 9% | 🟩 82% | 🟨 67% | 🟥 2% | 🟥 15% | 🟥 0% | 220 |
@@ -194,9 +195,9 @@ Average seated players per check on each kind of day, in total and for NLH and O
 
 | Days | Dates | Checks | Players | NLH | Omaha | vs normal, same hour |
 |:--|:--|--:|--:|--:|--:|--:|
-| Normal days | 6 Oct – 30 Nov (40 days) | 5182 | 34.8 | 24.3 | 10.5 | +0.0 |
+| Normal days | 6 Oct – 30 Nov (40 days) | 5183 | 34.8 | 24.3 | 10.5 | +0.0 |
 | ↳ with an Omaha tournament on the schedule | 10–23 Oct (3 days) | 428 | 50.5 | 36.7 | 13.8 | +16.4 |
-| ↳ without one | 7 Oct – 30 Nov (36 days) | 4697 | 33.5 | 23.3 | 10.2 | -1.4 |
+| ↳ without one | 7 Oct – 30 Nov (36 days) | 4698 | 33.5 | 23.3 | 10.2 | -1.4 |
 | 🎪 WSOP Super Circuit | 28 Oct – 11 Nov (15 days) | 2150 | 30.4 | 17.6 | 12.7 | -3.7 |
 | 📅 Public holidays | 17 Nov (1 day) | 103 | 13.2 | 13.0 | 0.2 | -28.2 |
 
@@ -208,7 +209,7 @@ Cash players grouped by how many players were still in tournaments at the time. 
 |:--|--:|--:|--:|
 | none | 3940 | 21 | -2 |
 | 1–49 | 1325 | 25 | -21 |
-| 50–149 | 998 | 49 | +4 |
+| 50–149 | 999 | 49 | +4 |
 | 150 or more | 1016 | 76 | +34 |
 
 ### Cash games by tournament type
@@ -218,7 +219,7 @@ NLH and PLO cash players depending on which tournament games were running. The g
 | Tournaments in play | Checks | NLH cash players | vs usual | PLO cash players | vs usual |
 |:--|--:|--:|--:|--:|--:|
 | none | 3940 | 13 | -3 | 8 | +0 |
-| only NLH tournaments | 3025 | 31 | +1 | 14 | -1 |
+| only NLH tournaments | 3026 | 31 | +1 | 14 | -1 |
 | a PLO tournament | 231 | 52 | +23 | 21 | +6 |
 | other tournament games | 83 | 50 | +30 | 22 | +13 |
 
@@ -226,13 +227,13 @@ NLH and PLO cash players depending on which tournament games were running. The g
 
 | Game | Running in | Most often | Last seen |
 |:--|--:|:--|:--|
-| NLH €1/2 | 81% of checks | Sun around 02:00 | 2026-11-30 19:00 |
+| NLH €1/2 | 81% of checks | Sun around 02:00 | 2026-11-30 19:10 |
 | NLH €2/4 | 34% of checks | Sat around 01:00 | 2026-11-30 09:40 |
 | NLH €5/10 | 7% of checks | Sat around 23:00 | 2026-11-27 18:30 |
 | NLH €10/25 | 3% of checks | Thu around 01:00 | 2026-11-08 08:30 |
 | NLH €25/50 | 0% of checks | Fri around 05:00 | 2026-11-07 07:50 |
 | PLO €2/2 | 49% of checks | Sun around 02:00 | 2026-11-30 18:40 |
-| PLO5 €5/5 | 50% of checks | Sat around 23:00 | 2026-11-30 19:00 |
+| PLO5 €5/5 | 50% of checks | Sat around 23:00 | 2026-11-30 19:10 |
 | PLO6 €5/5 | 0% of checks | Thu around 04:00 | 2026-11-26 04:00 |
 | PLO5 €5/10 | 1% of checks | Sat around 16:00 | 2026-11-09 06:20 |
 | PLO5 €10/10 | 15% of checks | Fri around 23:00 | 2026-11-29 01:50 |
@@ -248,9 +249,9 @@ The most recent ones. The game is read from the tournament's name.
 
 | Tournament | Game | Buy-in | Entries | Seen |
 |:--|:--|--:|--:|:--|
-| German Poker Masters 1MILLION - Final Day | NLH | €285 | 4121 | 2026-11-30 14:00 → 11-30 19:00 |
-| GPM High Roller - Final Day | NLH | €600 | 271 | 2026-11-30 15:00 → 11-30 19:00 |
-| GPM Knockout Closer (Bounty 50 ) | NLH | €100 | 154 | 2026-11-30 17:00 → 11-30 19:00 |
+| German Poker Masters 1MILLION - Final Day | NLH | €285 | 4121 | 2026-11-30 14:00 → 11-30 19:10 |
+| GPM High Roller - Final Day | NLH | €600 | 271 | 2026-11-30 15:00 → 11-30 19:10 |
+| GPM Knockout Closer (Bounty 50 ) | NLH | €100 | 164 | 2026-11-30 17:00 → 11-30 19:10 |
 | GPM High Roller - Day 1 | NLH | €600 | 271 | 2026-11-29 18:00 → 11-30 04:40 |
 | GPM 1Million - Day 2 | NLH | €285 | 4121 | 2026-11-29 17:00 → 11-30 03:40 |
 | GPM 1MILLION - Day 1 Flip and Go Pineapple | Pineapple | €285 | 210 | 2026-11-29 13:30 → 11-29 16:40 |
@@ -268,14 +269,14 @@ The most recent ones. The game is read from the tournament's name.
 
 | Room | Last check | OK in the last 24 h | Most common problem |
 |:--|:--|--:|:--|
-| King's Rozvadov | ✅ 11-30 19:00 | 145 of 145 | · |
-| [King's Prague](KINGS_PRAGUE.md) | ✅ 11-30 19:00 | 145 of 145 | · |
-| [Grand Casino Aš](GRAND_CASINO_AS.md) | ✅ 11-30 19:00 | 145 of 145 | · |
-| [Card Casino Šamorín](CARD_CASINO.md) | ✅ 11-30 19:00 | 129 of 145 | Card Casino's site didn't answer |
-| [Banco Casino Bratislava](BANCO.md) | ✅ 11-30 19:00 | 144 of 145 | HTTPError: HTTP Error 429: Too Many Requests |
-| [Olympic Park Tallinn](OLYMPIC_TALLINN.md) | ⚠️ 11-30 19:00 | 0 of 49 | couldn't read the cash games table (page saved for a closer look) |
-| [Olympic Voodoo Riga](OLYMPIC_RIGA.md) | ⚠️ 11-30 19:00 | 0 of 49 | couldn't read the cash games table (page saved for a closer look) |
-| [Olympic Casino Vilnius](OLYMPIC_VILNIUS.md) | ⚠️ 11-30 19:00 | 0 of 49 | couldn't read the cash games table (page saved for a closer look) |
+| King's Rozvadov | ✅ 11-30 19:10 | 145 of 145 | · |
+| [King's Prague](KINGS_PRAGUE.md) | ✅ 11-30 19:10 | 145 of 145 | · |
+| [Grand Casino Aš](GRAND_CASINO_AS.md) | ✅ 11-30 19:10 | 145 of 145 | · |
+| [Card Casino Šamorín](CARD_CASINO.md) | ✅ 11-30 19:10 | 129 of 145 | Card Casino's site didn't answer |
+| [Banco Casino Bratislava](BANCO.md) | ✅ 11-30 19:10 | 144 of 145 | HTTPError: HTTP Error 429: Too Many Requests |
+| [Olympic Park Tallinn](OLYMPIC_TALLINN.md) | ⚠️ 11-30 19:00 | 0 of 48 | couldn't read the cash games table (page saved for a closer look) |
+| [Olympic Voodoo Riga](OLYMPIC_RIGA.md) | ⚠️ 11-30 19:00 | 0 of 48 | couldn't read the cash games table (page saved for a closer look) |
+| [Olympic Casino Vilnius](OLYMPIC_VILNIUS.md) | ⚠️ 11-30 19:00 | 0 of 48 | couldn't read the cash games table (page saved for a closer look) |
 
 ---
 Raw data: the `data` folder, one CSV file per month. To open one in Excel, use Data → From Text/CSV (double-clicking puts everything in one column in Polish Excel). The tracker is `tracker.py`; its schedule is in `.github/workflows/track.yml`.  
