@@ -2,10 +2,10 @@
 
 Reads [Grand Casino Aš's live cash games](https://www.grandcasinoas.eu/en/poker/poker-live) every 10 minutes and its [current tournaments](https://www.grandcasinoas.eu/en/poker) every 30 minutes. All times are **Czech time** (same as Poland). Back to [King's](README.md).
 
-**Last check:** 2026-11-30 15:00 — ✅ OK  
-**Last 24 h:** 145 of 145 checks OK, longest gap 0 h 10 min · **Collecting since:** 2026-10-10 (7420 good checks)
+**Last check:** 2026-11-30 15:10 — ✅ OK  
+**Last 24 h:** 145 of 145 checks OK, longest gap 0 h 10 min · **Collecting since:** 2026-10-10 (7421 good checks)
 
-## Cash games at 2026-11-30 15:00
+## Cash games at 2026-11-30 15:10
 
 No cash games listed.
 
@@ -73,7 +73,7 @@ Average number of running tables (Grand Casino Aš shows which games run, not ho
 | 12:00 | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 188 |
 | 13:00 | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 186 |
 | 14:00 | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 186 |
-| 15:00 | 🟥 1% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 181 |
+| 15:00 | 🟥 1% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 182 |
 | 16:00 | 🟥 8% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 180 |
 | 17:00 | 🟥 7% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 178 |
 | 18:00 | 🟥 9% | 🟥 2% | 🟥 0% | 🟥 0% | 🟥 0% | 179 |
@@ -89,9 +89,9 @@ Average running tables per check on each kind of day, in total and for NLH and O
 
 | Days | Dates | Checks | Tables | NLH | Omaha | vs normal, same hour |
 |:--|:--|--:|--:|--:|--:|--:|
-| Normal days | 10 Oct – 30 Nov (31 days) | 4406 | 0.3 | 0.3 | 0.0 | +0.0 |
+| Normal days | 10 Oct – 30 Nov (31 days) | 4407 | 0.3 | 0.3 | 0.0 | +0.0 |
 | ↳ with an Omaha tournament on the schedule | 30 Oct – 27 Nov (3 days) | 432 | 0.7 | 0.6 | 0.0 | +0.4 |
-| ↳ without one | 10 Oct – 30 Nov (28 days) | 3974 | 0.3 | 0.2 | 0.0 | -0.0 |
+| ↳ without one | 10 Oct – 30 Nov (28 days) | 3975 | 0.3 | 0.2 | 0.0 | -0.0 |
 | 🎪 PLO festival | 15–18 Oct (4 days) | 578 | 0.5 | 0.3 | 0.1 | +0.2 |
 | 🎪 GRND festival | 4–15 Nov (12 days) | 1718 | 1.2 | 1.0 | 0.2 | +0.9 |
 | 📅 Public holidays | 28 Oct – 18 Nov (5 days) | 718 | 0.4 | 0.4 | 0.0 | +0.1 |
