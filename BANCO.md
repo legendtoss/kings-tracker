@@ -2,10 +2,10 @@
 
 Checks [its website](https://bancocasino.sk/ba/en) together with King's, about every 10 minutes. All times are **Czech time** (same as Poland and Slovakia). Back to [King's](README.md).
 
-**Last check:** 2026-12-01 06:00 — ✅ OK  
-**Checks so far:** 6973 successful out of 7523 (since 2026-10-10)
+**Last check:** 2026-12-01 06:10 — ✅ OK  
+**Checks so far:** 6974 successful out of 7524 (since 2026-10-10)
 
-## Tables running at 2026-12-01 06:00
+## Tables running at 2026-12-01 06:10
 
 ```
 NLH  €1/3     8 players
@@ -38,7 +38,7 @@ NLH  €1/3     8 players
 
 ## Busiest times so far
 
-*Normal days only: 2313 checks during festivals, cash-game events or public holidays are compared separately in “Festivals, holidays and normal days” below.*
+*Normal days only: 2314 checks during festivals, cash-game events or public holidays are compared separately in “Festivals, holidays and normal days” below.*
 
 Day, hour and average seated players (only day-hour slots seen on at least 2 different dates).
 
@@ -146,14 +146,14 @@ Average seated players per check on each kind of day, in total and for NLH and O
 |:--|:--|--:|--:|--:|--:|--:|
 | Normal days | 13 Oct – 30 Nov (33 days) | 4660 | 4.8 | 2.6 | 1.6 | +0.0 |
 | 🎪 PPC festival | 4–16 Nov (13 days) | 1846 | 16.1 | 12.0 | 4.0 | +11.3 |
-| 🎪 Masters festival | 1 Dec (1 day) | 36 | 13.6 | 12.6 | 1.0 | +6.8 |
+| 🎪 Masters festival | 1 Dec (1 day) | 37 | 13.4 | 12.4 | 1.0 | +6.8 |
 | 📅 Public holidays | 23 Oct – 1 Nov (3 days) | 431 | 3.2 | 1.8 | 1.3 | -1.5 |
 
 ## All games seen
 
 | Game | Running in | Most often | Last seen |
 |:--|--:|:--|:--|
-| NLH €1/3 | 42% of checks | Thu around 01:00 | 2026-12-01 06:00 |
+| NLH €1/3 | 42% of checks | Thu around 01:00 | 2026-12-01 06:10 |
 | NLH €2/5 | 4% of checks | Sat around 07:00 | 2026-11-11 18:10 |
 | PLO €2/2 | 0% of checks | Thu around 02:00 | 2026-11-05 03:30 |
 | PLO 4/5 €2/2 | 30% of checks | Tue around 18:00 | 2026-12-01 02:00 |
