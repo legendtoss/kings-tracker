@@ -2,14 +2,14 @@
 
 Prague's tables come in the same King's data feed as Rozvadov's, so they're read at every check (about every 10 minutes) without any extra visits, together with Prague's tournament clocks. All times are **Czech time** (same as Poland). Back to [King's Rozvadov](README.md).
 
-**Last check:** 2026-12-01 23:50 — ✅ OK  
-**Last 24 h:** 145 of 145 checks OK, longest gap 0 h 10 min · **Collecting since:** 2026-10-17 (6271 good checks)
+**Last check:** 2026-12-02 00:00 — ✅ OK  
+**Last 24 h:** 145 of 145 checks OK, longest gap 0 h 10 min · **Collecting since:** 2026-10-17 (6272 good checks)
 
-## Tables running at 2026-12-01 23:50
+## Tables running at 2026-12-02 00:00
 
 ```
-NLH   €2/4     7/8 players
 NLH   €2/4     8/8 players
+NLH   €2/4     7/8 players
 PLO5  €5/5     8/8 players
 ```
 **NLH:** 15 players at 2 tables · **PLO5:** 8 players at 1 table
@@ -18,15 +18,15 @@ PLO5  €5/5     8/8 players
 
 ## Festivals and schedule
 
-- **Coming up:** 🎪 **EPT Prague**, 2–13 Dec (festival) — PokerStars Open €1,650 2–7 Dec; €5,300 EPT Main Event 7–13 Dec; €3,200 EPT Mystery Bounty 9–11 Dec; €10,300 EPT High Roller 11–13 Dec
+- **Now:** 🎪 **EPT Prague**, 2–13 Dec (festival) — PokerStars Open €1,650 2–7 Dec; €5,300 EPT Main Event 7–13 Dec; €3,200 EPT Mystery Bounty 9–11 Dec; €10,300 EPT High Roller 11–13 Dec
 
 No Omaha tournaments on the schedule in the next 14 days.
 
-**Public holidays in the next 30 days** where most players come from (Czechia, Germany): Thu 24 Dec: Christmas Eve (Czechia) · Fri 25 Dec: Christmas Day (Czechia, Germany) · Sat 26 Dec: Second Day of Christmas (Czechia, Germany).
+**Public holidays in the next 30 days** where most players come from (Czechia, Germany): Thu 24 Dec: Christmas Eve (Czechia) · Fri 25 Dec: Christmas Day (Czechia, Germany) · Sat 26 Dec: Second Day of Christmas (Czechia, Germany) · Fri 1 Jan: Independent Czech State Restoration Day (Czechia); New Year's Day (Czechia, Germany).
 
 ## Busiest times so far
 
-*Normal days only: 247 checks during festivals, cash-game events or public holidays are compared separately in “Festivals, holidays and normal days” below.*
+*Normal days only: 248 checks during festivals, cash-game events or public holidays are compared separately in “Festivals, holidays and normal days” below.*
 
 Day, hour and average seated players (only day-hour slots seen on at least 2 different dates).
 
@@ -103,16 +103,17 @@ Average seated players per check on each kind of day, in total and for NLH and O
 | Days | Dates | Checks | Players | NLH | Omaha | vs normal, same hour |
 |:--|:--|--:|--:|--:|--:|--:|
 | Normal days | 17 Oct – 1 Dec (44 days) | 6024 | 0.8 | 0.8 | 0.0 | +0.0 |
+| 🎪 EPT Prague | 2 Dec (1 day) | 1 | 23.0 | 15.0 | 8.0 | +19.4 |
 | 📅 Public holidays | 28 Oct – 17 Nov (2 days) | 247 | 0.0 | 0.0 | 0.0 | -0.9 |
 
 ## All games seen
 
 | Game | Running in | Most often | Last seen |
 |:--|--:|:--|:--|
-| NLH €2/4 | 13% of checks | Sat around 22:00 | 2026-12-01 23:50 |
+| NLH €2/4 | 13% of checks | Sat around 22:00 | 2026-12-02 00:00 |
 | NLH €5/10 | 0% of checks | Sat around 02:00 | 2026-11-28 02:50 |
 | PLO €2/2 | 1% of checks | Mon around 00:00 | 2026-10-27 01:30 |
-| PLO5 €5/5 | 0% of checks | Tue around 22:00 | 2026-12-01 23:50 |
+| PLO5 €5/5 | 0% of checks | Tue around 22:00 | 2026-12-02 00:00 |
 
 ## Tournaments seen
 
