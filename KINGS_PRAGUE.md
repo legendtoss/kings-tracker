@@ -2,16 +2,16 @@
 
 Prague's tables come in the same King's data feed as Rozvadov's, so they're read at every check (about every 10 minutes) without any extra visits, together with Prague's tournament clocks. All times are **Czech time** (same as Poland). Back to [King's Rozvadov](README.md).
 
-**Last check:** 2026-12-01 21:20 — ✅ OK  
-**Last 24 h:** 145 of 145 checks OK, longest gap 0 h 10 min · **Collecting since:** 2026-10-17 (6256 good checks)
+**Last check:** 2026-12-01 21:30 — ✅ OK  
+**Last 24 h:** 145 of 145 checks OK, longest gap 0 h 10 min · **Collecting since:** 2026-10-17 (6257 good checks)
 
-## Tables running at 2026-12-01 21:20
+## Tables running at 2026-12-01 21:30
 
 ```
-NLH  €2/4     5/8 players
+NLH  €2/4     6/8 players
 NLH  €2/4     8/8 players
 ```
-**NLH:** 13 players at 2 tables
+**NLH:** 14 players at 2 tables
 
 **Tournaments in play:** none
 
@@ -60,7 +60,7 @@ Seated players at each game's tables. 0 = that game wasn't running.
 | 18:00 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 19:00 | 0 | 1 | 0 | 0 | 0 | 1 | 2 | 1 |
 | 20:00 | 0 | 1 | 0 | 0 | 0 | 3 | 2 | 1 |
-| 21:00 | 0 | 1 | 0 | 1 | 3 | 4 | 2 | 2 |
+| 21:00 | 0 | 2 | 0 | 1 | 3 | 4 | 2 | 2 |
 | 22:00 | 2 | 1 | 0 | 2 | 5 | 5 | 2 | 3 |
 | 23:00 | 3 | 1 | 1 | 2 | 7 | 6 | 2 | 3 |
 
@@ -91,7 +91,7 @@ Seated players at each game's tables. 0 = that game wasn't running.
 | 18:00 | 🟥 9% | 🟥 0% | 🟥 0% | 🟥 0% | 254 |
 | 19:00 | 🟥 12% | 🟥 0% | 🟥 1% | 🟥 0% | 258 |
 | 20:00 | 🟥 22% | 🟥 0% | 🟥 0% | 🟥 0% | 263 |
-| 21:00 | 🟨 37% | 🟥 0% | 🟥 1% | 🟥 0% | 258 |
+| 21:00 | 🟨 37% | 🟥 0% | 🟥 1% | 🟥 0% | 259 |
 | 22:00 | 🟨 50% | 🟥 0% | 🟥 2% | 🟥 0% | 256 |
 | 23:00 | 🟨 52% | 🟥 0% | 🟥 3% | 🟥 0% | 256 |
 
@@ -101,14 +101,14 @@ Average seated players per check on each kind of day, in total and for NLH and O
 
 | Days | Dates | Checks | Players | NLH | Omaha | vs normal, same hour |
 |:--|:--|--:|--:|--:|--:|--:|
-| Normal days | 17 Oct – 1 Dec (44 days) | 6009 | 0.8 | 0.8 | 0.0 | -0.0 |
+| Normal days | 17 Oct – 1 Dec (44 days) | 6010 | 0.8 | 0.8 | 0.0 | +0.0 |
 | 📅 Public holidays | 28 Oct – 17 Nov (2 days) | 247 | 0.0 | 0.0 | 0.0 | -0.9 |
 
 ## All games seen
 
 | Game | Running in | Most often | Last seen |
 |:--|--:|:--|:--|
-| NLH €2/4 | 12% of checks | Sat around 22:00 | 2026-12-01 21:20 |
+| NLH €2/4 | 12% of checks | Sat around 22:00 | 2026-12-01 21:30 |
 | NLH €5/10 | 0% of checks | Sat around 02:00 | 2026-11-28 02:50 |
 | PLO €2/2 | 1% of checks | Mon around 00:00 | 2026-10-27 01:30 |
 | PLO5 €5/5 | 0% of checks | Mon around 02:00 | 2026-11-19 02:10 |
