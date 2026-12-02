@@ -221,3 +221,4 @@
 2026-12-02 12:30,Wed,12,ok,1,5,PLO 4/5 €2/2 5/0,Bratislava: PLO 4/5 €2/2 5 players (buy-in €100),
 2026-12-02 12:40,Wed,12,ok,1,5,PLO 4/5 €2/2 5/0,Bratislava: PLO 4/5 €2/2 5 players (buy-in €100),
 2026-12-02 12:50,Wed,12,ok,1,5,PLO 4/5 €2/2 5/0,Bratislava: PLO 4/5 €2/2 5 players (buy-in €100),"BCM Main Event  Day 1/B, starts at 18:00, buy-in €170, €250000 GTD; BCM Satellite to ME (10x Ticket GTD), starts at 16:00, buy-in €35, €1700 GTD; BCM Satellite to SP Challenger High Roller (5x 550€ Ticket), starts at 19:00, buy-in €60, €2750 GTD"
+2026-12-02 13:00,Wed,13,error: HTTPError: HTTP Error 429: Too Many Requests,,,,,
