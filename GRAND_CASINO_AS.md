@@ -2,12 +2,14 @@
 
 Reads [Grand Casino Aš's live cash games](https://www.grandcasinoas.eu/en/poker/poker-live) every 10 minutes and its [current tournaments](https://www.grandcasinoas.eu/en/poker) every 30 minutes. All times are **Czech time** (same as Poland). Back to [King's](README.md).
 
-**Last check:** 2026-12-02 16:50 — ✅ OK  
-**Last 24 h:** 145 of 145 checks OK, longest gap 0 h 10 min · **Collecting since:** 2026-10-10 (7719 good checks)
+**Last check:** 2026-12-02 17:00 — ✅ OK  
+**Last 24 h:** 145 of 145 checks OK, longest gap 0 h 10 min · **Collecting since:** 2026-10-10 (7720 good checks)
 
-## Cash games at 2026-12-02 16:50
+## Cash games at 2026-12-02 17:00
 
-No cash games listed.
+```
+PLO/NLH           waiting
+```
 
 **Tournaments in play at 2026-11-29 19:00:** Isar Shutdown (NLH, €70, 2 of 68 left, level 24, blinds 40000/80000/80000)
 
@@ -75,7 +77,7 @@ Average number of running tables (Grand Casino Aš shows which games run, not ho
 | 14:00 | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 198 |
 | 15:00 | 🟥 1% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 198 |
 | 16:00 | 🟥 7% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 198 |
-| 17:00 | 🟥 7% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 190 |
+| 17:00 | 🟥 7% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 191 |
 | 18:00 | 🟥 9% | 🟥 2% | 🟥 0% | 🟥 0% | 🟥 0% | 191 |
 | 19:00 | 🟥 12% | 🟥 3% | 🟥 0% | 🟥 1% | 🟥 0% | 193 |
 | 20:00 | 🟥 17% | 🟥 1% | 🟥 0% | 🟥 3% | 🟥 0% | 193 |
@@ -89,9 +91,9 @@ Average running tables per check on each kind of day, in total and for NLH and O
 
 | Days | Dates | Checks | Tables | NLH | Omaha | vs normal, same hour |
 |:--|:--|--:|--:|--:|--:|--:|
-| Normal days | 10 Oct – 2 Dec (33 days) | 4705 | 0.3 | 0.2 | 0.0 | +0.0 |
+| Normal days | 10 Oct – 2 Dec (33 days) | 4706 | 0.3 | 0.2 | 0.0 | +0.0 |
 | ↳ with an Omaha tournament on the schedule | 30 Oct – 27 Nov (3 days) | 432 | 0.7 | 0.6 | 0.0 | +0.4 |
-| ↳ without one | 10 Oct – 2 Dec (30 days) | 4273 | 0.2 | 0.2 | 0.0 | -0.0 |
+| ↳ without one | 10 Oct – 2 Dec (30 days) | 4274 | 0.2 | 0.2 | 0.0 | -0.0 |
 | 🎪 PLO festival | 15–18 Oct (4 days) | 578 | 0.5 | 0.3 | 0.1 | +0.3 |
 | 🎪 GRND festival | 4–15 Nov (12 days) | 1718 | 1.2 | 1.0 | 0.2 | +0.9 |
 | 📅 Public holidays | 28 Oct – 18 Nov (5 days) | 718 | 0.4 | 0.4 | 0.0 | +0.1 |
