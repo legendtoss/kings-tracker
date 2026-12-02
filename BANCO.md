@@ -2,10 +2,10 @@
 
 Checks [its website](https://bancocasino.sk/ba/en) together with King's, about every 10 minutes. All times are **Czech time** (same as Poland and Slovakia). Back to [King's](README.md).
 
-**Last check:** 2026-12-02 14:20 — ✅ OK  
-**Checks so far:** 7163 successful out of 7717 (since 2026-10-10)
+**Last check:** 2026-12-02 14:30 — ✅ OK  
+**Checks so far:** 7164 successful out of 7718 (since 2026-10-10)
 
-## Tables running at 2026-12-02 14:20
+## Tables running at 2026-12-02 14:30
 
 ```
 PLO 4/5  €2/2     6 players
@@ -39,7 +39,7 @@ PLO 4/5  €2/2     7 players
 
 ## Busiest times so far
 
-*Normal days only: 2503 checks during festivals, cash-game events or public holidays are compared separately in “Festivals, holidays and normal days” below.*
+*Normal days only: 2504 checks during festivals, cash-game events or public holidays are compared separately in “Festivals, holidays and normal days” below.*
 
 Day, hour and average seated players (only day-hour slots seen on at least 2 different dates).
 
@@ -147,7 +147,7 @@ Average seated players per check on each kind of day, in total and for NLH and O
 |:--|:--|--:|--:|--:|--:|--:|
 | Normal days | 13 Oct – 30 Nov (33 days) | 4660 | 4.8 | 2.6 | 1.6 | +0.0 |
 | 🎪 PPC festival | 4–16 Nov (13 days) | 1846 | 16.1 | 12.0 | 4.0 | +11.3 |
-| 🎪 Masters festival | 1–2 Dec (2 days) | 226 | 13.5 | 6.8 | 6.7 | +9.2 |
+| 🎪 Masters festival | 1–2 Dec (2 days) | 227 | 13.5 | 6.8 | 6.7 | +9.2 |
 | 📅 Public holidays | 23 Oct – 1 Nov (3 days) | 431 | 3.2 | 1.8 | 1.3 | -1.5 |
 
 ## All games seen
@@ -157,7 +157,7 @@ Average seated players per check on each kind of day, in total and for NLH and O
 | NLH €1/3 | 43% of checks | Thu around 01:00 | 2026-12-02 12:20 |
 | NLH €2/5 | 4% of checks | Sat around 07:00 | 2026-11-11 18:10 |
 | PLO €2/2 | 0% of checks | Thu around 02:00 | 2026-11-05 03:30 |
-| PLO 4/5 €2/2 | 30% of checks | Tue around 18:00 | 2026-12-02 14:20 |
+| PLO 4/5 €2/2 | 30% of checks | Tue around 18:00 | 2026-12-02 14:30 |
 | PLO €2/5 | 0% of checks | Sun around 23:00 | 2026-11-09 03:30 |
 | PLO 4/5 €5/5 | 2% of checks | Mon around 07:00 | 2026-12-02 07:30 |
 | PLO 5/6 €5/5 | 0% of checks | Tue around 00:00 | 2026-12-01 00:50 |
