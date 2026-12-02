@@ -2,10 +2,10 @@
 
 Reads [Card Casino's live cash-game list](https://www.cardcasino.sk/en/cashgames/) together with King's, about every 10 minutes. All times are **Czech time** (same as Poland and Slovakia). Back to [King's](README.md).
 
-**Last check:** 2026-12-02 21:10 — ✅ OK (live list)  
-**Last 24 h:** 123 of 145 checks OK, longest gap 0 h 10 min · **Collecting since:** 2026-10-10 (6726 good checks)
+**Last check:** 2026-12-02 21:20 — ✅ OK (live list)  
+**Last 24 h:** 123 of 145 checks OK, longest gap 0 h 10 min · **Collecting since:** 2026-10-10 (6727 good checks)
 
-## Tables running at 2026-12-02 21:10
+## Tables running at 2026-12-02 21:20
 
 No tables were running.
 
@@ -115,7 +115,7 @@ Seated players at each game's tables. 0 = that game wasn't running.
 | 18:00 | 🟥 17% | 🟥 10% | 🟥 0% | 🟥 4% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 2% | 201 |
 | 19:00 | 🟨 35% | 🟥 16% | 🟥 0% | 🟥 6% | 🟥 6% | 🟥 0% | 🟥 2% | 🟥 0% | 199 |
 | 20:00 | 🟨 62% | 🟥 18% | 🟥 0% | 🟥 10% | 🟥 13% | 🟥 0% | 🟥 2% | 🟥 0% | 201 |
-| 21:00 | 🟨 69% | 🟥 18% | 🟥 4% | 🟥 10% | 🟥 19% | 🟥 3% | 🟥 2% | 🟥 0% | 192 |
+| 21:00 | 🟨 68% | 🟥 18% | 🟥 4% | 🟥 10% | 🟥 19% | 🟥 3% | 🟥 2% | 🟥 0% | 193 |
 | 22:00 | 🟨 69% | 🟥 17% | 🟥 5% | 🟥 9% | 🟥 21% | 🟥 2% | 🟥 3% | 🟥 2% | 194 |
 | 23:00 | 🟨 66% | 🟥 16% | 🟥 5% | 🟥 12% | 🟥 22% | 🟥 3% | 🟥 3% | 🟥 3% | 184 |
 
@@ -125,9 +125,9 @@ Average seated players per check on each kind of day, in total and for NLH and O
 
 | Days | Dates | Checks | Players | NLH | Omaha | vs normal, same hour |
 |:--|:--|--:|--:|--:|--:|--:|
-| Normal days | 12 Oct – 2 Dec (38 days) | 4708 | 4.8 | 3.4 | 1.2 | -0.0 |
+| Normal days | 12 Oct – 2 Dec (38 days) | 4709 | 4.8 | 3.4 | 1.2 | -0.0 |
 | 💵 Cash game days: NLH/PLO/PLO5 from €10/20 | 10–11 Oct (2 days) | 240 | 11.9 | 6.2 | 5.7 | +7.5 |
-| 🎪 Main Event week | 20–25 Oct (6 days) | 771 | 8.5 | 7.0 | 1.4 | +3.5 |
+| 🎪 Main Event week | 20–25 Oct (6 days) | 771 | 8.5 | 7.0 | 1.4 | +3.6 |
 | 💵 Cash game days: NLH/PLO €5/5 | 26 Nov – 1 Dec (6 days) | 750 | 7.5 | 5.8 | 1.4 | +2.6 |
 | 📅 Public holidays | 26 Oct – 1 Nov (2 days) | 257 | 5.9 | 4.2 | 1.7 | +1.1 |
 
