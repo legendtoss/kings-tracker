@@ -1,6 +1,6 @@
 {
- "saved_on": "2026-12-03",
- "records": 2,
+ "saved_on": "2026-12-04",
+ "records": 5,
  "fields": [
   "gameProfile",
   "gameType",
@@ -14,11 +14,11 @@
  ],
  "sample": [
   {
-   "status": "STARTED",
-   "startTime": "2026-12-02T23:57:11",
-   "startPlayingTime": null,
+   "status": "PLAYING",
+   "startTime": "2026-12-03T21:38:54",
+   "startPlayingTime": "2026-12-03T21:38:56",
    "seatCount": 8,
-   "playerCount": 4,
+   "playerCount": 8,
    "gameType": {
     "id": 9,
     "name": "Omaha Poker"
@@ -35,8 +35,40 @@
     "blindsFormatted": "€ 5/5"
    },
    "table": {
-    "id": 42,
-    "name": "PK56",
+    "id": 36,
+    "name": "PK50",
+    "type": "CASH_GAME",
+    "zone": {
+     "id": 8,
+     "name": "FABERGE"
+    }
+   },
+   "venue": 1
+  },
+  {
+   "status": "STARTED",
+   "startTime": "2026-12-03T23:47:45",
+   "startPlayingTime": null,
+   "seatCount": 8,
+   "playerCount": 3,
+   "gameType": {
+    "id": 9,
+    "name": "Omaha Poker"
+   },
+   "gameProfile": {
+    "id": 2,
+    "name": "PLO 2-2",
+    "params": {
+     "smallBlind": 2,
+     "bigBlind": 2,
+     "buyInMin": null,
+     "buyInMax": null
+    },
+    "blindsFormatted": "€ 2/2"
+   },
+   "table": {
+    "id": 34,
+    "name": "PK48",
     "type": "CASH_GAME",
     "zone": {
      "id": 8,
@@ -47,8 +79,8 @@
   },
   {
    "status": "PLAYING",
-   "startTime": "2026-12-02T23:22:10",
-   "startPlayingTime": "2026-12-02T23:22:20",
+   "startTime": "2026-12-03T15:00:37",
+   "startPlayingTime": "2026-12-03T15:03:12",
    "seatCount": 8,
    "playerCount": 8,
    "gameType": {
@@ -69,6 +101,70 @@
    "table": {
     "id": 40,
     "name": "PK54",
+    "type": "CASH_GAME",
+    "zone": {
+     "id": 8,
+     "name": "FABERGE"
+    }
+   },
+   "venue": 1
+  },
+  {
+   "status": "PLAYING",
+   "startTime": "2026-12-03T18:05:59",
+   "startPlayingTime": "2026-12-03T18:07:18",
+   "seatCount": 8,
+   "playerCount": 8,
+   "gameType": {
+    "id": 10,
+    "name": "No Limit Holdem"
+   },
+   "gameProfile": {
+    "id": 147,
+    "name": "NLH 1-2",
+    "params": {
+     "smallBlind": 1,
+     "bigBlind": 2,
+     "buyInMin": null,
+     "buyInMax": null
+    },
+    "blindsFormatted": "€ 1/2"
+   },
+   "table": {
+    "id": 38,
+    "name": "PK52",
+    "type": "CASH_GAME",
+    "zone": {
+     "id": 8,
+     "name": "FABERGE"
+    }
+   },
+   "venue": 1
+  },
+  {
+   "status": "PLAYING",
+   "startTime": "2026-12-03T13:52:56",
+   "startPlayingTime": "2026-12-03T13:57:49",
+   "seatCount": 8,
+   "playerCount": 8,
+   "gameType": {
+    "id": 10,
+    "name": "No Limit Holdem"
+   },
+   "gameProfile": {
+    "id": 147,
+    "name": "NLH 1-2",
+    "params": {
+     "smallBlind": 1,
+     "bigBlind": 2,
+     "buyInMin": null,
+     "buyInMax": null
+    },
+    "blindsFormatted": "€ 1/2"
+   },
+   "table": {
+    "id": 42,
+    "name": "PK56",
     "type": "CASH_GAME",
     "zone": {
      "id": 8,
