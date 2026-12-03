@@ -2,10 +2,10 @@
 
 Reads [Card Casino's live cash-game list](https://www.cardcasino.sk/en/cashgames/) together with King's, about every 10 minutes. All times are **Czech time** (same as Poland and Slovakia). Back to [King's](README.md).
 
-**Last check:** 2026-12-03 21:10 — ✅ OK (live list)  
-**Last 24 h:** 112 of 145 checks OK, longest gap 0 h 10 min · **Collecting since:** 2026-10-10 (6837 good checks)
+**Last check:** 2026-12-03 21:20 — ✅ OK (live list)  
+**Last 24 h:** 112 of 145 checks OK, longest gap 0 h 10 min · **Collecting since:** 2026-10-10 (6838 good checks)
 
-## Tables running at 2026-12-03 21:10
+## Tables running at 2026-12-03 21:20
 
 ```
 NLH  €1/2     4/8 players
@@ -118,7 +118,7 @@ Seated players at each game's tables. 0 = that game wasn't running.
 | 18:00 | 🟥 17% | 🟥 10% | 🟥 0% | 🟥 4% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 2% | 206 |
 | 19:00 | 🟨 34% | 🟥 15% | 🟥 0% | 🟥 6% | 🟥 6% | 🟥 0% | 🟥 2% | 🟥 0% | 205 |
 | 20:00 | 🟨 61% | 🟥 18% | 🟥 0% | 🟥 10% | 🟥 13% | 🟥 0% | 🟥 2% | 🟥 0% | 205 |
-| 21:00 | 🟨 69% | 🟥 18% | 🟥 4% | 🟥 10% | 🟥 19% | 🟥 3% | 🟥 2% | 🟥 0% | 198 |
+| 21:00 | 🟨 69% | 🟥 18% | 🟥 4% | 🟥 10% | 🟥 19% | 🟥 3% | 🟥 2% | 🟥 0% | 199 |
 | 22:00 | 🟨 69% | 🟥 17% | 🟥 5% | 🟥 9% | 🟥 21% | 🟥 2% | 🟥 3% | 🟥 2% | 198 |
 | 23:00 | 🟨 66% | 🟥 16% | 🟥 5% | 🟥 12% | 🟥 21% | 🟥 3% | 🟥 3% | 🟥 3% | 187 |
 
@@ -128,7 +128,7 @@ Average seated players per check on each kind of day, in total and for NLH and O
 
 | Days | Dates | Checks | Players | NLH | Omaha | vs normal, same hour |
 |:--|:--|--:|--:|--:|--:|--:|
-| Normal days | 12 Oct – 3 Dec (39 days) | 4819 | 4.7 | 3.4 | 1.2 | -0.0 |
+| Normal days | 12 Oct – 3 Dec (39 days) | 4820 | 4.7 | 3.4 | 1.2 | +0.0 |
 | 💵 Cash game days: NLH/PLO/PLO5 from €10/20 | 10–11 Oct (2 days) | 240 | 11.9 | 6.2 | 5.7 | +7.6 |
 | 🎪 Main Event week | 20–25 Oct (6 days) | 771 | 8.5 | 7.0 | 1.4 | +3.6 |
 | 💵 Cash game days: NLH/PLO €5/5 | 26 Nov – 1 Dec (6 days) | 750 | 7.5 | 5.8 | 1.4 | +2.7 |
@@ -138,7 +138,7 @@ Average seated players per check on each kind of day, in total and for NLH and O
 
 | Game | Running in | Most often | Last seen |
 |:--|--:|:--|:--|
-| NLH €1/2 | 21% of checks | Wed around 00:00 | 2026-12-03 21:10 |
+| NLH €1/2 | 21% of checks | Wed around 00:00 | 2026-12-03 21:20 |
 | NLH €1/3 | 14% of checks | Sun around 02:00 | 2026-11-23 08:20 |
 | NLH €2/5 | 1% of checks | Thu around 23:00 | 2026-11-21 01:10 |
 | NLH €5/5 | 4% of checks | Thu around 21:00 | 2026-12-01 06:30 |
