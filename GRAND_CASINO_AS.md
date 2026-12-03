@@ -2,10 +2,10 @@
 
 Reads [Grand Casino Aš's live cash games](https://www.grandcasinoas.eu/en/poker/poker-live) every 10 minutes and its [current tournaments](https://www.grandcasinoas.eu/en/poker) every 30 minutes. All times are **Czech time** (same as Poland). Back to [King's](README.md).
 
-**Last check:** 2026-12-03 20:40 — ✅ OK  
-**Last 24 h:** 145 of 145 checks OK, longest gap 0 h 10 min · **Collecting since:** 2026-10-10 (7886 good checks)
+**Last check:** 2026-12-03 20:50 — ✅ OK  
+**Last 24 h:** 145 of 145 checks OK, longest gap 0 h 10 min · **Collecting since:** 2026-10-10 (7887 good checks)
 
-## Cash games at 2026-12-03 20:40
+## Cash games at 2026-12-03 20:50
 
 ```
 PLO/NLH           waiting
@@ -80,7 +80,7 @@ Average number of running tables (Grand Casino Aš shows which games run, not ho
 | 17:00 | 🟥 6% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 202 |
 | 18:00 | 🟥 8% | 🟥 2% | 🟥 0% | 🟥 0% | 🟥 0% | 203 |
 | 19:00 | 🟥 11% | 🟥 2% | 🟥 0% | 🟥 1% | 🟥 0% | 205 |
-| 20:00 | 🟥 16% | 🟥 0% | 🟥 0% | 🟥 3% | 🟥 0% | 204 |
+| 20:00 | 🟥 16% | 🟥 0% | 🟥 0% | 🟥 3% | 🟥 0% | 205 |
 | 21:00 | 🟥 21% | 🟥 3% | 🟥 0% | 🟥 3% | 🟥 5% | 199 |
 | 22:00 | 🟨 26% | 🟥 2% | 🟥 0% | 🟥 3% | 🟥 6% | 199 |
 | 23:00 | 🟨 31% | 🟥 3% | 🟥 0% | 🟥 5% | 🟥 5% | 199 |
@@ -91,9 +91,9 @@ Average running tables per check on each kind of day, in total and for NLH and O
 
 | Days | Dates | Checks | Tables | NLH | Omaha | vs normal, same hour |
 |:--|:--|--:|--:|--:|--:|--:|
-| Normal days | 10 Oct – 3 Dec (34 days) | 4872 | 0.3 | 0.2 | 0.0 | +0.0 |
+| Normal days | 10 Oct – 3 Dec (34 days) | 4873 | 0.3 | 0.2 | 0.0 | +0.0 |
 | ↳ with an Omaha tournament on the schedule | 30 Oct – 27 Nov (3 days) | 432 | 0.7 | 0.6 | 0.0 | +0.4 |
-| ↳ without one | 10 Oct – 3 Dec (31 days) | 4440 | 0.2 | 0.2 | 0.0 | -0.0 |
+| ↳ without one | 10 Oct – 3 Dec (31 days) | 4441 | 0.2 | 0.2 | 0.0 | -0.0 |
 | 🎪 PLO festival | 15–18 Oct (4 days) | 578 | 0.5 | 0.3 | 0.1 | +0.3 |
 | 🎪 GRND festival | 4–15 Nov (12 days) | 1718 | 1.2 | 1.0 | 0.2 | +0.9 |
 | 📅 Public holidays | 28 Oct – 18 Nov (5 days) | 718 | 0.4 | 0.4 | 0.0 | +0.1 |
