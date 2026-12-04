@@ -1,8 +1,8 @@
 # 🃏 Olympic Park Casino Tallinn — cash game tracker
 
-Reads [OlyBet's live cash games page](https://olybetpoker.com/ee/en/cash-games/?club=6) every 30 minutes (their site has bot protection, so the tracker checks gently and simply records it when a check is refused). All times are **Czech time** (Tallinn is one hour ahead). Back to [King's](README.md).
+Reads [OlyBet's live cash games page](https://olybetpoker.com/ee/en/cash-games/) every 30 minutes (their site has bot protection, so the tracker checks gently and simply records it when a check is refused). All times are **Czech time** (Tallinn is one hour ahead). Back to [King's](README.md).
 
-**Last check:** 2026-12-04 13:00 — ⚠️ error: couldn't confirm the page shows the right club — details in `debug/olympic-tallinn_page.json`  
+**Last check:** 2026-12-04 13:30 — ⚠️ error: couldn't confirm the page shows the right club — details in `debug/olympic-tallinn_page.json`  
 **Last 24 h:** 0 of 49 checks OK, longest gap 0 h 31 min · **Collecting since:** 2026-10-10 (273 good checks)
 
 **Club:** Olympic Park Casino
