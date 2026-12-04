@@ -1,6 +1,6 @@
 {
- "saved_on": "2026-12-04",
- "records": 22,
+ "saved_on": "2026-12-05",
+ "records": 28,
  "fields": [
   "gameProfile",
   "gameType",
@@ -14,11 +14,43 @@
  ],
  "sample": [
   {
-   "status": "STARTED",
-   "startTime": "2026-12-03T23:52:12",
-   "startPlayingTime": null,
+   "status": "PLAYING",
+   "startTime": "2026-12-04T23:40:07",
+   "startPlayingTime": "2026-12-04T23:40:10",
    "seatCount": 8,
-   "playerCount": 7,
+   "playerCount": 5,
+   "gameType": {
+    "id": 9,
+    "name": "Omaha Poker"
+   },
+   "gameProfile": {
+    "id": 78,
+    "name": "PLO 50-50 5cards",
+    "params": {
+     "smallBlind": 50,
+     "bigBlind": 50,
+     "buyInMin": null,
+     "buyInMax": null
+    },
+    "blindsFormatted": "€ 50/50"
+   },
+   "table": {
+    "id": 113,
+    "name": "PKH1",
+    "type": "CASH_GAME",
+    "zone": {
+     "id": 5,
+     "name": "HILTON"
+    }
+   },
+   "venue": 3
+  },
+  {
+   "status": "PLAYING",
+   "startTime": "2026-12-04T12:19:59",
+   "startPlayingTime": "2026-12-04T17:01:45",
+   "seatCount": 8,
+   "playerCount": 8,
    "gameType": {
     "id": 9,
     "name": "Omaha Poker"
@@ -47,10 +79,10 @@
   },
   {
    "status": "PLAYING",
-   "startTime": "2026-12-03T20:55:52",
-   "startPlayingTime": "2026-12-03T20:58:12",
+   "startTime": "2026-12-04T18:01:46",
+   "startPlayingTime": "2026-12-04T18:31:08",
    "seatCount": 8,
-   "playerCount": 5,
+   "playerCount": 8,
    "gameType": {
     "id": 9,
     "name": "Omaha Poker"
@@ -79,8 +111,8 @@
   },
   {
    "status": "PLAYING",
-   "startTime": "2026-12-04T00:00:39",
-   "startPlayingTime": "2026-12-04T00:00:41",
+   "startTime": "2026-12-04T18:02:07",
+   "startPlayingTime": "2026-12-04T18:02:09",
    "seatCount": 8,
    "playerCount": 8,
    "gameType": {
@@ -88,83 +120,51 @@
     "name": "Omaha Poker"
    },
    "gameProfile": {
-    "id": 75,
-    "name": "PLO 10-10-25 5cards",
+    "id": 100,
+    "name": "PLO 25-25 5cards",
     "params": {
-     "smallBlind": 10,
+     "smallBlind": 25,
      "bigBlind": 25,
      "buyInMin": null,
      "buyInMax": null
     },
-    "blindsFormatted": "€ 10/25"
-   },
-   "table": {
-    "id": 162,
-    "name": "PKH11",
-    "type": "CASH_GAME",
-    "zone": {
-     "id": 12,
-     "name": "GRAND BALLROOM"
-    }
-   },
-   "venue": 3
-  },
-  {
-   "status": "PLAYING",
-   "startTime": "2026-12-03T18:42:05",
-   "startPlayingTime": "2026-12-03T18:44:13",
-   "seatCount": 8,
-   "playerCount": 8,
-   "gameType": {
-    "id": 10,
-    "name": "No Limit Holdem"
-   },
-   "gameProfile": {
-    "id": 8,
-    "name": "NLH 10-25",
-    "params": {
-     "smallBlind": 10,
-     "bigBlind": 25,
-     "buyInMin": null,
-     "buyInMax": null
-    },
-    "blindsFormatted": "€ 10/25"
-   },
-   "table": {
-    "id": 177,
-    "name": "PKH26",
-    "type": "CASH_GAME",
-    "zone": {
-     "id": 12,
-     "name": "GRAND BALLROOM"
-    }
-   },
-   "venue": 3
-  },
-  {
-   "status": "PLAYING",
-   "startTime": "2026-12-03T19:11:53",
-   "startPlayingTime": "2026-12-03T19:18:35",
-   "seatCount": 8,
-   "playerCount": 8,
-   "gameType": {
-    "id": 9,
-    "name": "Omaha Poker"
-   },
-   "gameProfile": {
-    "id": 75,
-    "name": "PLO 10-10-25 5cards",
-    "params": {
-     "smallBlind": 10,
-     "bigBlind": 25,
-     "buyInMin": null,
-     "buyInMax": null
-    },
-    "blindsFormatted": "€ 10/25"
+    "blindsFormatted": "€ 25/25"
    },
    "table": {
     "id": 161,
     "name": "PKH10",
+    "type": "CASH_GAME",
+    "zone": {
+     "id": 12,
+     "name": "GRAND BALLROOM"
+    }
+   },
+   "venue": 3
+  },
+  {
+   "status": "PLAYING",
+   "startTime": "2026-12-04T17:47:56",
+   "startPlayingTime": "2026-12-04T17:47:58",
+   "seatCount": 8,
+   "playerCount": 3,
+   "gameType": {
+    "id": 9,
+    "name": "Omaha Poker"
+   },
+   "gameProfile": {
+    "id": 100,
+    "name": "PLO 25-25 5cards",
+    "params": {
+     "smallBlind": 25,
+     "bigBlind": 25,
+     "buyInMin": null,
+     "buyInMax": null
+    },
+    "blindsFormatted": "€ 25/25"
+   },
+   "table": {
+    "id": 162,
+    "name": "PKH11",
     "type": "CASH_GAME",
     "zone": {
      "id": 12,
