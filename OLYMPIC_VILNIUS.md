@@ -2,7 +2,7 @@
 
 Reads [OlyBet's live cash games page](https://olybetpoker.com/lt/en/cash-games/) every 30 minutes (their site has bot protection, so the tracker checks gently and simply records it when a check is refused). All times are **Czech time** (Vilnius is one hour ahead). Back to [King's](README.md).
 
-**Last check:** 2026-12-04 18:30 — ⚠️ error: couldn't confirm the page shows the right club — details in `debug/olympic-vilnius_page.json`  
+**Last check:** 2026-12-04 19:00 — ⚠️ error: couldn't confirm the page shows the right club — details in `debug/olympic-vilnius_page.json`  
 **Last 24 h:** 0 of 49 checks OK, longest gap 0 h 31 min · **Collecting since:** 2026-10-10 (326 good checks)
 
 **Club:** Olympic Casino Vilnius, Lietuva
@@ -13,7 +13,7 @@ No tables were running.
 
 **Waiting lists:** 0 players · **All games listed:** Dealer's Choice €1/2 (waiting to start): 1 table, 0/8 players, 0 waiting NLH €1/2 (waiting to start): 1 table, 0/9 players, 0 waiting
 
-**Tournaments on their site at 2026-12-04 18:00:** live 13:00 Olympic Casino Vilnius, Lietuva 1 Mega Satellite to €555 NLH Championship 1A, 5 x €555 Seats GTD 15,000 €80 17:00 Olympic Casino Vilnius, Lietuva 2 NLH Championship Day 1/A 30,000 €555 19:00 Olympic Casino Vilnius, Lietuva 3 NLH 20,000 €200 21:30 Olympic Casino Vilnius, Lietuva 4 Satellite to €1,100 Main Event, 2 x €1,1100 SEATS GTD 15,000 €80
+**Tournaments on their site at 2026-12-04 19:00:** live 13:00 Olympic Casino Vilnius, Lietuva 1 Mega Satellite to €555 NLH Championship 1A, 5 x €555 Seats GTD 15,000 €80 17:00 Olympic Casino Vilnius, Lietuva 2 NLH Championship Day 1/A 30,000 €555 19:00 Olympic Casino Vilnius, Lietuva 3 NLH 20,000 €200 21:30 Olympic Casino Vilnius, Lietuva 4 Satellite to €1,100 Main Event, 2 x €1,1100 SEATS GTD 15,000 €80
 
 ## Festivals and schedule
 
