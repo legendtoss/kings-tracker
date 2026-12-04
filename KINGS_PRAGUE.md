@@ -2,12 +2,15 @@
 
 Prague's tables come in the same King's data feed as Rozvadov's, so they're read at every check (about every 10 minutes) without any extra visits, together with Prague's tournament clocks. All times are **Czech time** (same as Poland). Back to [King's Rozvadov](README.md).
 
-**Last check:** 2026-12-04 11:10 — ✅ OK  
-**Last 24 h:** 145 of 145 checks OK, longest gap 0 h 11 min · **Collecting since:** 2026-10-17 (6627 good checks)
+**Last check:** 2026-12-04 11:20 — ✅ OK  
+**Last 24 h:** 145 of 145 checks OK, longest gap 0 h 11 min · **Collecting since:** 2026-10-17 (6628 good checks)
 
-## Tables running at 2026-12-04 11:10
+## Tables running at 2026-12-04 11:20
 
-No tables were running.
+```
+NLH  €2/5     1/9 players
+```
+**NLH:** 1 players at 1 table
 
 **Tournaments in play:** none
 
@@ -21,7 +24,7 @@ No Omaha tournaments on the schedule in the next 14 days.
 
 ## Busiest times so far
 
-*Normal days only: 603 checks during festivals, cash-game events or public holidays are compared separately in “Festivals, holidays and normal days” below.*
+*Normal days only: 604 checks during festivals, cash-game events or public holidays are compared separately in “Festivals, holidays and normal days” below.*
 
 Day, hour and average seated players (only day-hour slots seen on at least 2 different dates).
 
@@ -98,7 +101,7 @@ Average seated players per check on each kind of day, in total and for NLH and O
 | Days | Dates | Checks | Players | NLH | Omaha | vs normal, same hour |
 |:--|:--|--:|--:|--:|--:|--:|
 | Normal days | 17 Oct – 1 Dec (44 days) | 6024 | 0.8 | 0.8 | 0.0 | +0.0 |
-| 🎪 EPT Prague | 2–4 Dec (3 days) | 356 | 45.7 | 24.3 | 21.4 | +44.9 |
+| 🎪 EPT Prague | 2–4 Dec (3 days) | 357 | 45.5 | 24.2 | 21.3 | +44.7 |
 | 📅 Public holidays | 28 Oct – 17 Nov (2 days) | 247 | 0.0 | 0.0 | 0.0 | -0.9 |
 
 ## All games seen
@@ -107,7 +110,7 @@ Average seated players per check on each kind of day, in total and for NLH and O
 |:--|--:|:--|:--|
 | NLH €1/2 | 0% of checks | Fri around 02:00 | 2026-12-04 02:40 |
 | NLH €2/4 | 12% of checks | Sat around 22:00 | 2026-12-02 05:00 |
-| NLH €2/5 | 3% of checks | Wed around 15:00 | 2026-12-04 06:20 |
+| NLH €2/5 | 3% of checks | Wed around 15:00 | 2026-12-04 11:20 |
 | NLH €5/10 | 2% of checks | Wed around 23:00 | 2026-12-04 04:00 |
 | NLH €10/25 | 1% of checks | Thu around 06:00 | 2026-12-04 03:40 |
 | NLH €25/50 | 0% of checks | Thu around 07:00 | 2026-12-03 23:00 |
