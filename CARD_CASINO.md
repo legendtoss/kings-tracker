@@ -2,15 +2,12 @@
 
 Reads [Card Casino's live cash-game list](https://www.cardcasino.sk/en/cashgames/) together with King's, about every 10 minutes. All times are **Czech time** (same as Poland and Slovakia). Back to [King's](README.md).
 
-**Last check:** 2026-12-05 18:50 — ✅ OK (live list)  
-**Last 24 h:** 115 of 144 checks OK, longest gap 0 h 20 min · **Collecting since:** 2026-10-10 (7061 good checks)
+**Last check:** 2026-12-05 19:00 — ✅ OK (live list)  
+**Last 24 h:** 115 of 144 checks OK, longest gap 0 h 20 min · **Collecting since:** 2026-10-10 (7062 good checks)
 
-## Tables running at 2026-12-05 18:50
+## Tables running at 2026-12-05 19:00
 
-```
-NLH  €1/2     6/8 players
-```
-**NLH:** 6 players at 1 table
+No tables were running.
 
 ## Festivals and schedule
 
@@ -116,7 +113,7 @@ Seated players at each game's tables. 0 = that game wasn't running.
 | 16:00 | 🟥 0% | 🟥 2% | 🟥 0% | 🟥 0% | 🟥 3% | 🟥 0% | 🟥 0% | 🟥 2% | 214 |
 | 17:00 | 🟥 5% | 🟥 7% | 🟥 0% | 🟥 4% | 🟥 2% | 🟥 0% | 🟥 0% | 🟥 3% | 218 |
 | 18:00 | 🟥 17% | 🟥 10% | 🟥 0% | 🟥 4% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 2% | 217 |
-| 19:00 | 🟨 35% | 🟥 15% | 🟥 0% | 🟥 6% | 🟥 6% | 🟥 0% | 🟥 2% | 🟥 0% | 209 |
+| 19:00 | 🟨 35% | 🟥 15% | 🟥 0% | 🟥 6% | 🟥 6% | 🟥 0% | 🟥 2% | 🟥 0% | 210 |
 | 20:00 | 🟨 62% | 🟥 17% | 🟥 0% | 🟥 10% | 🟥 13% | 🟥 0% | 🟥 2% | 🟥 0% | 210 |
 | 21:00 | 🟨 70% | 🟥 17% | 🟥 3% | 🟥 9% | 🟥 18% | 🟥 3% | 🟥 2% | 🟥 0% | 206 |
 | 22:00 | 🟨 71% | 🟥 16% | 🟥 5% | 🟥 9% | 🟥 20% | 🟥 2% | 🟥 3% | 🟥 2% | 209 |
@@ -128,7 +125,7 @@ Average seated players per check on each kind of day, in total and for NLH and O
 
 | Days | Dates | Checks | Players | NLH | Omaha | vs normal, same hour |
 |:--|:--|--:|--:|--:|--:|--:|
-| Normal days | 12 Oct – 5 Dec (41 days) | 5043 | 4.7 | 3.4 | 1.1 | +0.0 |
+| Normal days | 12 Oct – 5 Dec (41 days) | 5044 | 4.7 | 3.4 | 1.1 | +0.0 |
 | 💵 Cash game days: NLH/PLO/PLO5 from €10/20 | 10–11 Oct (2 days) | 240 | 11.9 | 6.2 | 5.7 | +7.6 |
 | 🎪 Main Event week | 20–25 Oct (6 days) | 771 | 8.5 | 7.0 | 1.4 | +3.7 |
 | 💵 Cash game days: NLH/PLO €5/5 | 26 Nov – 1 Dec (6 days) | 750 | 7.5 | 5.8 | 1.4 | +2.7 |
