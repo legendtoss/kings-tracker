@@ -2,16 +2,16 @@
 
 Reads [Grand Casino Aš's live cash games](https://www.grandcasinoas.eu/en/poker/poker-live) every 10 minutes and its [current tournaments](https://www.grandcasinoas.eu/en/poker) every 30 minutes. All times are **Czech time** (same as Poland). Back to [King's](README.md).
 
-**Last check:** 2026-12-05 16:20 — ✅ OK  
-**Last 24 h:** 145 of 145 checks OK, longest gap 0 h 10 min · **Collecting since:** 2026-10-10 (8148 good checks)
+**Last check:** 2026-12-05 16:30 — ✅ OK  
+**Last 24 h:** 145 of 145 checks OK, longest gap 0 h 10 min · **Collecting since:** 2026-10-10 (8149 good checks)
 
-## Cash games at 2026-12-05 16:20
+## Cash games at 2026-12-05 16:30
 
 ```
 NLH      €1/2     waiting
 ```
 
-**Tournaments in play at 2026-12-05 16:00:** BHD PKO Main Event (NLH, €195, 224 of 299 left, late reg open, level 6, blinds 500/1000/1000)
+**Tournaments in play at 2026-12-05 16:30:** BHD PKO Main Event (NLH, €195, 216 of 319 left, late reg open, level 7, blinds 600/1200/1200)
 
 ## Festivals and schedule
 
@@ -76,7 +76,7 @@ Average number of running tables (Grand Casino Aš shows which games run, not ho
 | 13:00 | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 2% | 🟥 0% | 216 |
 | 14:00 | 🟥 0% | 🟥 1% | 🟥 0% | 🟥 0% | 🟥 3% | 🟥 0% | 216 |
 | 15:00 | 🟥 0% | 🟥 3% | 🟥 0% | 🟥 0% | 🟥 2% | 🟥 0% | 216 |
-| 16:00 | 🟥 7% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 213 |
+| 16:00 | 🟥 7% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 214 |
 | 17:00 | 🟥 6% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 208 |
 | 18:00 | 🟥 8% | 🟥 0% | 🟥 2% | 🟥 0% | 🟥 0% | 🟥 0% | 209 |
 | 19:00 | 🟥 12% | 🟥 0% | 🟥 2% | 🟥 0% | 🟥 1% | 🟥 0% | 211 |
@@ -91,9 +91,9 @@ Average running tables per check on each kind of day, in total and for NLH and O
 
 | Days | Dates | Checks | Tables | NLH | Omaha | vs normal, same hour |
 |:--|:--|--:|--:|--:|--:|--:|
-| Normal days | 10 Oct – 5 Dec (36 days) | 5134 | 0.3 | 0.3 | 0.0 | -0.0 |
+| Normal days | 10 Oct – 5 Dec (36 days) | 5135 | 0.3 | 0.3 | 0.0 | -0.0 |
 | ↳ with an Omaha tournament on the schedule | 30 Oct – 27 Nov (3 days) | 432 | 0.7 | 0.6 | 0.0 | +0.4 |
-| ↳ without one | 10 Oct – 5 Dec (33 days) | 4702 | 0.3 | 0.2 | 0.0 | -0.0 |
+| ↳ without one | 10 Oct – 5 Dec (33 days) | 4703 | 0.3 | 0.2 | 0.0 | -0.0 |
 | 🎪 PLO festival | 15–18 Oct (4 days) | 578 | 0.5 | 0.3 | 0.1 | +0.2 |
 | 🎪 GRND festival | 4–15 Nov (12 days) | 1718 | 1.2 | 1.0 | 0.2 | +0.9 |
 | 📅 Public holidays | 28 Oct – 18 Nov (5 days) | 718 | 0.4 | 0.4 | 0.0 | +0.1 |
@@ -104,7 +104,7 @@ The most recent ones. The game is read from the tournament's name.
 
 | Tournament | Game | Buy-in | Entries | Seen |
 |:--|:--|--:|--:|:--|
-| BHD PKO Main Event | NLH | €195 | 299 | 2026-12-05 13:00 → 12-05 16:00 |
+| BHD PKO Main Event | NLH | €195 | 319 | 2026-12-05 13:00 → 12-05 16:30 |
 | Mayoman s Highroller | NLH | €400 | 187 | 2026-10-10 04:00 → 12-05 06:30 |
 | Friday Night Bounty | NLH | €100 | 135 | 2026-12-04 20:00 → 12-05 03:30 |
 | BHD Friday Freezeout | NLH | €120 | 53 | 2026-12-04 15:30 → 12-04 22:30 |
