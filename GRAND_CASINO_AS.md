@@ -2,10 +2,10 @@
 
 Reads [Grand Casino Aš's live cash games](https://www.grandcasinoas.eu/en/poker/poker-live) every 10 minutes and its [current tournaments](https://www.grandcasinoas.eu/en/poker) every 30 minutes. All times are **Czech time** (same as Poland). Back to [King's](README.md).
 
-**Last check:** 2026-12-05 20:20 — ✅ OK  
-**Last 24 h:** 144 of 144 checks OK, longest gap 0 h 20 min · **Collecting since:** 2026-10-10 (8171 good checks)
+**Last check:** 2026-12-05 20:30 — ✅ OK  
+**Last 24 h:** 144 of 144 checks OK, longest gap 0 h 20 min · **Collecting since:** 2026-10-10 (8172 good checks)
 
-## Cash games at 2026-12-05 20:20
+## Cash games at 2026-12-05 20:30
 
 ```
 NLH      €1/2     running
@@ -13,7 +13,7 @@ PLO      €2/2     running
 PLO/NLH           waiting
 ```
 
-**Tournaments in play at 2026-12-05 20:00:** BHD PKO Main Event (NLH, €195, 82 of 365 left, level 12, blinds 2000/4000/4000) · Stephan's Crazy Pineapple (Pineapple, €130, 117 of 124 left, late reg open, level 4, blinds 200/400/400)
+**Tournaments in play at 2026-12-05 20:30:** BHD PKO Main Event (NLH, €195, 77 of 365 left, level 13, blinds 2000/5000/5000) · Stephan's Crazy Pineapple (Pineapple, €130, 115 of 147 left, late reg open, level 6, blinds 400/800/800)
 
 ## Festivals and schedule
 
@@ -51,7 +51,7 @@ Average number of running tables (Grand Casino Aš shows which games run, not ho
 | 17:00 | 0.0 | 0.0 | 0.0 | 0.2 | 0.0 | 0.2 | 0.0 | 0.1 |
 | 18:00 | 0.0 | 0.0 | 0.0 | 0.2 | 0.1 | 0.6 | 0.0 | 0.1 |
 | 19:00 | 0.0 | 0.0 | 0.0 | 0.1 | 0.3 | 1.2 | 0.0 | 0.2 |
-| 20:00 | 0.0 | 0.0 | 0.0 | 0.0 | 0.8 | 1.3 | 0.3 | 0.3 |
+| 20:00 | 0.0 | 0.0 | 0.0 | 0.0 | 0.8 | 1.4 | 0.3 | 0.3 |
 | 21:00 | 0.0 | 0.0 | 0.0 | 0.5 | 1.2 | 2.4 | 0.2 | 0.5 |
 | 22:00 | 0.0 | 0.0 | 0.0 | 1.1 | 2.3 | 3.3 | 0.0 | 0.9 |
 | 23:00 | 0.0 | 0.0 | 0.0 | 1.5 | 3.1 | 3.6 | 0.0 | 1.1 |
@@ -82,7 +82,7 @@ Average number of running tables (Grand Casino Aš shows which games run, not ho
 | 17:00 | 🟥 6% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 213 |
 | 18:00 | 🟥 8% | 🟥 0% | 🟥 3% | 🟥 0% | 🟥 0% | 🟥 0% | 215 |
 | 19:00 | 🟥 15% | 🟥 0% | 🟥 5% | 🟥 0% | 🟥 1% | 🟥 0% | 217 |
-| 20:00 | 🟥 19% | 🟥 0% | 🟥 2% | 🟥 0% | 🟥 3% | 🟥 0% | 214 |
+| 20:00 | 🟥 20% | 🟥 0% | 🟥 2% | 🟥 0% | 🟥 3% | 🟥 0% | 215 |
 | 21:00 | 🟥 24% | 🟥 0% | 🟥 4% | 🟥 0% | 🟥 3% | 🟥 5% | 211 |
 | 22:00 | 🟨 30% | 🟥 0% | 🟥 6% | 🟥 0% | 🟥 3% | 🟥 6% | 211 |
 | 23:00 | 🟨 35% | 🟥 0% | 🟥 9% | 🟥 0% | 🟥 4% | 🟥 5% | 211 |
@@ -93,9 +93,9 @@ Average running tables per check on each kind of day, in total and for NLH and O
 
 | Days | Dates | Checks | Tables | NLH | Omaha | vs normal, same hour |
 |:--|:--|--:|--:|--:|--:|--:|
-| Normal days | 10 Oct – 5 Dec (36 days) | 5157 | 0.3 | 0.3 | 0.0 | -0.0 |
+| Normal days | 10 Oct – 5 Dec (36 days) | 5158 | 0.3 | 0.3 | 0.0 | -0.0 |
 | ↳ with an Omaha tournament on the schedule | 30 Oct – 27 Nov (3 days) | 432 | 0.7 | 0.6 | 0.0 | +0.4 |
-| ↳ without one | 10 Oct – 5 Dec (33 days) | 4725 | 0.3 | 0.2 | 0.0 | -0.0 |
+| ↳ without one | 10 Oct – 5 Dec (33 days) | 4726 | 0.3 | 0.2 | 0.0 | -0.0 |
 | 🎪 PLO festival | 15–18 Oct (4 days) | 578 | 0.5 | 0.3 | 0.1 | +0.2 |
 | 🎪 GRND festival | 4–15 Nov (12 days) | 1718 | 1.2 | 1.0 | 0.2 | +0.9 |
 | 📅 Public holidays | 28 Oct – 18 Nov (5 days) | 718 | 0.4 | 0.4 | 0.0 | +0.1 |
@@ -106,8 +106,8 @@ The most recent ones. The game is read from the tournament's name.
 
 | Tournament | Game | Buy-in | Entries | Seen |
 |:--|:--|--:|--:|:--|
-| BHD PKO Main Event | NLH | €195 | 365 | 2026-12-05 13:00 → 12-05 20:00 |
-| Stephan's Crazy Pineapple | Pineapple | €130 | 124 | 2026-12-05 19:00 → 12-05 20:00 |
+| BHD PKO Main Event | NLH | €195 | 365 | 2026-12-05 13:00 → 12-05 20:30 |
+| Stephan's Crazy Pineapple | Pineapple | €130 | 147 | 2026-12-05 19:00 → 12-05 20:30 |
 | Mayoman s Highroller | NLH | €400 | 187 | 2026-10-10 04:00 → 12-05 06:30 |
 | Friday Night Bounty | NLH | €100 | 135 | 2026-12-04 20:00 → 12-05 03:30 |
 | BHD Friday Freezeout | NLH | €120 | 53 | 2026-12-04 15:30 → 12-04 22:30 |
