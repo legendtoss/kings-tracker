@@ -1,6 +1,6 @@
 {
- "saved_on": "2026-12-05",
- "records": 28,
+ "saved_on": "2026-12-06",
+ "records": 31,
  "fields": [
   "gameProfile",
   "gameType",
@@ -15,40 +15,8 @@
  "sample": [
   {
    "status": "PLAYING",
-   "startTime": "2026-12-04T23:40:07",
-   "startPlayingTime": "2026-12-04T23:40:10",
-   "seatCount": 8,
-   "playerCount": 5,
-   "gameType": {
-    "id": 9,
-    "name": "Omaha Poker"
-   },
-   "gameProfile": {
-    "id": 78,
-    "name": "PLO 50-50 5cards",
-    "params": {
-     "smallBlind": 50,
-     "bigBlind": 50,
-     "buyInMin": null,
-     "buyInMax": null
-    },
-    "blindsFormatted": "€ 50/50"
-   },
-   "table": {
-    "id": 113,
-    "name": "PKH1",
-    "type": "CASH_GAME",
-    "zone": {
-     "id": 5,
-     "name": "HILTON"
-    }
-   },
-   "venue": 3
-  },
-  {
-   "status": "PLAYING",
-   "startTime": "2026-12-04T12:19:59",
-   "startPlayingTime": "2026-12-04T17:01:45",
+   "startTime": "2026-12-05T15:36:12",
+   "startPlayingTime": "2026-12-05T17:50:17",
    "seatCount": 8,
    "playerCount": 8,
    "gameType": {
@@ -78,11 +46,11 @@
    "venue": 3
   },
   {
-   "status": "PLAYING",
-   "startTime": "2026-12-04T18:01:46",
-   "startPlayingTime": "2026-12-04T18:31:08",
+   "status": "STARTED",
+   "startTime": "2026-12-05T23:38:45",
+   "startPlayingTime": null,
    "seatCount": 8,
-   "playerCount": 8,
+   "playerCount": 7,
    "gameType": {
     "id": 9,
     "name": "Omaha Poker"
@@ -111,8 +79,40 @@
   },
   {
    "status": "PLAYING",
-   "startTime": "2026-12-04T18:02:07",
-   "startPlayingTime": "2026-12-04T18:02:09",
+   "startTime": "2026-12-05T19:11:39",
+   "startPlayingTime": "2026-12-05T19:38:32",
+   "seatCount": 8,
+   "playerCount": 8,
+   "gameType": {
+    "id": 9,
+    "name": "Omaha Poker"
+   },
+   "gameProfile": {
+    "id": 10,
+    "name": "PLO 50-50",
+    "params": {
+     "smallBlind": 50,
+     "bigBlind": 50,
+     "buyInMin": null,
+     "buyInMax": null
+    },
+    "blindsFormatted": "€ 50/50"
+   },
+   "table": {
+    "id": 113,
+    "name": "PKH1",
+    "type": "CASH_GAME",
+    "zone": {
+     "id": 5,
+     "name": "HILTON"
+    }
+   },
+   "venue": 3
+  },
+  {
+   "status": "PLAYING",
+   "startTime": "2026-12-05T17:04:37",
+   "startPlayingTime": "2026-12-05T17:04:40",
    "seatCount": 8,
    "playerCount": 8,
    "gameType": {
@@ -131,8 +131,8 @@
     "blindsFormatted": "€ 25/25"
    },
    "table": {
-    "id": 161,
-    "name": "PKH10",
+    "id": 163,
+    "name": "PKH12",
     "type": "CASH_GAME",
     "zone": {
      "id": 12,
@@ -143,10 +143,10 @@
   },
   {
    "status": "PLAYING",
-   "startTime": "2026-12-04T17:47:56",
-   "startPlayingTime": "2026-12-04T17:47:58",
+   "startTime": "2026-12-05T18:08:57",
+   "startPlayingTime": "2026-12-05T18:11:04",
    "seatCount": 8,
-   "playerCount": 3,
+   "playerCount": 8,
    "gameType": {
     "id": 9,
     "name": "Omaha Poker"
@@ -163,8 +163,8 @@
     "blindsFormatted": "€ 25/25"
    },
    "table": {
-    "id": 162,
-    "name": "PKH11",
+    "id": 166,
+    "name": "PKH15",
     "type": "CASH_GAME",
     "zone": {
      "id": 12,

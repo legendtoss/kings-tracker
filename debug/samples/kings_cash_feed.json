@@ -1,6 +1,6 @@
 {
- "saved_on": "2026-12-05",
- "records": 11,
+ "saved_on": "2026-12-06",
+ "records": 16,
  "fields": [
   "gameProfile",
   "gameType",
@@ -15,10 +15,42 @@
  "sample": [
   {
    "status": "PLAYING",
-   "startTime": "2026-12-04T15:29:55",
-   "startPlayingTime": "2026-12-04T15:44:36",
+   "startTime": "2026-12-05T19:45:49",
+   "startPlayingTime": "2026-12-05T19:59:38",
    "seatCount": 8,
-   "playerCount": 7,
+   "playerCount": 8,
+   "gameType": {
+    "id": 9,
+    "name": "Omaha Poker"
+   },
+   "gameProfile": {
+    "id": 69,
+    "name": "PLO 5-5 5cards",
+    "params": {
+     "smallBlind": 5,
+     "bigBlind": 5,
+     "buyInMin": null,
+     "buyInMax": null
+    },
+    "blindsFormatted": "€ 5/5"
+   },
+   "table": {
+    "id": 31,
+    "name": "PK45",
+    "type": "CASH_GAME",
+    "zone": {
+     "id": 8,
+     "name": "FABERGE"
+    }
+   },
+   "venue": 1
+  },
+  {
+   "status": "PLAYING",
+   "startTime": "2026-12-05T14:22:26",
+   "startPlayingTime": "2026-12-05T14:42:01",
+   "seatCount": 8,
+   "playerCount": 8,
    "gameType": {
     "id": 9,
     "name": "Omaha Poker"
@@ -47,10 +79,10 @@
   },
   {
    "status": "PLAYING",
-   "startTime": "2026-12-04T23:09:26",
-   "startPlayingTime": "2026-12-04T23:21:40",
+   "startTime": "2026-12-05T17:09:29",
+   "startPlayingTime": "2026-12-05T17:37:17",
    "seatCount": 8,
-   "playerCount": 5,
+   "playerCount": 8,
    "gameType": {
     "id": 10,
     "name": "No Limit Holdem"
@@ -79,60 +111,28 @@
   },
   {
    "status": "PLAYING",
-   "startTime": "2026-12-04T20:15:00",
-   "startPlayingTime": "2026-12-04T20:23:43",
-   "seatCount": 9,
+   "startTime": "2026-12-05T21:13:27",
+   "startPlayingTime": "2026-12-05T21:16:37",
+   "seatCount": 8,
    "playerCount": 7,
    "gameType": {
     "id": 10,
     "name": "No Limit Holdem"
    },
    "gameProfile": {
-    "id": 147,
-    "name": "NLH 1-2",
+    "id": 146,
+    "name": "NLH 2-4 Crazy Pineapple",
     "params": {
-     "smallBlind": 1,
-     "bigBlind": 2,
+     "smallBlind": 2,
+     "bigBlind": 4,
      "buyInMin": null,
      "buyInMax": null
     },
-    "blindsFormatted": "€ 1/2"
+    "blindsFormatted": "€ 2/4"
    },
    "table": {
-    "id": 44,
-    "name": "PK58",
-    "type": "CASH_GAME",
-    "zone": {
-     "id": 9,
-     "name": "BALCONY"
-    }
-   },
-   "venue": 1
-  },
-  {
-   "status": "PLAYING",
-   "startTime": "2026-12-04T15:42:19",
-   "startPlayingTime": "2026-12-04T15:47:07",
-   "seatCount": 8,
-   "playerCount": 8,
-   "gameType": {
-    "id": 10,
-    "name": "No Limit Holdem"
-   },
-   "gameProfile": {
-    "id": 147,
-    "name": "NLH 1-2",
-    "params": {
-     "smallBlind": 1,
-     "bigBlind": 2,
-     "buyInMin": null,
-     "buyInMax": null
-    },
-    "blindsFormatted": "€ 1/2"
-   },
-   "table": {
-    "id": 42,
-    "name": "PK56",
+    "id": 27,
+    "name": "PK41",
     "type": "CASH_GAME",
     "zone": {
      "id": 8,
@@ -143,28 +143,28 @@
   },
   {
    "status": "PLAYING",
-   "startTime": "2026-12-04T18:48:22",
-   "startPlayingTime": "2026-12-04T19:03:36",
+   "startTime": "2026-12-05T13:24:59",
+   "startPlayingTime": "2026-12-05T13:25:19",
    "seatCount": 8,
    "playerCount": 8,
    "gameType": {
-    "id": 9,
-    "name": "Omaha Poker"
+    "id": 10,
+    "name": "No Limit Holdem"
    },
    "gameProfile": {
-    "id": 2,
-    "name": "PLO 2-2",
+    "id": 147,
+    "name": "NLH 1-2",
     "params": {
-     "smallBlind": 2,
+     "smallBlind": 1,
      "bigBlind": 2,
      "buyInMin": null,
      "buyInMax": null
     },
-    "blindsFormatted": "€ 2/2"
+    "blindsFormatted": "€ 1/2"
    },
    "table": {
-    "id": 29,
-    "name": "PK43",
+    "id": 40,
+    "name": "PK54",
     "type": "CASH_GAME",
     "zone": {
      "id": 8,
