@@ -2,10 +2,10 @@
 
 Reads [Grand Casino Aš's live cash games](https://www.grandcasinoas.eu/en/poker/poker-live) every 10 minutes and its [current tournaments](https://www.grandcasinoas.eu/en/poker) every 30 minutes. All times are **Czech time** (same as Poland). Back to [King's](README.md).
 
-**Last check:** 2026-12-05 03:20 — ✅ OK  
-**Last 24 h:** 145 of 145 checks OK, longest gap 0 h 10 min · **Collecting since:** 2026-10-10 (8070 good checks)
+**Last check:** 2026-12-05 03:30 — ✅ OK  
+**Last 24 h:** 145 of 145 checks OK, longest gap 0 h 10 min · **Collecting since:** 2026-10-10 (8071 good checks)
 
-## Cash games at 2026-12-05 03:20
+## Cash games at 2026-12-05 03:30
 
 ```
 NLH      €1/2     running
@@ -13,7 +13,7 @@ PLO      €2/2     running
 PLO/NLH           waiting
 ```
 
-**Tournaments in play at 2026-12-05 03:00:** Mayoman s Highroller (NLH, €400, 15 of 187 left, level 19, blinds 60000/120000/120000) · Friday Night Bounty (NLH, €100, 2 of 135 left, level 22, blinds 10000/25000/25000)
+**Tournaments in play at 2026-12-05 03:30:** Mayoman s Highroller (NLH, €400, 12 of 187 left, level 20, blinds 75000/150000/150000) · Friday Night Bounty (NLH, €100, 2 of 135 left, level 24, blinds 20000/40000/40000)
 
 ## Festivals and schedule
 
@@ -34,7 +34,7 @@ Average number of running tables (Grand Casino Aš shows which games run, not ho
 | 00:00 | 0.1 | 0.0 | 0.0 | 0.0 | 1.6 | 4.0 | 4.0 | 1.2 |
 | 01:00 | 0.0 | 0.0 | 0.0 | 0.0 | 1.4 | 3.9 | 4.2 | 1.1 |
 | 02:00 | 0.0 | 0.0 | 0.0 | 0.0 | 1.1 | 3.0 | 2.8 | 0.9 |
-| 03:00 | 0.0 | 0.0 | 0.0 | 0.0 | 0.8 | 1.3 | 2.6 | 0.6 |
+| 03:00 | 0.0 | 0.0 | 0.0 | 0.0 | 0.8 | 1.4 | 2.6 | 0.6 |
 | 04:00 | 0.0 | 0.0 | 0.0 | 0.0 | 0.7 | 1.0 | 1.5 | 0.4 |
 | 05:00 | 0.0 | 0.0 | 0.0 | 0.0 | 0.4 | 0.5 | 0.7 | 0.2 |
 | 06:00 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.2 | 0.0 | 0.0 |
@@ -65,7 +65,7 @@ Average number of running tables (Grand Casino Aš shows which games run, not ho
 | 00:00 | 🟨 33% | 🟥 0% | 🟥 9% | 🟥 0% | 🟥 6% | 🟥 5% | 211 |
 | 01:00 | 🟨 31% | 🟥 0% | 🟥 9% | 🟥 0% | 🟥 6% | 🟥 3% | 211 |
 | 02:00 | 🟨 30% | 🟥 0% | 🟥 6% | 🟥 0% | 🟥 6% | 🟥 3% | 217 |
-| 03:00 | 🟥 23% | 🟥 0% | 🟥 4% | 🟥 2% | 🟥 5% | 🟥 1% | 209 |
+| 03:00 | 🟥 23% | 🟥 0% | 🟥 5% | 🟥 2% | 🟥 5% | 🟥 1% | 210 |
 | 04:00 | 🟥 21% | 🟥 0% | 🟥 3% | 🟥 2% | 🟥 2% | 🟥 0% | 211 |
 | 05:00 | 🟥 15% | 🟥 0% | 🟥 1% | 🟥 0% | 🟥 0% | 🟥 0% | 210 |
 | 06:00 | 🟥 3% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 211 |
@@ -93,9 +93,9 @@ Average running tables per check on each kind of day, in total and for NLH and O
 
 | Days | Dates | Checks | Tables | NLH | Omaha | vs normal, same hour |
 |:--|:--|--:|--:|--:|--:|--:|
-| Normal days | 10 Oct – 5 Dec (36 days) | 5056 | 0.3 | 0.3 | 0.0 | -0.0 |
+| Normal days | 10 Oct – 5 Dec (36 days) | 5057 | 0.3 | 0.3 | 0.0 | -0.0 |
 | ↳ with an Omaha tournament on the schedule | 30 Oct – 27 Nov (3 days) | 432 | 0.7 | 0.6 | 0.0 | +0.4 |
-| ↳ without one | 10 Oct – 5 Dec (33 days) | 4624 | 0.3 | 0.2 | 0.0 | -0.0 |
+| ↳ without one | 10 Oct – 5 Dec (33 days) | 4625 | 0.3 | 0.2 | 0.0 | -0.0 |
 | 🎪 PLO festival | 15–18 Oct (4 days) | 578 | 0.5 | 0.3 | 0.1 | +0.2 |
 | 🎪 GRND festival | 4–15 Nov (12 days) | 1718 | 1.2 | 1.0 | 0.2 | +0.9 |
 | 📅 Public holidays | 28 Oct – 18 Nov (5 days) | 718 | 0.4 | 0.4 | 0.0 | +0.1 |
@@ -106,8 +106,8 @@ The most recent ones. The game is read from the tournament's name.
 
 | Tournament | Game | Buy-in | Entries | Seen |
 |:--|:--|--:|--:|:--|
-| Mayoman s Highroller | NLH | €400 | 187 | 2026-10-10 04:00 → 12-05 03:00 |
-| Friday Night Bounty | NLH | €100 | 135 | 2026-12-04 20:00 → 12-05 03:00 |
+| Mayoman s Highroller | NLH | €400 | 187 | 2026-10-10 04:00 → 12-05 03:30 |
+| Friday Night Bounty | NLH | €100 | 135 | 2026-12-04 20:00 → 12-05 03:30 |
 | BHD Friday Freezeout | NLH | €120 | 53 | 2026-12-04 15:30 → 12-04 22:30 |
 | Satellite to Highroller | NLH | €70 | 159 | 2026-11-05 22:00 → 12-04 15:30 |
 | Isar Shutdown | NLH | €70 | 68 | 2026-11-29 12:00 → 11-29 19:00 |
