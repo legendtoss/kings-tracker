@@ -1,8 +1,8 @@
 # 🃏 Olympic Park Casino Tallinn — cash game tracker
 
-Reads [OlyBet's live cash games page](https://olybetpoker.com/ee/en/cash-games/) every 30 minutes (their site has bot protection, so the tracker checks gently and simply records it when a check is refused). All times are **Czech time** (Tallinn is one hour ahead). Back to [King's](README.md).
+Reads [OlyBet's live cash games page](https://olybetpoker.com/ee/en/cash-games/?club=6) every 30 minutes (their site has bot protection, so the tracker checks gently and simply records it when a check is refused). All times are **Czech time** (Tallinn is one hour ahead). Back to [King's](README.md).
 
-**Last check:** 2026-12-06 23:30 — ⚠️ error: blocked by the site's bot protection — details in `debug/olympic-tallinn_page.json`  
+**Last check:** 2026-12-07 00:00 — ⚠️ error: couldn't confirm the page shows the right club — details in `debug/olympic-tallinn_page.json`  
 **Last 24 h:** 0 of 49 checks OK, longest gap 0 h 30 min · **Collecting since:** 2026-10-10 (273 good checks)
 
 **Club:** Olympic Park Casino
@@ -13,7 +13,7 @@ No tables were running.
 
 **Waiting lists:** 6 players · **All games listed:** NLH €1/3 (closed): 0 tables, 0/0 players, 3 waiting PLO/PLO5 €1/3 (closed): 0 tables, 0/0 players, 2 waiting PLO €5/5 (closed): 0 tables, 0/0 players, 0 waiting NLH €5/5 (closed): 0 tables, 0/0 players, 1 waiting
 
-**Tournaments on their site at 2026-12-06 06:00:** live 14:00 Olympic Park Casino NLH Naisteliiga Tallinna etapp 2026 20,000 €80
+**Tournaments on their site at 2026-12-07 00:00:** live 19:15 Olympic Park Casino Monday PLO/5 Card PLO 15,000 €50
 
 ## Festivals and schedule
 
@@ -21,7 +21,7 @@ No tables were running.
 
 No Omaha tournaments on the schedule in the next 14 days.
 
-**Public holidays in the next 30 days** where most players come from (Estonia, Finland): Sun 6 Dec: Independence Day (Finland) · Thu 24 Dec: Christmas Eve (Estonia, Finland) · Fri 25 Dec: Christmas Day (Estonia, Finland) · Sat 26 Dec: Second Day of Christmas (Estonia, Finland) · Fri 1 Jan: New Year's Day (Estonia, Finland).
+**Public holidays in the next 30 days** where most players come from (Estonia, Finland): Thu 24 Dec: Christmas Eve (Estonia, Finland) · Fri 25 Dec: Christmas Day (Estonia, Finland) · Sat 26 Dec: Second Day of Christmas (Estonia, Finland) · Fri 1 Jan: New Year's Day (Estonia, Finland) · Wed 6 Jan: Epiphany (Finland).
 
 ## Busiest times so far
 

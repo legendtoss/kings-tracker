@@ -1,6 +1,6 @@
 {
- "saved_on": "2026-12-06",
- "records": 6,
+ "saved_on": "2026-12-07",
+ "records": 4,
  "fields": [
   "activePause",
   "activePlayers",
@@ -49,453 +49,164 @@
  ],
  "sample": [
   {
-   "referenceTime": "2026-12-06T00:00:15.369",
-   "name": "German Poker Days  - Day 1F",
-   "fullName": "German Poker Days  - Day 1F",
-   "tournamentName": "German Poker Days ",
-   "notes": "15% ITM MC 400€ • played till 10%",
-   "color": "#4a148c",
-   "background": "kings_cards_with_chips.jpg",
-   "status": "RUNNING",
-   "isPaused": false,
-   "currency": "EUR",
-   "effectivePrizePool": 300000,
-   "guaranteeInEffect": true,
-   "overlay": null,
-   "reEntryMaxCount": null,
-   "startingStack": 50000,
-   "openRegistration": false,
-   "lateRegistrationUntilLevel": 10,
-   "expectedLastLevel": 18,
-   "start": "2026-12-05T18:00:16",
-   "pausedSeconds": 0,
-   "pausedMillis": 0,
-   "flightGameTimeDelta": 0,
-   "stickerText": "♠♥♦♣ 10x KINGS MILLION EUROPEAN POKER PACKAGES (3500€) included in prizepool ♠♥♦♣\n\n15% of players ITM (min. cash 400€)\nDay 1 is played down to the last 10% of the field ♠♥♦♣\n\nThe tournament is played as a multi-stack format – if you play multiple flights, only your biggest stack advances to Final day ♠♥♦♣\n\nChipleader of the flight will receive a bonus King's Million European Poker Championship Super Main Event ticket (1.150€) ♦♣♠♥",
-   "totalEntries": 372,
-   "activePlayers": 142,
-   "totalChipCount": 18600000,
-   "averageStack": 130986,
-   "nextBreakStart": "2026-12-06T00:55:16.573",
-   "nextBreakSeconds": 900,
-   "entryValue": 199,
-   "serviceFee": 0,
-   "bountyValue": null,
-   "payoutPositions": null,
-   "currentLevel": {
-    "start": "2026-12-05T23:55:16.573",
-    "gameEnd": "2026-12-06T00:25:16.573",
-    "levelEnd": "2026-12-06T00:25:16.573",
-    "sb": 2000,
-    "bb": 4000,
-    "number": 11,
-    "gameSeconds": 1800,
-    "breakSeconds": 0,
-    "limits": "",
-    "ante": 4000
-   },
-   "nextLevels": [
-    {
-     "sb": 3000,
-     "bb": 6000,
-     "number": 12,
-     "gameSeconds": 1800,
-     "breakSeconds": 900,
-     "limits": "",
-     "ante": 6000
-    },
-    {
-     "sb": 4000,
-     "bb": 8000,
-     "number": 13,
-     "gameSeconds": 1800,
-     "breakSeconds": 0,
-     "limits": "",
-     "ante": 8000
-    }
-   ],
-   "softPauseEnd": null,
-   "activePause": null,
-   "plannedEnd": null,
-   "winningStructureType": "STANDARD",
-   "levelCount": 18,
-   "reEntryCountLimit": null,
-   "subName": "15% ITM MC 400€ • played till 10%",
-   "availableTickets": {
-    "buyIn": 199,
-    "serviceFee": 0,
-    "addon": null,
-    "rebuy": null,
-    "addOnLimit": null,
-    "reBuyLimit": null
-   },
-   "tournament_id": 13890
-  },
-  {
-   "referenceTime": "2026-12-06T00:00:28.987",
-   "name": "GPD Saturday Night Turbo",
-   "fullName": "GPD Saturday Night Turbo",
-   "tournamentName": "GPD Saturday Night Turbo",
-   "notes": null,
-   "color": "#880e4f",
-   "background": null,
-   "status": "RUNNING",
-   "isPaused": false,
-   "currency": "EUR",
-   "effectivePrizePool": 27510,
-   "guaranteeInEffect": false,
-   "overlay": null,
-   "reEntryMaxCount": 2,
-   "startingStack": 15000,
-   "openRegistration": false,
-   "lateRegistrationUntilLevel": 8,
-   "expectedLastLevel": null,
-   "start": "2026-12-05T21:01:12",
-   "pausedSeconds": 0,
-   "pausedMillis": 0,
-   "flightGameTimeDelta": 0,
-   "stickerText": null,
-   "totalEntries": 262,
-   "activePlayers": 93,
-   "totalChipCount": 3930000,
-   "averageStack": 42258,
-   "nextBreakStart": null,
-   "nextBreakSeconds": null,
-   "entryValue": 125,
-   "serviceFee": 0,
-   "bountyValue": null,
-   "payoutPositions": [
-    {
-     "from": 1,
-     "to": 1,
-     "amount": 6085,
-     "label": null
-    },
-    {
-     "from": 2,
-     "to": 2,
-     "amount": 4043,
-     "label": null
-    },
-    {
-     "from": 3,
-     "to": 3,
-     "amount": 2750,
-     "label": null
-    },
-    {
-     "from": 4,
-     "to": 4,
-     "amount": 1919,
-     "label": null
-    },
-    {
-     "from": 5,
-     "to": 5,
-     "amount": 1373,
-     "label": null
-    },
-    {
-     "from": 6,
-     "to": 6,
-     "amount": 1010,
-     "label": null
-    },
-    {
-     "from": 7,
-     "to": 7,
-     "amount": 763,
-     "label": null
-    },
-    {
-     "from": 8,
-     "to": 8,
-     "amount": 593,
-     "label": null
-    },
-    {
-     "from": 9,
-     "to": 9,
-     "amount": 474,
-     "label": null
-    },
-    {
-     "from": 10,
-     "to": 11,
-     "amount": 391,
-     "label": null
-    },
-    {
-     "from": 12,
-     "to": 13,
-     "amount": 332,
-     "label": null
-    },
-    {
-     "from": 14,
-     "to": 17,
-     "amount": 291,
-     "label": null
-    },
-    {
-     "from": 18,
-     "to": 26,
-     "amount": 264,
-     "label": null
-    },
-    {
-     "from": 27,
-     "to": 40,
-     "amount": 251,
-     "label": null
-    }
-   ],
-   "currentLevel": {
-    "start": "2026-12-05T23:31:12.090",
-    "gameEnd": "2026-12-05T23:46:12.090",
-    "levelEnd": "2026-12-06T00:01:12.090",
-    "sb": 1000,
-    "bb": 1500,
-    "number": 10,
-    "gameSeconds": 900,
-    "breakSeconds": 900,
-    "limits": null,
-    "ante": 1500
-   },
-   "nextLevels": [
-    {
-     "sb": 1000,
-     "bb": 2000,
-     "number": 11,
-     "gameSeconds": 900,
-     "breakSeconds": 0,
-     "limits": null,
-     "ante": 2000
-    },
-    {
-     "sb": 1500,
-     "bb": 3000,
-     "number": 12,
-     "gameSeconds": 900,
-     "breakSeconds": 0,
-     "limits": null,
-     "ante": 3000
-    }
-   ],
-   "softPauseEnd": null,
-   "activePause": {
-    "type": "LEVEL_BREAK",
-    "flightTimeRunning": true,
-    "sinceTime": "2026-12-05T23:46:12.090",
-    "untilTime": "2026-12-06T00:01:12.090",
-    "previousPause": null
-   },
-   "plannedEnd": null,
-   "winningStructureType": "STANDARD",
-   "levelCount": null,
-   "reEntryCountLimit": 2,
-   "availableTickets": {
-    "buyIn": 125,
-    "serviceFee": 0,
-    "addon": null,
-    "rebuy": null,
-    "addOnLimit": null,
-    "reBuyLimit": null
-   },
-   "tournament_id": 13883
-  },
-  {
-   "referenceTime": "2026-12-06T00:00:26.461",
-   "name": "German Poker Days  - Day 1G Turbo",
-   "fullName": "German Poker Days  - Day 1G Turbo",
-   "tournamentName": "German Poker Days ",
-   "notes": "15% ITM MC 400€ • played till 10%",
-   "color": "#b71c1c",
-   "background": "kings_cards_with_chips.jpg",
-   "status": "READY_FOR_PUBLICATION",
-   "isPaused": false,
-   "currency": "EUR",
-   "effectivePrizePool": 300000,
-   "guaranteeInEffect": true,
-   "overlay": null,
-   "reEntryMaxCount": null,
-   "startingStack": 50000,
-   "openRegistration": true,
-   "lateRegistrationUntilLevel": 10,
-   "expectedLastLevel": 16,
-   "start": "2026-12-06T11:00:00",
-   "pausedSeconds": null,
-   "pausedMillis": null,
-   "flightGameTimeDelta": null,
-   "stickerText": "♠♥♦♣ 10x KINGS MILLION EUROPEAN POKER PACKAGES (3500€) included in prizepool ♠♥♦♣\n\n15% of players ITM (min. cash 400€)\nDay 1 is played down to the last 10% of the field ♠♥♦♣\n\nThe tournament is played as a multi-stack format – if you play multiple flights, only your biggest stack advances to Final day ♠♥♦♣\n\nChipleader of the flight will receive a bonus King's Million European Poker Championship Super Main Event ticket (1.150€) ♦♣♠♥",
-   "totalEntries": 0,
-   "activePlayers": 0,
-   "totalChipCount": 0,
-   "averageStack": 0,
-   "nextBreakStart": null,
-   "nextBreakSeconds": null,
-   "entryValue": 199,
-   "serviceFee": 0,
-   "bountyValue": null,
-   "payoutPositions": null,
-   "currentLevel": null,
-   "nextLevels": [
-    {
-     "sb": 100,
-     "bb": 300,
-     "number": 1,
-     "gameSeconds": 720,
-     "breakSeconds": 0,
-     "limits": "",
-     "ante": 300
-    },
-    {
-     "sb": 200,
-     "bb": 400,
-     "number": 2,
-     "gameSeconds": 720,
-     "breakSeconds": 0,
-     "limits": "",
-     "ante": 400
-    }
-   ],
-   "softPauseEnd": null,
-   "activePause": null,
-   "plannedEnd": null,
-   "winningStructureType": "STANDARD",
-   "levelCount": 16,
-   "reEntryCountLimit": null,
-   "subName": "15% ITM MC 400€ • played till 10%",
-   "availableTickets": {
-    "buyIn": 199,
-    "serviceFee": 0,
-    "addon": null,
-    "rebuy": null,
-    "addOnLimit": null,
-    "reBuyLimit": null
-   },
-   "tournament_id": 13891
-  },
-  {
-   "referenceTime": "2026-12-06T00:00:26.541",
-   "name": "German Poker Days  -  Day 1 Flip and Go Pineapple",
-   "fullName": "German Poker Days  -  Day 1 Flip and Go Pineapple",
-   "tournamentName": "German Poker Days ",
-   "notes": "10 players play 1 hand and the winner advances to Final Day with 400€ mincash",
-   "color": "#b71c1c",
-   "background": "kings_cards_with_chips.jpg",
-   "status": "READY_FOR_PUBLICATION",
-   "isPaused": false,
-   "currency": "EUR",
-   "effectivePrizePool": 300000,
-   "guaranteeInEffect": true,
-   "overlay": null,
-   "reEntryMaxCount": null,
-   "startingStack": 50000,
-   "openRegistration": true,
-   "lateRegistrationUntilLevel": 1,
-   "expectedLastLevel": 1,
-   "start": "2026-12-06T13:30:00",
-   "pausedSeconds": null,
-   "pausedMillis": null,
-   "flightGameTimeDelta": null,
-   "stickerText": "♠♥♦♣ 10x KINGS MILLION EUROPEAN POKER PACKAGES (3500€) included in prizepool ♠♥♦♣\n\n15% of players ITM (min. cash 400€)\nDay 1 is played down to the last 10% of the field ♠♥♦♣\n\nThe tournament is played as a multi-stack format – if you play multiple flights, only your biggest stack advances to Final day ♠♥♦♣\n\nChipleader of the flight will receive a bonus King's Million European Poker Championship Super Main Event ticket (1.150€) ♦♣♠♥",
-   "totalEntries": 0,
-   "activePlayers": 0,
-   "totalChipCount": 0,
-   "averageStack": 0,
-   "nextBreakStart": null,
-   "nextBreakSeconds": null,
-   "entryValue": 199,
-   "serviceFee": 0,
-   "bountyValue": null,
-   "payoutPositions": null,
-   "currentLevel": null,
-   "nextLevels": [
-    {
-     "sb": 50000,
-     "bb": 50000,
-     "number": 1,
-     "gameSeconds": 8400,
-     "breakSeconds": 300,
-     "limits": null,
-     "ante": 50000
-    }
-   ],
-   "softPauseEnd": null,
-   "activePause": null,
-   "plannedEnd": null,
-   "winningStructureType": "STANDARD",
-   "levelCount": 1,
-   "reEntryCountLimit": null,
-   "subName": "10 players play 1 hand and the winner advances to Final Day with 400€ mincash",
-   "availableTickets": {
-    "buyIn": 199,
-    "serviceFee": 0,
-    "addon": null,
-    "rebuy": null,
-    "addOnLimit": null,
-    "reBuyLimit": null
-   },
-   "tournament_id": 13892
-  },
-  {
-   "referenceTime": "2026-12-06T00:00:26.637",
+   "referenceTime": "2026-12-07T00:00:37.396",
    "name": "German Poker Days  - Final Day",
    "fullName": "German Poker Days  - Final Day",
    "tournamentName": "German Poker Days ",
    "notes": "All players ITM",
    "color": "#1a237e",
    "background": "chips_with_cards_small.png",
-   "status": "READY_FOR_PUBLICATION",
-   "isPaused": false,
+   "status": "PAUSED",
+   "isPaused": true,
    "currency": "EUR",
-   "effectivePrizePool": 300000,
-   "guaranteeInEffect": true,
+   "effectivePrizePool": 333985,
+   "guaranteeInEffect": false,
    "overlay": null,
    "reEntryMaxCount": 0,
    "startingStack": 50000,
    "openRegistration": false,
    "lateRegistrationUntilLevel": null,
    "expectedLastLevel": null,
-   "start": "2026-12-06T16:00:00",
-   "pausedSeconds": null,
-   "pausedMillis": null,
-   "flightGameTimeDelta": null,
-   "stickerText": "♠♥♦♣ 10x KINGS MILLION EUROPEAN POKER PACKAGES (3500€) included in prizepool ♠♥♦♣\n\n15% of players ITM (min. cash 400€)\nDay 1 is played down to the last 10% of the field ♠♥♦♣\n\nThe tournament is played as a multi-stack format – if you play multiple flights, only your biggest stack advances to Final day ♠♥♦♣\n\nChipleader of the flight will receive a bonus King's Million European Poker Championship Super Main Event ticket (1.150€) ♦♣♠♥",
-   "totalEntries": 0,
-   "activePlayers": 0,
-   "totalChipCount": 0,
-   "averageStack": 0,
+   "start": "2026-12-06T16:17:25",
+   "pausedSeconds": 2028,
+   "pausedMillis": 2028849,
+   "flightGameTimeDelta": -1599643,
+   "stickerText": "♠♥♦♣ 10x KINGS MILLION EUROPEAN POKER PACKAGES (3500€) included in prizepool ♠♥♦♣\nRedraw last 27, 18, 9 players ♠♥♦♣\n",
+   "totalEntries": 1998,
+   "activePlayers": 18,
+   "totalChipCount": 99900000,
+   "averageStack": 5550000,
    "nextBreakStart": null,
    "nextBreakSeconds": null,
    "entryValue": 199,
    "serviceFee": 0,
    "bountyValue": null,
-   "payoutPositions": null,
-   "currentLevel": null,
-   "nextLevels": [
+   "payoutPositions": [
     {
-     "sb": 10000,
-     "bb": 20000,
-     "number": 17,
-     "gameSeconds": 1500,
-     "breakSeconds": 0,
-     "limits": "",
-     "ante": 20000
+     "from": 1,
+     "to": 1,
+     "amount": 39000,
+     "label": "3500€ package"
     },
     {
-     "sb": 15000,
-     "bb": 30000,
-     "number": 18,
+     "from": 2,
+     "to": 2,
+     "amount": 24200,
+     "label": "3500€ package"
+    },
+    {
+     "from": 3,
+     "to": 3,
+     "amount": 17400,
+     "label": "3500€ package"
+    },
+    {
+     "from": 4,
+     "to": 4,
+     "amount": 12800,
+     "label": "3500€ package"
+    },
+    {
+     "from": 5,
+     "to": 5,
+     "amount": 9700,
+     "label": "3500€ package"
+    },
+    {
+     "from": 6,
+     "to": 6,
+     "amount": 7300,
+     "label": "3500€ package"
+    },
+    {
+     "from": 7,
+     "to": 7,
+     "amount": 5475,
+     "label": "3500€ package"
+    },
+    {
+     "from": 8,
+     "to": 8,
+     "amount": 4075,
+     "label": "3500€ package"
+    },
+    {
+     "from": 9,
+     "to": 9,
+     "amount": 3000,
+     "label": "3500€ package"
+    },
+    {
+     "from": 10,
+     "to": 10,
+     "amount": 2185,
+     "label": "3500€ package"
+    },
+    {
+     "from": 11,
+     "to": 11,
+     "amount": 2185,
+     "label": null
+    },
+    {
+     "from": 12,
+     "to": 15,
+     "amount": 1595,
+     "label": null
+    },
+    {
+     "from": 16,
+     "to": 18,
+     "amount": 1145,
+     "label": null
+    }
+   ],
+   "currentLevel": {
+    "start": "2026-12-06T23:31:14.475",
+    "gameEnd": "2026-12-07T00:11:14.475",
+    "levelEnd": "2026-12-07T00:11:14.475",
+    "sb": 150000,
+    "bb": 300000,
+    "number": 26,
+    "gameSeconds": 2400,
+    "breakSeconds": 0,
+    "limits": "",
+    "ante": 300000
+   },
+   "nextLevels": [
+    {
+     "sb": 200000,
+     "bb": 400000,
+     "number": 27,
+     "gameSeconds": 2400,
+     "breakSeconds": 900,
+     "limits": "",
+     "ante": 400000
+    },
+    {
+     "sb": 300000,
+     "bb": 600000,
+     "number": 28,
      "gameSeconds": 2400,
      "breakSeconds": 0,
      "limits": "",
-     "ante": 30000
+     "ante": 600000
     }
    ],
-   "softPauseEnd": null,
-   "activePause": null,
+   "softPauseEnd": "2026-12-07T00:05:29.000",
+   "activePause": {
+    "type": "BREAK",
+    "flightTimeRunning": false,
+    "sinceTime": "2026-12-06T23:53:28.190",
+    "untilTime": "2026-12-07T00:05:29.000",
+    "previousPause": {
+     "type": "SUSPENSION",
+     "flightTimeRunning": false,
+     "sinceTime": "2026-12-06T23:52:48.499",
+     "untilTime": null,
+     "previousPause": null
+    }
+   },
    "plannedEnd": null,
    "winningStructureType": "STANDARD",
    "levelCount": null,
@@ -510,6 +221,316 @@
     "reBuyLimit": null
    },
    "tournament_id": 13893
+  },
+  {
+   "referenceTime": "2026-12-07T00:00:39.158",
+   "name": "GPD High Roller",
+   "fullName": "GPD High Roller",
+   "tournamentName": "GPD High Roller",
+   "notes": null,
+   "color": "#bf360c",
+   "background": null,
+   "status": "RUNNING",
+   "isPaused": false,
+   "currency": "EUR",
+   "effectivePrizePool": 50862,
+   "guaranteeInEffect": false,
+   "overlay": null,
+   "reEntryMaxCount": 2,
+   "startingStack": 100000,
+   "openRegistration": false,
+   "lateRegistrationUntilLevel": 8,
+   "expectedLastLevel": null,
+   "start": "2026-12-06T18:00:17",
+   "pausedSeconds": 119,
+   "pausedMillis": 119314,
+   "flightGameTimeDelta": -119314,
+   "stickerText": "♠♥♦♣ Redraw last 27, 18, 9 Players ♠♥♦♣",
+   "totalEntries": 173,
+   "activePlayers": 43,
+   "totalChipCount": 17300000,
+   "averageStack": 402326,
+   "nextBreakStart": null,
+   "nextBreakSeconds": null,
+   "entryValue": 350,
+   "serviceFee": 0,
+   "bountyValue": null,
+   "payoutPositions": [
+    {
+     "from": 1,
+     "to": 1,
+     "amount": 12327,
+     "label": null
+    },
+    {
+     "from": 2,
+     "to": 2,
+     "amount": 8015,
+     "label": null
+    },
+    {
+     "from": 3,
+     "to": 3,
+     "amount": 5379,
+     "label": null
+    },
+    {
+     "from": 4,
+     "to": 4,
+     "amount": 3731,
+     "label": null
+    },
+    {
+     "from": 5,
+     "to": 5,
+     "amount": 2677,
+     "label": null
+    },
+    {
+     "from": 6,
+     "to": 6,
+     "amount": 1990,
+     "label": null
+    },
+    {
+     "from": 7,
+     "to": 7,
+     "amount": 1534,
+     "label": null
+    },
+    {
+     "from": 8,
+     "to": 8,
+     "amount": 1228,
+     "label": null
+    },
+    {
+     "from": 9,
+     "to": 9,
+     "amount": 1023,
+     "label": null
+    },
+    {
+     "from": 10,
+     "to": 11,
+     "amount": 888,
+     "label": null
+    },
+    {
+     "from": 12,
+     "to": 13,
+     "amount": 804,
+     "label": null
+    },
+    {
+     "from": 14,
+     "to": 17,
+     "amount": 751,
+     "label": null
+    },
+    {
+     "from": 18,
+     "to": 26,
+     "amount": 730,
+     "label": null
+    }
+   ],
+   "currentLevel": {
+    "start": "2026-12-06T23:32:20.280",
+    "gameEnd": "2026-12-06T23:57:20.280",
+    "levelEnd": "2026-12-07T00:12:20.280",
+    "sb": 10000,
+    "bb": 15000,
+    "number": 12,
+    "gameSeconds": 1500,
+    "breakSeconds": 900,
+    "limits": null,
+    "ante": 15000
+   },
+   "nextLevels": [
+    {
+     "sb": 10000,
+     "bb": 20000,
+     "number": 13,
+     "gameSeconds": 1500,
+     "breakSeconds": 0,
+     "limits": null,
+     "ante": 20000
+    },
+    {
+     "sb": 15000,
+     "bb": 30000,
+     "number": 14,
+     "gameSeconds": 1500,
+     "breakSeconds": 0,
+     "limits": null,
+     "ante": 30000
+    }
+   ],
+   "softPauseEnd": null,
+   "activePause": {
+    "type": "LEVEL_BREAK",
+    "flightTimeRunning": true,
+    "sinceTime": "2026-12-06T23:57:20.280",
+    "untilTime": "2026-12-07T00:12:20.280",
+    "previousPause": null
+   },
+   "plannedEnd": null,
+   "winningStructureType": "STANDARD",
+   "levelCount": null,
+   "reEntryCountLimit": 2,
+   "availableTickets": {
+    "buyIn": 350,
+    "serviceFee": 0,
+    "addon": null,
+    "rebuy": null,
+    "addOnLimit": null,
+    "reBuyLimit": null
+   },
+   "tournament_id": 13884
+  },
+  {
+   "referenceTime": "2026-12-07T00:00:05.875",
+   "name": "Satellite to Mystery Bounty - Day 1A",
+   "fullName": "Satellite to Mystery Bounty - Day 1A",
+   "tournamentName": "Satellite to Mystery Bounty - Day 1A",
+   "notes": null,
+   "color": "#f57f17",
+   "background": null,
+   "status": "READY_FOR_PUBLICATION",
+   "isPaused": false,
+   "currency": "EUR",
+   "effectivePrizePool": 1350,
+   "guaranteeInEffect": true,
+   "overlay": null,
+   "reEntryMaxCount": null,
+   "startingStack": 10000,
+   "openRegistration": true,
+   "lateRegistrationUntilLevel": 8,
+   "expectedLastLevel": null,
+   "start": "2026-12-07T15:00:00",
+   "pausedSeconds": null,
+   "pausedMillis": null,
+   "flightGameTimeDelta": null,
+   "stickerText": null,
+   "totalEntries": 0,
+   "activePlayers": 0,
+   "totalChipCount": 0,
+   "averageStack": 0,
+   "nextBreakStart": null,
+   "nextBreakSeconds": null,
+   "entryValue": 20,
+   "serviceFee": 0,
+   "bountyValue": null,
+   "payoutPositions": null,
+   "currentLevel": null,
+   "nextLevels": [
+    {
+     "sb": 100,
+     "bb": 100,
+     "number": 1,
+     "gameSeconds": 900,
+     "breakSeconds": 0,
+     "limits": null,
+     "ante": 100
+    },
+    {
+     "sb": 100,
+     "bb": 200,
+     "number": 2,
+     "gameSeconds": 900,
+     "breakSeconds": 0,
+     "limits": null,
+     "ante": 200
+    }
+   ],
+   "softPauseEnd": null,
+   "activePause": null,
+   "plannedEnd": null,
+   "winningStructureType": "SATELLITE",
+   "levelCount": null,
+   "reEntryCountLimit": null,
+   "availableTickets": {
+    "buyIn": 20,
+    "serviceFee": 0,
+    "addon": null,
+    "rebuy": null,
+    "addOnLimit": null,
+    "reBuyLimit": null
+   },
+   "tournament_id": 14045
+  },
+  {
+   "referenceTime": "2026-12-07T00:00:05.954",
+   "name": "$ZTO$ NLH Mystery Bounty - Day 1A",
+   "fullName": "$ZTO$ NLH Mystery Bounty - Day 1A",
+   "tournamentName": "$ZTO$ NLH Mystery Bounty",
+   "notes": "MB 35€ • 15% ITM MC 175€ • played till 10%",
+   "color": "#e65100",
+   "background": null,
+   "status": "READY_FOR_PUBLICATION",
+   "isPaused": false,
+   "currency": "EUR",
+   "effectivePrizePool": 40000,
+   "guaranteeInEffect": true,
+   "overlay": null,
+   "reEntryMaxCount": null,
+   "startingStack": 50000,
+   "openRegistration": true,
+   "lateRegistrationUntilLevel": 10,
+   "expectedLastLevel": 18,
+   "start": "2026-12-07T18:00:00",
+   "pausedSeconds": null,
+   "pausedMillis": null,
+   "flightGameTimeDelta": null,
+   "stickerText": "15% of players ITM (min. cash 175€) ♠♥♦♣\n\n35€ goes in the Mystery Bounty prizepool ♠♥♦♣\n\nDay 1 is played down to the last 10% of the field ♠♥♦♣\n\nThe tournament is played as a multi-stack format – if you play multiple flights, only your biggest stack advances to Final day ♠♥♦♣\n\nChipleader of the flight will receive a bonus King's Million European Poker Championship Super Main Event ticket (1.150€) ♦♣♠♥",
+   "totalEntries": 0,
+   "activePlayers": 0,
+   "totalChipCount": 0,
+   "averageStack": 0,
+   "nextBreakStart": null,
+   "nextBreakSeconds": null,
+   "entryValue": 100,
+   "serviceFee": 0,
+   "bountyValue": 35,
+   "payoutPositions": null,
+   "currentLevel": null,
+   "nextLevels": [
+    {
+     "sb": 100,
+     "bb": 300,
+     "number": 1,
+     "gameSeconds": 1800,
+     "breakSeconds": 0,
+     "limits": "",
+     "ante": 300
+    },
+    {
+     "sb": 200,
+     "bb": 400,
+     "number": 2,
+     "gameSeconds": 1800,
+     "breakSeconds": 0,
+     "limits": "",
+     "ante": 400
+    }
+   ],
+   "softPauseEnd": null,
+   "activePause": null,
+   "plannedEnd": null,
+   "winningStructureType": "STANDARD",
+   "levelCount": 18,
+   "reEntryCountLimit": null,
+   "subName": "MB 35€ • 15% ITM MC 175€ • played till 10%",
+   "availableTickets": {
+    "buyIn": 100,
+    "serviceFee": 0,
+    "addon": null,
+    "rebuy": null,
+    "addOnLimit": null,
+    "reBuyLimit": null
+   },
+   "tournament_id": 14003
   }
  ]
 }

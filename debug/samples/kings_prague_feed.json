@@ -1,6 +1,6 @@
 {
- "saved_on": "2026-12-06",
- "records": 31,
+ "saved_on": "2026-12-07",
+ "records": 28,
  "fields": [
   "gameProfile",
   "gameType",
@@ -15,10 +15,42 @@
  "sample": [
   {
    "status": "PLAYING",
-   "startTime": "2026-12-05T15:36:12",
-   "startPlayingTime": "2026-12-05T17:50:17",
+   "startTime": "2026-12-06T19:07:35",
+   "startPlayingTime": "2026-12-06T19:07:38",
    "seatCount": 8,
-   "playerCount": 8,
+   "playerCount": 7,
+   "gameType": {
+    "id": 9,
+    "name": "Omaha Poker"
+   },
+   "gameProfile": {
+    "id": 78,
+    "name": "PLO 50-50 5cards",
+    "params": {
+     "smallBlind": 50,
+     "bigBlind": 50,
+     "buyInMin": null,
+     "buyInMax": null
+    },
+    "blindsFormatted": "€ 50/50"
+   },
+   "table": {
+    "id": 113,
+    "name": "PKH1",
+    "type": "CASH_GAME",
+    "zone": {
+     "id": 5,
+     "name": "HILTON"
+    }
+   },
+   "venue": 3
+  },
+  {
+   "status": "PLAYING",
+   "startTime": "2026-12-06T18:05:11",
+   "startPlayingTime": "2026-12-06T19:02:26",
+   "seatCount": 8,
+   "playerCount": 7,
    "gameType": {
     "id": 9,
     "name": "Omaha Poker"
@@ -46,75 +78,11 @@
    "venue": 3
   },
   {
-   "status": "STARTED",
-   "startTime": "2026-12-05T23:38:45",
-   "startPlayingTime": null,
+   "status": "PLAYING",
+   "startTime": "2026-12-06T15:32:38",
+   "startPlayingTime": "2026-12-06T15:35:39",
    "seatCount": 8,
    "playerCount": 7,
-   "gameType": {
-    "id": 9,
-    "name": "Omaha Poker"
-   },
-   "gameProfile": {
-    "id": 78,
-    "name": "PLO 50-50 5cards",
-    "params": {
-     "smallBlind": 50,
-     "bigBlind": 50,
-     "buyInMin": null,
-     "buyInMax": null
-    },
-    "blindsFormatted": "€ 50/50"
-   },
-   "table": {
-    "id": 119,
-    "name": "PKH3",
-    "type": "CASH_GAME",
-    "zone": {
-     "id": 5,
-     "name": "HILTON"
-    }
-   },
-   "venue": 3
-  },
-  {
-   "status": "PLAYING",
-   "startTime": "2026-12-05T19:11:39",
-   "startPlayingTime": "2026-12-05T19:38:32",
-   "seatCount": 8,
-   "playerCount": 8,
-   "gameType": {
-    "id": 9,
-    "name": "Omaha Poker"
-   },
-   "gameProfile": {
-    "id": 10,
-    "name": "PLO 50-50",
-    "params": {
-     "smallBlind": 50,
-     "bigBlind": 50,
-     "buyInMin": null,
-     "buyInMax": null
-    },
-    "blindsFormatted": "€ 50/50"
-   },
-   "table": {
-    "id": 113,
-    "name": "PKH1",
-    "type": "CASH_GAME",
-    "zone": {
-     "id": 5,
-     "name": "HILTON"
-    }
-   },
-   "venue": 3
-  },
-  {
-   "status": "PLAYING",
-   "startTime": "2026-12-05T17:04:37",
-   "startPlayingTime": "2026-12-05T17:04:40",
-   "seatCount": 8,
-   "playerCount": 8,
    "gameType": {
     "id": 9,
     "name": "Omaha Poker"
@@ -131,8 +99,8 @@
     "blindsFormatted": "€ 25/25"
    },
    "table": {
-    "id": 163,
-    "name": "PKH12",
+    "id": 164,
+    "name": "PKH13",
     "type": "CASH_GAME",
     "zone": {
      "id": 12,
@@ -143,10 +111,10 @@
   },
   {
    "status": "PLAYING",
-   "startTime": "2026-12-05T18:08:57",
-   "startPlayingTime": "2026-12-05T18:11:04",
+   "startTime": "2026-12-06T13:30:56",
+   "startPlayingTime": "2026-12-06T13:31:06",
    "seatCount": 8,
-   "playerCount": 8,
+   "playerCount": 6,
    "gameType": {
     "id": 9,
     "name": "Omaha Poker"
@@ -163,8 +131,40 @@
     "blindsFormatted": "€ 25/25"
    },
    "table": {
-    "id": 166,
-    "name": "PKH15",
+    "id": 161,
+    "name": "PKH10",
+    "type": "CASH_GAME",
+    "zone": {
+     "id": 12,
+     "name": "GRAND BALLROOM"
+    }
+   },
+   "venue": 3
+  },
+  {
+   "status": "PLAYING",
+   "startTime": "2026-12-06T23:33:37",
+   "startPlayingTime": "2026-12-06T23:33:40",
+   "seatCount": 8,
+   "playerCount": 6,
+   "gameType": {
+    "id": 10,
+    "name": "No Limit Holdem"
+   },
+   "gameProfile": {
+    "id": 8,
+    "name": "NLH 10-25",
+    "params": {
+     "smallBlind": 10,
+     "bigBlind": 25,
+     "buyInMin": null,
+     "buyInMax": null
+    },
+    "blindsFormatted": "€ 10/25"
+   },
+   "table": {
+    "id": 162,
+    "name": "PKH11",
     "type": "CASH_GAME",
     "zone": {
      "id": 12,
