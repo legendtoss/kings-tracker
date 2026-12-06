@@ -1,8 +1,8 @@
 # 🃏 Olympic Casino Vilnius — cash game tracker
 
-Reads [OlyBet's live cash games page](https://olybetpoker.com/lt/en/cash-games/) every 30 minutes (their site has bot protection, so the tracker checks gently and simply records it when a check is refused). All times are **Czech time** (Vilnius is one hour ahead). Back to [King's](README.md).
+Reads [OlyBet's live cash games page](https://olybetpoker.com/lt/cash-games/?club=10) every 30 minutes (their site has bot protection, so the tracker checks gently and simply records it when a check is refused). All times are **Czech time** (Vilnius is one hour ahead). Back to [King's](README.md).
 
-**Last check:** 2026-12-06 06:30 — ⚠️ error: blocked by the site's bot protection — details in `debug/olympic-vilnius_page.json`  
+**Last check:** 2026-12-06 07:00 — ⚠️ error: couldn't confirm the page shows the right club — details in `debug/olympic-vilnius_page.json`  
 **Last 24 h:** 0 of 49 checks OK, longest gap 0 h 30 min · **Collecting since:** 2026-10-10 (326 good checks)
 
 **Club:** Olympic Casino Vilnius, Lietuva
@@ -13,7 +13,7 @@ No tables were running.
 
 **Waiting lists:** 0 players · **All games listed:** Dealer's Choice €1/2 (waiting to start): 1 table, 0/8 players, 0 waiting NLH €1/2 (waiting to start): 1 table, 0/9 players, 0 waiting
 
-**Tournaments on their site at 2026-12-06 02:00:** live 12:00 Olympic Casino Vilnius, Lietuva 2 NLH Championship Day 2 30,000 €555 15:00 Olympic Casino Vilnius, Lietuva 8 Progressive Bounty Day 1 30,000 €350 18:00 Olympic Casino Vilnius, Lietuva 9 NLH/PLO4 20,000 €200 21:00 Olympic Casino Vilnius, Lietuva 10 Satellite to €2,000 High Roller 15,000 €80
+**Tournaments on their site at 2026-12-06 07:00:** live 12:00 Olympic Casino Vilnius, Lietuva 2 NLH Championship Day 2 30,000 €555 15:00 Olympic Casino Vilnius, Lietuva 8 Progressive Bounty Day 1 30,000 €350 18:00 Olympic Casino Vilnius, Lietuva 9 NLH/PLO4 20,000 €200 21:00 Olympic Casino Vilnius, Lietuva 10 Satellite to €2,000 High Roller 15,000 €80
 
 ## Festivals and schedule
 
