@@ -2,10 +2,10 @@
 
 Reads [Grand Casino Aš's live cash games](https://www.grandcasinoas.eu/en/poker/poker-live) every 10 minutes and its [current tournaments](https://www.grandcasinoas.eu/en/poker) every 30 minutes. All times are **Czech time** (same as Poland). Back to [King's](README.md).
 
-**Last check:** 2026-12-07 00:40 — ✅ OK  
-**Last 24 h:** 145 of 145 checks OK, longest gap 0 h 10 min · **Collecting since:** 2026-10-10 (8341 good checks)
+**Last check:** 2026-12-07 00:50 — ✅ OK  
+**Last 24 h:** 145 of 145 checks OK, longest gap 0 h 10 min · **Collecting since:** 2026-10-10 (8342 good checks)
 
-## Cash games at 2026-12-07 00:40
+## Cash games at 2026-12-07 00:50
 
 No cash games listed.
 
@@ -58,7 +58,7 @@ Average number of running tables (Grand Casino Aš shows which games run, not ho
 
 | Hour | NLH €1/2 | NLH €1/3 | PLO €2/2 | PLO 5Card €2/2 | PLO €5/5 | DC €2/2 | DC €5/5 | Checks |
 |:--|--:|--:|--:|--:|--:|--:|--:|--:|
-| 00:00 | 🟨 34% | 🟥 0% | 🟥 11% | 🟥 0% | 🟥 3% | 🟥 5% | 🟥 5% | 222 |
+| 00:00 | 🟨 34% | 🟥 0% | 🟥 11% | 🟥 0% | 🟥 3% | 🟥 5% | 🟥 5% | 223 |
 | 01:00 | 🟨 33% | 🟥 0% | 🟥 11% | 🟥 0% | 🟥 3% | 🟥 6% | 🟥 3% | 217 |
 | 02:00 | 🟨 32% | 🟥 0% | 🟥 9% | 🟥 0% | 🟥 3% | 🟥 5% | 🟥 3% | 223 |
 | 03:00 | 🟨 26% | 🟥 0% | 🟥 8% | 🟥 2% | 🟥 3% | 🟥 5% | 🟥 1% | 218 |
@@ -89,9 +89,9 @@ Average running tables per check on each kind of day, in total and for NLH and O
 
 | Days | Dates | Checks | Tables | NLH | Omaha | vs normal, same hour |
 |:--|:--|--:|--:|--:|--:|--:|
-| Normal days | 10 Oct – 7 Dec (38 days) | 5327 | 0.4 | 0.3 | 0.0 | +0.0 |
+| Normal days | 10 Oct – 7 Dec (38 days) | 5328 | 0.4 | 0.3 | 0.0 | +0.0 |
 | ↳ with an Omaha tournament on the schedule | 30 Oct – 27 Nov (3 days) | 432 | 0.7 | 0.6 | 0.0 | +0.4 |
-| ↳ without one | 10 Oct – 7 Dec (35 days) | 4895 | 0.3 | 0.2 | 0.0 | -0.0 |
+| ↳ without one | 10 Oct – 7 Dec (35 days) | 4896 | 0.3 | 0.2 | 0.0 | -0.0 |
 | 🎪 PLO festival | 15–18 Oct (4 days) | 578 | 0.5 | 0.3 | 0.1 | +0.2 |
 | 🎪 GRND festival | 4–15 Nov (12 days) | 1718 | 1.2 | 1.0 | 0.2 | +0.8 |
 | 📅 Public holidays | 28 Oct – 18 Nov (5 days) | 718 | 0.4 | 0.4 | 0.0 | +0.1 |
