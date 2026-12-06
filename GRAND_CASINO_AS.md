@@ -2,16 +2,16 @@
 
 Reads [Grand Casino Aš's live cash games](https://www.grandcasinoas.eu/en/poker/poker-live) every 10 minutes and its [current tournaments](https://www.grandcasinoas.eu/en/poker) every 30 minutes. All times are **Czech time** (same as Poland). Back to [King's](README.md).
 
-**Last check:** 2026-12-06 21:50 — ✅ OK  
-**Last 24 h:** 145 of 145 checks OK, longest gap 0 h 10 min · **Collecting since:** 2026-10-10 (8324 good checks)
+**Last check:** 2026-12-06 22:00 — ✅ OK  
+**Last 24 h:** 145 of 145 checks OK, longest gap 0 h 10 min · **Collecting since:** 2026-10-10 (8325 good checks)
 
-## Cash games at 2026-12-06 21:50
+## Cash games at 2026-12-06 22:00
 
 ```
 PLO/NLH           waiting
 ```
 
-**Tournaments in play at 2026-12-06 21:30:** Barista Rebel Cup (NLH, €130, 3 of 96 left, level 23, blinds 15000/30000/30000)
+**Tournaments in play at 2026-12-06 22:00:** Barista Rebel Cup (NLH, €130, 2 of 96 left, level 24, blinds 20000/40000/40000)
 
 ## Festivals and schedule
 
@@ -82,7 +82,7 @@ Average number of running tables (Grand Casino Aš shows which games run, not ho
 | 19:00 | 🟥 14% | 🟥 0% | 🟥 5% | 🟥 0% | 🟥 0% | 🟥 1% | 🟥 0% | 223 |
 | 20:00 | 🟥 20% | 🟥 0% | 🟥 3% | 🟥 0% | 🟥 0% | 🟥 3% | 🟥 0% | 223 |
 | 21:00 | 🟨 25% | 🟥 0% | 🟥 6% | 🟥 0% | 🟥 0% | 🟥 3% | 🟥 4% | 223 |
-| 22:00 | 🟨 32% | 🟥 0% | 🟥 8% | 🟥 0% | 🟥 0% | 🟥 3% | 🟥 6% | 217 |
+| 22:00 | 🟨 32% | 🟥 0% | 🟥 8% | 🟥 0% | 🟥 0% | 🟥 3% | 🟥 6% | 218 |
 | 23:00 | 🟨 36% | 🟥 0% | 🟥 11% | 🟥 0% | 🟥 0% | 🟥 4% | 🟥 5% | 217 |
 
 ## Festivals, holidays and normal days
@@ -91,12 +91,12 @@ Average running tables per check on each kind of day, in total and for NLH and O
 
 | Days | Dates | Checks | Tables | NLH | Omaha | vs normal, same hour |
 |:--|:--|--:|--:|--:|--:|--:|
-| Normal days | 10 Oct – 6 Dec (37 days) | 5310 | 0.4 | 0.3 | 0.0 | +0.0 |
+| Normal days | 10 Oct – 6 Dec (37 days) | 5311 | 0.4 | 0.3 | 0.0 | +0.0 |
 | ↳ with an Omaha tournament on the schedule | 30 Oct – 27 Nov (3 days) | 432 | 0.7 | 0.6 | 0.0 | +0.4 |
-| ↳ without one | 10 Oct – 6 Dec (34 days) | 4878 | 0.3 | 0.3 | 0.0 | -0.0 |
+| ↳ without one | 10 Oct – 6 Dec (34 days) | 4879 | 0.3 | 0.3 | 0.0 | -0.0 |
 | 🎪 PLO festival | 15–18 Oct (4 days) | 578 | 0.5 | 0.3 | 0.1 | +0.2 |
 | 🎪 GRND festival | 4–15 Nov (12 days) | 1718 | 1.2 | 1.0 | 0.2 | +0.8 |
-| 📅 Public holidays | 28 Oct – 18 Nov (5 days) | 718 | 0.4 | 0.4 | 0.0 | +0.0 |
+| 📅 Public holidays | 28 Oct – 18 Nov (5 days) | 718 | 0.4 | 0.4 | 0.0 | +0.1 |
 
 ## Tournaments seen
 
@@ -104,7 +104,7 @@ The most recent ones. The game is read from the tournament's name.
 
 | Tournament | Game | Buy-in | Entries | Seen |
 |:--|:--|--:|--:|:--|
-| Barista Rebel Cup | NLH | €130 | 96 | 2026-10-11 12:30 → 12-06 21:30 |
+| Barista Rebel Cup | NLH | €130 | 96 | 2026-10-11 12:30 → 12-06 22:00 |
 | BHD PKO Main Event | NLH | €195 | 365 | 2026-12-05 13:00 → 12-06 04:00 |
 | Stephan's Crazy Pineapple | Pineapple | €130 | 204 | 2026-12-05 19:00 → 12-06 03:30 |
 | Mayoman s Highroller | NLH | €400 | 187 | 2026-10-10 04:00 → 12-05 06:30 |
