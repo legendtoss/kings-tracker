@@ -2,7 +2,7 @@
 
 Reads [OlyBet's live cash games page](https://olybetpoker.com/lt/en/cash-games/) every 30 minutes (their site has bot protection, so the tracker checks gently and simply records it when a check is refused). All times are **Czech time** (Vilnius is one hour ahead). Back to [King's](README.md).
 
-**Last check:** 2026-12-07 23:30 — ⚠️ error: couldn't confirm the page shows the right club — details in `debug/olympic-vilnius_page.json`  
+**Last check:** 2026-12-08 00:00 — ⚠️ error: blocked by the site's bot protection — details in `debug/olympic-vilnius_page.json`  
 **Last 24 h:** 0 of 49 checks OK, longest gap 0 h 33 min · **Collecting since:** 2026-10-10 (326 good checks)
 
 **Club:** Olympic Casino Vilnius, Lietuva
@@ -23,7 +23,6 @@ No tables were running.
 
 | Day | Time (local) | Buy-in | Tournament |
 |:--|:--|--:|:--|
-| Mon 7 Dec | 19:00 | €200 | Pot Limit Omaha - PLO4/PLO5/PLO6 (Event #13) |
 | Tue 8 Dec | 14:00 | €555 | Pot Limit Omaha - PLO4/PLO5 Championship (Event #16) |
 | Sat 12 Dec | 20:00 | €250 | Pot Limit Omaha - PLO4/PLO5 Progressive Knockout (Event #33) |
 
