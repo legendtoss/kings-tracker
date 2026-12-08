@@ -2,10 +2,10 @@
 
 Prague's tables come in the same King's data feed as Rozvadov's, so they're read at every check (about every 10 minutes) without any extra visits, together with Prague's tournament clocks. All times are **Czech time** (same as Poland). Back to [King's Rozvadov](README.md).
 
-**Last check:** 2026-12-08 08:00 — ✅ OK  
-**Last 24 h:** 144 of 144 checks OK, longest gap 0 h 23 min · **Collecting since:** 2026-10-17 (7182 good checks)
+**Last check:** 2026-12-08 08:10 — ✅ OK  
+**Last 24 h:** 144 of 144 checks OK, longest gap 0 h 23 min · **Collecting since:** 2026-10-17 (7183 good checks)
 
-## Tables running at 2026-12-08 08:00
+## Tables running at 2026-12-08 08:10
 
 ```
 NLH   €2/5     2/9 players
@@ -26,7 +26,7 @@ No Omaha tournaments on the schedule in the next 14 days.
 
 ## Busiest times so far
 
-*Normal days only: 1158 checks during festivals, cash-game events or public holidays are compared separately in “Festivals, holidays and normal days” below.*
+*Normal days only: 1159 checks during festivals, cash-game events or public holidays are compared separately in “Festivals, holidays and normal days” below.*
 
 Day, hour and average seated players (only day-hour slots seen on at least 2 different dates).
 
@@ -103,7 +103,7 @@ Average seated players per check on each kind of day, in total and for NLH and O
 | Days | Dates | Checks | Players | NLH | Omaha | vs normal, same hour |
 |:--|:--|--:|--:|--:|--:|--:|
 | Normal days | 17 Oct – 1 Dec (44 days) | 6024 | 0.8 | 0.8 | 0.0 | +0.0 |
-| 🎪 EPT Prague | 2–8 Dec (7 days) | 911 | 83.5 | 39.0 | 44.4 | +82.6 |
+| 🎪 EPT Prague | 2–8 Dec (7 days) | 912 | 83.4 | 39.0 | 44.4 | +82.6 |
 | 📅 Public holidays | 28 Oct – 17 Nov (2 days) | 247 | 0.0 | 0.0 | 0.0 | -0.9 |
 
 ## All games seen
@@ -112,7 +112,7 @@ Average seated players per check on each kind of day, in total and for NLH and O
 |:--|--:|:--|:--|
 | NLH €1/2 | 0% of checks | Fri around 02:00 | 2026-12-04 02:40 |
 | NLH €2/4 | 11% of checks | Sat around 22:00 | 2026-12-02 05:00 |
-| NLH €2/5 | 9% of checks | Wed around 15:00 | 2026-12-08 08:00 |
+| NLH €2/5 | 9% of checks | Wed around 15:00 | 2026-12-08 08:10 |
 | NLH €5/10 | 7% of checks | Sat around 02:00 | 2026-12-08 07:40 |
 | NLH €10/25 | 2% of checks | Thu around 06:00 | 2026-12-08 03:20 |
 | NLH €25/50 | 1% of checks | Mon around 21:00 | 2026-12-08 02:30 |
@@ -125,11 +125,11 @@ Average seated players per check on each kind of day, in total and for NLH and O
 | PLO6 €10/10 | 1% of checks | Mon around 03:00 | 2026-12-08 05:40 |
 | PLO5 €10/25 | 2% of checks | Thu around 19:00 | 2026-12-08 03:10 |
 | PLO5 €25/25 | 5% of checks | Fri around 18:00 | 2026-12-08 04:10 |
-| PLO5 €25/50 | 1% of checks | Sat around 21:00 | 2026-12-08 08:00 |
+| PLO5 €25/50 | 1% of checks | Sat around 21:00 | 2026-12-08 08:10 |
 | PLO €50/50 | 2% of checks | Wed around 15:00 | 2026-12-08 04:20 |
 | PLO CARDS €50/50 | 0% of checks | Sun around 18:00 | 2026-12-06 19:00 |
 | PLO5 €50/50 | 7% of checks | Wed around 19:00 | 2026-12-08 02:10 |
-| PLO €50/100 | 1% of checks | Sun around 01:00 | 2026-12-08 08:00 |
+| PLO €50/100 | 1% of checks | Sun around 01:00 | 2026-12-08 08:10 |
 | PLO5 €50/100 | 1% of checks | Sat around 01:00 | 2026-12-07 23:40 |
 | PLO5 €100/100 | 0% of checks | Sat around 19:00 | 2026-12-05 23:10 |
 | PLO5 €100/200 | 0% of checks | Sat around 07:00 | 2026-12-05 09:20 |
