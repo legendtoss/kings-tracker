@@ -2,10 +2,10 @@
 
 Reads [Card Casino's live cash-game list](https://www.cardcasino.sk/en/cashgames/) together with King's, about every 10 minutes. All times are **Czech time** (same as Poland and Slovakia). Back to [King's](README.md).
 
-**Last check:** 2026-12-08 17:10 — ⚠️ error: Card Casino's site didn't answer — details in `debug/cardcasino_page.json`  
-**Last 24 h:** 122 of 144 checks OK, longest gap 0 h 23 min · **Collecting since:** 2026-10-10 (7408 good checks)
+**Last check:** 2026-12-08 17:20 — ✅ OK (live list)  
+**Last 24 h:** 123 of 144 checks OK, longest gap 0 h 23 min · **Collecting since:** 2026-10-10 (7409 good checks)
 
-## Tables running at 2026-12-08 16:50
+## Tables running at 2026-12-08 17:20
 
 No tables were running.
 
@@ -19,7 +19,7 @@ No Omaha tournaments on the schedule in the next 14 days.
 
 ## Busiest times so far
 
-*Normal days only: 2107 checks during festivals, cash-game events or public holidays are compared separately in “Festivals, holidays and normal days” below.*
+*Normal days only: 2108 checks during festivals, cash-game events or public holidays are compared separately in “Festivals, holidays and normal days” below.*
 
 Day, hour and average seated players (only day-hour slots seen on at least 2 different dates).
 
@@ -129,7 +129,7 @@ Average seated players per check on each kind of day, in total and for NLH and O
 | 💵 Cash game days: NLH/PLO/PLO5 from €10/20 | 10–11 Oct (2 days) | 240 | 11.9 | 6.2 | 5.7 | +7.7 |
 | 🎪 Main Event week | 20–25 Oct (6 days) | 771 | 8.5 | 7.0 | 1.4 | +3.8 |
 | 💵 Cash game days: NLH/PLO €5/5 | 26 Nov – 1 Dec (6 days) | 750 | 7.5 | 5.8 | 1.4 | +2.8 |
-| 📅 Public holidays | 26 Oct – 8 Dec (3 days) | 346 | 5.1 | 3.8 | 1.3 | +0.7 |
+| 📅 Public holidays | 26 Oct – 8 Dec (3 days) | 347 | 5.0 | 3.8 | 1.3 | +0.7 |
 
 ## All games seen
 
