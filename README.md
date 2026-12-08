@@ -2,22 +2,22 @@
 
 Checks King's live cash games and tournaments about every 10 minutes and updates this page by itself. All times are **Czech time** (same as Poland). Also tracking: [King's Prague](KINGS_PRAGUE.md) · [Card Casino Šamorín](CARD_CASINO.md) · [Grand Casino Aš](GRAND_CASINO_AS.md) · [Banco Casino Bratislava](BANCO.md) · [Olympic Park Tallinn](OLYMPIC_TALLINN.md) · [Olympic Voodoo Riga](OLYMPIC_RIGA.md) · [Olympic Casino Vilnius](OLYMPIC_VILNIUS.md).
 
-**Right now:** King's: 2 tables, 13 players · [King's Prague](KINGS_PRAGUE.md) 🎪 EPT Prague: 16 tables, 110 players · [Card Casino Šamorín](CARD_CASINO.md) 📅 public holiday: 1 table, 4 players · [Grand Casino Aš](GRAND_CASINO_AS.md): 0 tables running · [Olympic Park Tallinn](OLYMPIC_TALLINN.md): blocked at 18:30 · [Olympic Voodoo Riga](OLYMPIC_RIGA.md): blocked at 18:30 · [Olympic Vilnius](OLYMPIC_VILNIUS.md) 🎪 Kings of Vilnius: blocked at 18:30 · [Banco](BANCO.md) 📅 public holiday: 2 tables, 8 players
+**Right now:** King's: 2 tables, 13 players · [King's Prague](KINGS_PRAGUE.md) 🎪 EPT Prague: 14 tables, 109 players · [Card Casino Šamorín](CARD_CASINO.md) 📅 public holiday: 1 table, 4 players · [Grand Casino Aš](GRAND_CASINO_AS.md): 0 tables running · [Olympic Park Tallinn](OLYMPIC_TALLINN.md): blocked at 18:30 · [Olympic Voodoo Riga](OLYMPIC_RIGA.md): blocked at 18:30 · [Olympic Vilnius](OLYMPIC_VILNIUS.md) 🎪 Kings of Vilnius: blocked at 18:30 · [Banco](BANCO.md) 📅 public holiday: 2 tables, 10 players
 
-**🎯 Omaha right now:** [King's Prague](KINGS_PRAGUE.md): PLO5 €5/5 ×4, PLO5 €10/10, PLO5 €25/25, PLO €50/50, PLO5 €50/50 ×2 (59 players) · [Banco Casino Bratislava](BANCO.md): PLO 4/5 €2/2 (8 players)
+**🎯 Omaha right now:** [King's Prague](KINGS_PRAGUE.md): PLO5 €5/5 ×4, PLO5 €10/10, PLO5 €25/25, PLO5 €50/50 ×2 (58 players) · [Banco Casino Bratislava](BANCO.md): PLO 4/5 €2/2 (6 players)
 
-**Last check:** 2026-12-08 18:40 — ✅ OK (data feed)  
-**Last 24 h:** 144 of 144 checks OK, longest gap 0 h 23 min · **Collecting since:** 2026-10-06 (8583 good checks)
+**Last check:** 2026-12-08 18:50 — ✅ OK (data feed)  
+**Last 24 h:** 144 of 144 checks OK, longest gap 0 h 23 min · **Collecting since:** 2026-10-06 (8584 good checks)
 
-## Tables running at 2026-12-08 18:40
+## Tables running at 2026-12-08 18:50
 
 ```
-NLH  €1/2     7/8 players
 NLH  €1/2     6/8 players
+NLH  €1/2     7/8 players
 ```
 **NLH:** 13 players at 2 tables
 
-**Tournaments in play:** Satellite to Mystery Bounty - Day 1B (NLH, €20, 14 of 104 left, level 17, blinds 4000/8000/8000) · ZTO NLH Mystery Bounty - Day 1B (NLH, €100, €35 bounty, 47 of 48 left, late reg open, level 2, blinds 200/400/400)
+**Tournaments in play:** Satellite to Mystery Bounty - Day 1B (NLH, €20, 14 of 104 left, level 18, blinds 5000/10000/10000) · ZTO NLH Mystery Bounty - Day 1B (NLH, €100, €35 bounty, 47 of 50 left, late reg open, level 2, blinds 200/400/400)
 
 ## Festivals and schedule
 
@@ -178,7 +178,7 @@ Seated players at each game's tables. 0 = that game wasn't running.
 | 15:00 | 🟩 86% | 🟨 26% | 🟥 1% | 🟨 52% | 🟨 30% | 🟥 0% | 🟥 2% | 🟥 0% | 267 |
 | 16:00 | 🟩 92% | 🟨 28% | 🟥 2% | 🟨 55% | 🟨 40% | 🟥 2% | 🟥 3% | 🟥 0% | 272 |
 | 17:00 | 🟩 92% | 🟨 29% | 🟥 6% | 🟨 63% | 🟨 52% | 🟥 2% | 🟥 3% | 🟥 0% | 268 |
-| 18:00 | 🟩 98% | 🟨 41% | 🟥 6% | 🟨 65% | 🟨 57% | 🟥 2% | 🟥 3% | 🟥 0% | 271 |
+| 18:00 | 🟩 98% | 🟨 41% | 🟥 6% | 🟨 65% | 🟨 57% | 🟥 2% | 🟥 3% | 🟥 0% | 272 |
 | 19:00 | 🟩 97% | 🟨 47% | 🟥 5% | 🟨 68% | 🟨 62% | 🟥 2% | 🟥 6% | 🟥 0% | 268 |
 | 20:00 | 🟩 99% | 🟨 51% | 🟥 3% | 🟨 67% | 🟨 63% | 🟥 2% | 🟥 6% | 🟥 0% | 267 |
 | 21:00 | 🟩 99% | 🟨 50% | 🟥 6% | 🟨 69% | 🟨 55% | 🟥 2% | 🟥 10% | 🟥 1% | 270 |
@@ -191,9 +191,9 @@ Average seated players per check on each kind of day, in total and for NLH and O
 
 | Days | Dates | Checks | Players | NLH | Omaha | vs normal, same hour |
 |:--|:--|--:|--:|--:|--:|--:|
-| Normal days | 6 Oct – 8 Dec (48 days) | 6330 | 32.5 | 23.2 | 9.3 | +0.0 |
+| Normal days | 6 Oct – 8 Dec (48 days) | 6331 | 32.5 | 23.2 | 9.3 | +0.0 |
 | ↳ with an Omaha tournament on the schedule | 10–23 Oct (3 days) | 428 | 50.5 | 36.7 | 13.8 | +18.5 |
-| ↳ without one | 7 Oct – 8 Dec (44 days) | 5845 | 31.2 | 22.3 | 8.9 | -1.3 |
+| ↳ without one | 7 Oct – 8 Dec (44 days) | 5846 | 31.2 | 22.3 | 8.9 | -1.3 |
 | 🎪 WSOP Super Circuit | 28 Oct – 11 Nov (15 days) | 2150 | 30.4 | 17.6 | 12.7 | -1.6 |
 | 📅 Public holidays | 17 Nov (1 day) | 103 | 13.2 | 13.0 | 0.2 | -25.8 |
 
@@ -205,7 +205,7 @@ Cash players grouped by how many players were still in tournaments at the time. 
 |:--|--:|--:|--:|
 | none | 4424 | 20 | -2 |
 | 1–49 | 1645 | 23 | -21 |
-| 50–149 | 1159 | 48 | +5 |
+| 50–149 | 1160 | 48 | +5 |
 | 150 or more | 1199 | 73 | +33 |
 
 ### Cash games by tournament type
@@ -215,7 +215,7 @@ NLH and PLO cash players depending on which tournament games were running. The g
 | Tournaments in play | Checks | NLH cash players | vs usual | PLO cash players | vs usual |
 |:--|--:|--:|--:|--:|--:|
 | none | 4424 | 12 | -3 | 7 | +0 |
-| only NLH tournaments | 3638 | 30 | +1 | 12 | -1 |
+| only NLH tournaments | 3639 | 30 | +1 | 12 | -1 |
 | a PLO tournament | 268 | 53 | +24 | 20 | +7 |
 | other tournament games | 97 | 46 | +28 | 21 | +12 |
 
@@ -223,7 +223,7 @@ NLH and PLO cash players depending on which tournament games were running. The g
 
 | Game | Running in | Most often | Last seen |
 |:--|--:|:--|:--|
-| NLH €1/2 | 80% of checks | Sun around 02:00 | 2026-12-08 18:40 |
+| NLH €1/2 | 80% of checks | Sun around 02:00 | 2026-12-08 18:50 |
 | NLH €2/4 | 32% of checks | Sat around 01:00 | 2026-12-07 08:30 |
 | NLH €5/10 | 6% of checks | Sat around 23:00 | 2026-11-27 18:30 |
 | NLH €10/25 | 2% of checks | Thu around 01:00 | 2026-11-08 08:30 |
@@ -246,8 +246,8 @@ The most recent ones. The game is read from the tournament's name.
 
 | Tournament | Game | Buy-in | Entries | Seen |
 |:--|:--|--:|--:|:--|
-| Satellite to Mystery Bounty - Day 1B | NLH | €20 | 105 | 2026-12-08 15:00 → 12-08 18:40 |
-| ZTO NLH Mystery Bounty - Day 1B | NLH | €100 | 48 | 2026-12-08 18:00 |
+| Satellite to Mystery Bounty - Day 1B | NLH | €20 | 105 | 2026-12-08 15:00 → 12-08 18:50 |
+| ZTO NLH Mystery Bounty - Day 1B | NLH | €100 | 50 | 2026-12-08 18:00 |
 | ZTO NLH Mystery Bounty - Day 1A | NLH | €100 | 83 | 2026-12-07 18:00 → 12-08 02:10 |
 | Satellite to Mystery Bounty - Day 1A | NLH | €20 | 71 | 2026-12-07 15:00 → 12-07 19:00 |
 | GPD High Roller | NLH | €350 | 173 | 2026-10-11 18:00 → 12-07 06:50 |
@@ -266,11 +266,11 @@ The most recent ones. The game is read from the tournament's name.
 
 | Room | Last check | OK in the last 24 h | Most common problem |
 |:--|:--|--:|:--|
-| King's Rozvadov | ✅ 12-08 18:40 | 144 of 144 | · |
-| [King's Prague](KINGS_PRAGUE.md) | ✅ 12-08 18:40 | 144 of 144 | · |
-| [Grand Casino Aš](GRAND_CASINO_AS.md) | ✅ 12-08 18:40 | 144 of 144 | · |
-| [Card Casino Šamorín](CARD_CASINO.md) | ✅ 12-08 18:40 | 123 of 144 | Card Casino's site didn't answer |
-| [Banco Casino Bratislava](BANCO.md) | ✅ 12-08 18:40 | 141 of 144 | HTTPError: HTTP Error 429: Too Many Requests |
+| King's Rozvadov | ✅ 12-08 18:50 | 144 of 144 | · |
+| [King's Prague](KINGS_PRAGUE.md) | ✅ 12-08 18:50 | 144 of 144 | · |
+| [Grand Casino Aš](GRAND_CASINO_AS.md) | ✅ 12-08 18:50 | 144 of 144 | · |
+| [Card Casino Šamorín](CARD_CASINO.md) | ✅ 12-08 18:50 | 123 of 144 | Card Casino's site didn't answer |
+| [Banco Casino Bratislava](BANCO.md) | ✅ 12-08 18:50 | 141 of 144 | HTTPError: HTTP Error 429: Too Many Requests |
 | [Olympic Park Tallinn](OLYMPIC_TALLINN.md) | ⚠️ 12-08 18:30 | 0 of 48 | couldn't confirm the page shows the right club |
 | [Olympic Voodoo Riga](OLYMPIC_RIGA.md) | ⚠️ 12-08 18:30 | 0 of 48 | couldn't confirm the page shows the right club |
 | [Olympic Casino Vilnius](OLYMPIC_VILNIUS.md) | ⚠️ 12-08 18:30 | 0 of 48 | couldn't confirm the page shows the right club |
