@@ -2,17 +2,14 @@
 
 Checks [its website](https://bancocasino.sk/ba/en) together with King's, about every 10 minutes. All times are **Czech time** (same as Poland and Slovakia). Back to [King's](README.md).
 
-**Last check:** 2026-12-08 07:50 — ✅ OK  
-**Checks so far:** 7974 successful out of 8540 (since 2026-10-10)
+**Last check:** 2026-12-08 08:00 — ✅ OK  
+**Checks so far:** 7975 successful out of 8541 (since 2026-10-10)
 
-## Tables running at 2026-12-08 07:50
+## Tables running at 2026-12-08 08:00
 
-```
-NLH  €1/3     3 players
-```
-**NLH:** 3 players at 1 table
+No tables were running.
 
-*The whole list (Banco also shows its Košice casino; the numbers above are Bratislava only):* Bratislava: NLH €1/3 3 players (buy-in €100)  
+*The whole list (Banco also shows its Košice casino; the numbers above are Bratislava only):* no games listed  
 **Tournaments running:** none
 
 **Note:** Since 13 Oct the tracker reads Banco's cash list and its live tournaments straight from where its page gets them; before that, its page's scripts didn't run in the tracker's browser, so those checks show as errors.
@@ -27,7 +24,7 @@ No Omaha tournaments on the schedule in the next 14 days.
 
 ## Busiest times so far
 
-*Normal days only: 3314 checks during festivals, cash-game events or public holidays are compared separately in “Festivals, holidays and normal days” below.*
+*Normal days only: 3315 checks during festivals, cash-game events or public holidays are compared separately in “Festivals, holidays and normal days” below.*
 
 Day, hour and average seated players (only day-hour slots seen on at least 2 different dates).
 
@@ -136,7 +133,7 @@ Average seated players per check on each kind of day, in total and for NLH and O
 | Normal days | 13 Oct – 30 Nov (33 days) | 4660 | 4.8 | 2.6 | 1.6 | +0.0 |
 | 🎪 PPC festival | 4–16 Nov (13 days) | 1846 | 16.1 | 12.0 | 4.0 | +11.3 |
 | 🎪 Masters festival | 1–7 Dec (7 days) | 990 | 16.9 | 9.7 | 7.2 | +12.1 |
-| 📅 Public holidays | 23 Oct – 8 Dec (4 days) | 478 | 3.7 | 2.2 | 1.4 | -1.1 |
+| 📅 Public holidays | 23 Oct – 8 Dec (4 days) | 479 | 3.7 | 2.2 | 1.4 | -1.1 |
 
 ## All games seen
 
