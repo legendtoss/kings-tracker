@@ -1278,3 +1278,4 @@
 2026-12-09 21:00,Wed,21,ok,0,1,PLO/NLH [WAITING],1,22,"[{""name"":""Kickstarter"",""game"":""NLH"",""status"":""RUNNING"",""left"":22,""entries"":34,""buyin"":50,""prizepool"":2000,""currency"":""EUR"",""level"":8,""blinds"":""800/1600/1600"",""avg_stack"":77273,""start_stack"":50000,""late_reg_open"":true,""start"":""09.12. 19:00""}]",
 2026-12-09 21:10,Wed,21,ok,0,1,PLO/NLH [WAITING],,,,
 2026-12-09 21:20,Wed,21,ok,0,1,PLO/NLH [WAITING],,,,
+2026-12-09 21:30,Wed,21,ok,0,1,PLO/NLH [WAITING],1,20,"[{""name"":""Kickstarter"",""game"":""NLH"",""status"":""RUNNING"",""left"":20,""entries"":34,""buyin"":50,""prizepool"":2000,""currency"":""EUR"",""level"":9,""blinds"":""1000/2000/2000"",""avg_stack"":85000,""start_stack"":50000,""late_reg_open"":false,""start"":""09.12. 19:00""}]",
