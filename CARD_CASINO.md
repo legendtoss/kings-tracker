@@ -2,10 +2,10 @@
 
 Reads [Card Casino's live cash-game list](https://www.cardcasino.sk/en/cashgames/) together with King's, about every 10 minutes. All times are **Czech time** (same as Poland and Slovakia). Back to [King's](README.md).
 
-**Last check:** 2026-12-09 04:00 — ⚠️ error: Card Casino's site didn't answer — details in `debug/cardcasino_page.json`  
-**Last 24 h:** 121 of 145 checks OK, longest gap 0 h 10 min · **Collecting since:** 2026-10-10 (7463 good checks)
+**Last check:** 2026-12-09 04:10 — ✅ OK (live list)  
+**Last 24 h:** 121 of 145 checks OK, longest gap 0 h 10 min · **Collecting since:** 2026-10-10 (7464 good checks)
 
-## Tables running at 2026-12-09 03:50
+## Tables running at 2026-12-09 04:10
 
 No tables were running.
 
@@ -98,7 +98,7 @@ Seated players at each game's tables. 0 = that game wasn't running.
 | 01:00 | 🟨 54% | 🟥 15% | 🟥 3% | 🟥 15% | 🟥 16% | 🟥 2% | 🟥 5% | 🟥 3% | 219 |
 | 02:00 | 🟨 45% | 🟥 13% | 🟥 2% | 🟥 13% | 🟥 16% | 🟥 3% | 🟥 5% | 🟥 3% | 231 |
 | 03:00 | 🟨 39% | 🟥 13% | 🟥 3% | 🟥 10% | 🟥 14% | 🟥 3% | 🟥 4% | 🟥 2% | 223 |
-| 04:00 | 🟨 31% | 🟥 12% | 🟥 1% | 🟥 8% | 🟥 12% | 🟥 2% | 🟥 5% | 🟥 2% | 212 |
+| 04:00 | 🟨 31% | 🟥 12% | 🟥 1% | 🟥 8% | 🟥 12% | 🟥 2% | 🟥 5% | 🟥 2% | 213 |
 | 05:00 | 🟥 20% | 🟥 9% | 🟥 2% | 🟥 5% | 🟥 9% | 🟥 3% | 🟥 2% | 🟥 2% | 224 |
 | 06:00 | 🟥 10% | 🟥 9% | 🟥 3% | 🟥 0% | 🟥 8% | 🟥 3% | 🟥 2% | 🟥 3% | 221 |
 | 07:00 | 🟥 5% | 🟥 8% | 🟥 0% | 🟥 0% | 🟥 7% | 🟥 3% | 🟥 2% | 🟥 2% | 216 |
@@ -125,7 +125,7 @@ Average seated players per check on each kind of day, in total and for NLH and O
 
 | Days | Dates | Checks | Players | NLH | Omaha | vs normal, same hour |
 |:--|:--|--:|--:|--:|--:|--:|
-| Normal days | 12 Oct – 9 Dec (44 days) | 5324 | 4.6 | 3.4 | 1.1 | -0.0 |
+| Normal days | 12 Oct – 9 Dec (44 days) | 5325 | 4.6 | 3.4 | 1.1 | -0.0 |
 | 💵 Cash game days: NLH/PLO/PLO5 from €10/20 | 10–11 Oct (2 days) | 240 | 11.9 | 6.2 | 5.7 | +7.7 |
 | 🎪 Main Event week | 20–25 Oct (6 days) | 771 | 8.5 | 7.0 | 1.4 | +3.8 |
 | 💵 Cash game days: NLH/PLO €5/5 | 26 Nov – 1 Dec (6 days) | 750 | 7.5 | 5.8 | 1.4 | +2.9 |
