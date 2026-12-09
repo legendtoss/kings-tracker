@@ -2,7 +2,7 @@
 
 Reads [OlyBet's live cash games page](https://olybetpoker.com/lt/cash-games/?club=10) every 30 minutes (their site has bot protection, so the tracker checks gently and simply records it when a check is refused). All times are **Czech time** (Vilnius is one hour ahead). Back to [King's](README.md).
 
-**Last check:** 2026-12-09 08:30 — ⚠️ error: blocked by the site's bot protection — details in `debug/olympic-vilnius_page.json`  
+**Last check:** 2026-12-09 09:00 — ⚠️ error: couldn't confirm the page shows the right club — details in `debug/olympic-vilnius_page.json`  
 **Last 24 h:** 0 of 49 checks OK, longest gap 0 h 30 min · **Collecting since:** 2026-10-10 (326 good checks)
 
 **Club:** Olympic Casino Vilnius, Lietuva
@@ -13,7 +13,7 @@ No tables were running.
 
 **Waiting lists:** 0 players · **All games listed:** Dealer's Choice €1/2 (waiting to start): 1 table, 0/8 players, 0 waiting NLH €1/2 (waiting to start): 1 table, 0/9 players, 0 waiting
 
-**Tournaments on their site at 2026-12-09 05:00:** live 12:00 Olympic Casino Vilnius, Lietuva 19 Satellite to €2,000 High Roller 15,000 €80 13:00 Olympic Casino Vilnius, Lietuva 20 HORSES Championship 25,000 €250 16:00 Olympic Casino Vilnius, Lietuva 21 NLH High Roller Day 1 50,000 €2,000 18:00 Olympic Casino Vilnius, Lietuva 22 NLH 20,000 €200 21:00 Olympic Casino Vilnius, Lietuva 23 Satellite to €1,100 Main Event 5,000 €30
+**Tournaments on their site at 2026-12-09 09:00:** live 12:00 Olympic Casino Vilnius, Lietuva 19 Satellite to €2,000 High Roller 15,000 €80 13:00 Olympic Casino Vilnius, Lietuva 20 HORSES Championship 25,000 €250 16:00 Olympic Casino Vilnius, Lietuva 21 NLH High Roller Day 1 50,000 €2,000 18:00 Olympic Casino Vilnius, Lietuva 22 NLH 20,000 €200 21:00 Olympic Casino Vilnius, Lietuva 23 Satellite to €1,100 Main Event 5,000 €30
 
 ## Festivals and schedule
 
