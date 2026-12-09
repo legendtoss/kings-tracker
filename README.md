@@ -2,14 +2,14 @@
 
 Checks King's live cash games and tournaments about every 10 minutes and updates this page by itself. All times are **Czech time** (same as Poland). Also tracking: [King's Prague](KINGS_PRAGUE.md) · [Card Casino Šamorín](CARD_CASINO.md) · [Grand Casino Aš](GRAND_CASINO_AS.md) · [Banco Casino Bratislava](BANCO.md) · [Olympic Park Tallinn](OLYMPIC_TALLINN.md) · [Olympic Voodoo Riga](OLYMPIC_RIGA.md) · [Olympic Casino Vilnius](OLYMPIC_VILNIUS.md).
 
-**Right now:** King's: 0 tables, 0 players · [King's Prague](KINGS_PRAGUE.md) 🎪 EPT Prague: 8 tables, 46 players · [Card Casino Šamorín](CARD_CASINO.md): 0 tables, 0 players · [Grand Casino Aš](GRAND_CASINO_AS.md): 0 tables running · [Olympic Park Tallinn](OLYMPIC_TALLINN.md): couldn't be read at 05:00 · [Olympic Voodoo Riga](OLYMPIC_RIGA.md): blocked at 05:00 · [Olympic Vilnius](OLYMPIC_VILNIUS.md) 🎪 Kings of Vilnius: couldn't be read at 05:00 · [Banco](BANCO.md): 2 tables, 13 players
+**Right now:** King's: 0 tables, 0 players · [King's Prague](KINGS_PRAGUE.md) 🎪 EPT Prague: 6 tables, 39 players · [Card Casino Šamorín](CARD_CASINO.md): 0 tables, 0 players · [Grand Casino Aš](GRAND_CASINO_AS.md): 0 tables running · [Olympic Park Tallinn](OLYMPIC_TALLINN.md): couldn't be read at 05:00 · [Olympic Voodoo Riga](OLYMPIC_RIGA.md): blocked at 05:00 · [Olympic Vilnius](OLYMPIC_VILNIUS.md) 🎪 Kings of Vilnius: couldn't be read at 05:00 · [Banco](BANCO.md): 2 tables, 13 players
 
-**🎯 Omaha right now:** [King's Prague](KINGS_PRAGUE.md): PLO5 €5/5 ×2, PLO5 €10/10 ×2, PLO5 €10/25, PLO5 €50/50 (36 players) · [Banco Casino Bratislava](BANCO.md): PLO 4/5 €2/2 (6 players)
+**🎯 Omaha right now:** [King's Prague](KINGS_PRAGUE.md): PLO5 €5/5, PLO5 €10/10, PLO5 €10/25, PLO5 €50/50 (28 players) · [Banco Casino Bratislava](BANCO.md): PLO 4/5 €2/2 (6 players)
 
-**Last check:** 2026-12-09 05:00 — ✅ OK (page table, via browser)  
-**Last 24 h:** 145 of 145 checks OK, longest gap 0 h 10 min · **Collecting since:** 2026-10-06 (8645 good checks)
+**Last check:** 2026-12-09 05:10 — ✅ OK (data feed)  
+**Last 24 h:** 145 of 145 checks OK, longest gap 0 h 10 min · **Collecting since:** 2026-10-06 (8646 good checks)
 
-## Tables running at 2026-12-09 05:00
+## Tables running at 2026-12-09 05:10
 
 No tables were running.
 
@@ -161,7 +161,7 @@ Seated players at each game's tables. 0 = that game wasn't running.
 | 02:00 | 🟩 96% | 🟨 42% | 🟥 6% | 🟨 63% | 🟨 61% | 🟥 1% | 🟥 10% | 🟥 0% | 284 |
 | 03:00 | 🟩 92% | 🟨 28% | 🟥 3% | 🟨 53% | 🟨 46% | 🟥 0% | 🟥 10% | 🟥 0% | 272 |
 | 04:00 | 🟩 84% | 🟥 18% | 🟥 4% | 🟨 44% | 🟨 35% | 🟥 0% | 🟥 9% | 🟥 0% | 278 |
-| 05:00 | 🟩 82% | 🟥 18% | 🟥 3% | 🟨 36% | 🟨 28% | 🟥 0% | 🟥 8% | 🟥 1% | 268 |
+| 05:00 | 🟩 82% | 🟥 17% | 🟥 3% | 🟨 36% | 🟨 28% | 🟥 0% | 🟥 8% | 🟥 1% | 269 |
 | 06:00 | 🟨 73% | 🟥 17% | 🟥 2% | 🟨 32% | 🟥 20% | 🟥 0% | 🟥 8% | 🟥 0% | 262 |
 | 07:00 | 🟨 58% | 🟥 17% | 🟥 1% | 🟥 22% | 🟥 13% | 🟥 0% | 🟥 4% | 🟥 0% | 259 |
 | 08:00 | 🟨 48% | 🟥 13% | 🟥 0% | 🟥 19% | 🟥 9% | 🟥 0% | 🟥 4% | 🟥 0% | 258 |
@@ -187,9 +187,9 @@ Average seated players per check on each kind of day, in total and for NLH and O
 
 | Days | Dates | Checks | Players | NLH | Omaha | vs normal, same hour |
 |:--|:--|--:|--:|--:|--:|--:|
-| Normal days | 6 Oct – 9 Dec (49 days) | 6392 | 32.2 | 23.0 | 9.2 | -0.0 |
+| Normal days | 6 Oct – 9 Dec (49 days) | 6393 | 32.2 | 23.0 | 9.2 | -0.0 |
 | ↳ with an Omaha tournament on the schedule | 10–23 Oct (3 days) | 428 | 50.5 | 36.7 | 13.8 | +19.0 |
-| ↳ without one | 7 Oct – 9 Dec (45 days) | 5907 | 31.0 | 22.1 | 8.9 | -1.3 |
+| ↳ without one | 7 Oct – 9 Dec (45 days) | 5908 | 31.0 | 22.1 | 8.9 | -1.3 |
 | 🎪 WSOP Super Circuit | 28 Oct – 11 Nov (15 days) | 2150 | 30.4 | 17.6 | 12.7 | -1.2 |
 | 📅 Public holidays | 17 Nov (1 day) | 103 | 13.2 | 13.0 | 0.2 | -25.2 |
 
@@ -199,7 +199,7 @@ Cash players grouped by how many players were still in tournaments at the time. 
 
 | Tournament players in action | Checks | Avg cash players | vs usual for that hour |
 |:--|--:|--:|--:|
-| none | 4436 | 20 | -2 |
+| none | 4437 | 20 | -2 |
 | 1–49 | 1663 | 23 | -21 |
 | 50–149 | 1191 | 47 | +4 |
 | 150 or more | 1199 | 73 | +33 |
@@ -210,7 +210,7 @@ NLH and PLO cash players depending on which tournament games were running. The g
 
 | Tournaments in play | Checks | NLH cash players | vs usual | PLO cash players | vs usual |
 |:--|--:|--:|--:|--:|--:|
-| none | 4436 | 12 | -2 | 7 | +0 |
+| none | 4437 | 12 | -2 | 7 | +0 |
 | only NLH tournaments | 3688 | 30 | +1 | 12 | -1 |
 | a PLO tournament | 268 | 53 | +24 | 20 | +7 |
 | other tournament games | 97 | 46 | +28 | 21 | +12 |
@@ -262,14 +262,14 @@ The most recent ones. The game is read from the tournament's name.
 
 | Room | Last check | OK in the last 24 h | Most common problem |
 |:--|:--|--:|:--|
-| King's Rozvadov | ✅ 12-09 05:00 | 145 of 145 | · |
-| [King's Prague](KINGS_PRAGUE.md) | ✅ 12-09 05:00 | 145 of 145 | · |
-| [Grand Casino Aš](GRAND_CASINO_AS.md) | ✅ 12-09 05:00 | 145 of 145 | · |
-| [Card Casino Šamorín](CARD_CASINO.md) | ✅ 12-09 05:00 | 121 of 145 | Card Casino's site didn't answer |
-| [Banco Casino Bratislava](BANCO.md) | ✅ 12-09 05:00 | 143 of 145 | HTTPError: HTTP Error 429: Too Many Requests |
-| [Olympic Park Tallinn](OLYMPIC_TALLINN.md) | ⚠️ 12-09 05:00 | 0 of 49 | couldn't confirm the page shows the right club |
-| [Olympic Voodoo Riga](OLYMPIC_RIGA.md) | ⚠️ 12-09 05:00 | 0 of 49 | couldn't confirm the page shows the right club |
-| [Olympic Casino Vilnius](OLYMPIC_VILNIUS.md) | ⚠️ 12-09 05:00 | 0 of 49 | blocked by the site's bot protection |
+| King's Rozvadov | ✅ 12-09 05:10 | 145 of 145 | · |
+| [King's Prague](KINGS_PRAGUE.md) | ✅ 12-09 05:10 | 145 of 145 | · |
+| [Grand Casino Aš](GRAND_CASINO_AS.md) | ✅ 12-09 05:10 | 145 of 145 | · |
+| [Card Casino Šamorín](CARD_CASINO.md) | ✅ 12-09 05:10 | 121 of 145 | Card Casino's site didn't answer |
+| [Banco Casino Bratislava](BANCO.md) | ✅ 12-09 05:10 | 143 of 145 | HTTPError: HTTP Error 429: Too Many Requests |
+| [Olympic Park Tallinn](OLYMPIC_TALLINN.md) | ⚠️ 12-09 05:00 | 0 of 48 | couldn't confirm the page shows the right club |
+| [Olympic Voodoo Riga](OLYMPIC_RIGA.md) | ⚠️ 12-09 05:00 | 0 of 48 | couldn't confirm the page shows the right club |
+| [Olympic Casino Vilnius](OLYMPIC_VILNIUS.md) | ⚠️ 12-09 05:00 | 0 of 48 | blocked by the site's bot protection |
 
 ---
 Raw data: the `data` folder, one CSV file per month. To open one in Excel, use Data → From Text/CSV (double-clicking puts everything in one column in Polish Excel). The tracker is `tracker.py`; its schedule is in `.github/workflows/track.yml`.  
