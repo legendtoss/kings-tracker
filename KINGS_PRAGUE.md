@@ -2,25 +2,26 @@
 
 Prague's tables come in the same King's data feed as Rozvadov's, so they're read at every check (about every 10 minutes) without any extra visits, together with Prague's tournament clocks. All times are **Czech time** (same as Poland). Back to [King's Rozvadov](README.md).
 
-**Last check:** 2026-12-10 17:50 — ✅ OK  
-**Last 24 h:** 145 of 145 checks OK, longest gap 0 h 11 min · **Collecting since:** 2026-10-17 (7529 good checks)
+**Last check:** 2026-12-10 18:00 — ✅ OK  
+**Last 24 h:** 145 of 145 checks OK, longest gap 0 h 11 min · **Collecting since:** 2026-10-17 (7530 good checks)
 
-## Tables running at 2026-12-10 17:50
+## Tables running at 2026-12-10 18:00
 
 ```
 NLH   €2/5     9/9 players
+NLH   €2/5     8/9 players
 NLH   €2/5     9/9 players
-NLH   €2/5     9/9 players
+NLH   €2/5     8/9 players
 NLH   €5/10    7/8 players
-PLO5  €5/5     6/8 players
+PLO5  €5/5     7/8 players
 PLO5  €10/10   8/8 players
 PLO5  €10/10   8/8 players
 PLO5  €50/50   6/8 players
 PLO5  €50/50   8/8 players
 ```
-**NLH:** 34 players at 4 tables · **PLO5:** 36 players at 5 tables
+**NLH:** 41 players at 5 tables · **PLO5:** 37 players at 5 tables
 
-**Tournaments in play:** none
+**Tournaments in play:** EPT PL Omaha High Roller (6-Max) - Unlimited Re-Entry (PLO, €25 000, 7 of 7 left, late reg open, level 1, blinds 500/1000/1000)
 
 ## Festivals and schedule
 
@@ -32,7 +33,7 @@ No Omaha tournaments on the schedule in the next 14 days.
 
 ## Busiest times so far
 
-*Normal days only: 1505 checks during festivals, cash-game events or public holidays are compared separately in “Festivals, holidays and normal days” below.*
+*Normal days only: 1506 checks during festivals, cash-game events or public holidays are compared separately in “Festivals, holidays and normal days” below.*
 
 Day, hour and average seated players (only day-hour slots seen on at least 2 different dates).
 
@@ -109,7 +110,7 @@ Average seated players per check on each kind of day, in total and for NLH and O
 | Days | Dates | Checks | Players | NLH | Omaha | vs normal, same hour |
 |:--|:--|--:|--:|--:|--:|--:|
 | Normal days | 17 Oct – 1 Dec (44 days) | 6024 | 0.8 | 0.8 | 0.0 | +0.0 |
-| 🎪 EPT Prague | 2–10 Dec (9 days) | 1258 | 78.5 | 36.1 | 42.4 | +77.7 |
+| 🎪 EPT Prague | 2–10 Dec (9 days) | 1259 | 78.5 | 36.1 | 42.4 | +77.7 |
 | 📅 Public holidays | 28 Oct – 17 Nov (2 days) | 247 | 0.0 | 0.0 | 0.0 | -0.9 |
 
 ## All games seen
@@ -118,16 +119,16 @@ Average seated players per check on each kind of day, in total and for NLH and O
 |:--|--:|:--|:--|
 | NLH €1/2 | 0% of checks | Wed around 23:00 | 2026-12-09 23:40 |
 | NLH €2/4 | 11% of checks | Sat around 22:00 | 2026-12-02 05:00 |
-| NLH €2/5 | 12% of checks | Wed around 15:00 | 2026-12-10 17:50 |
-| NLH €5/10 | 9% of checks | Wed around 23:00 | 2026-12-10 17:50 |
+| NLH €2/5 | 12% of checks | Wed around 15:00 | 2026-12-10 18:00 |
+| NLH €5/10 | 9% of checks | Wed around 23:00 | 2026-12-10 18:00 |
 | NLH €10/25 | 3% of checks | Thu around 06:00 | 2026-12-10 07:10 |
 | NLH €25/50 | 1% of checks | Mon around 21:00 | 2026-12-08 02:30 |
 | PLO €2/2 | 1% of checks | Mon around 00:00 | 2026-12-09 08:20 |
-| PLO5 €5/5 | 13% of checks | Thu around 02:00 | 2026-12-10 17:50 |
+| PLO5 €5/5 | 13% of checks | Thu around 02:00 | 2026-12-10 18:00 |
 | PLO €5/10 | 0% of checks | Wed around 02:00 | 2026-12-08 23:50 |
 | PLO5 €5/10 | 0% of checks | Mon around 03:00 | 2026-12-07 06:10 |
 | PLO €10/10 | 0% of checks | Fri around 13:00 | 2026-12-04 13:40 |
-| PLO5 €10/10 | 10% of checks | Wed around 18:00 | 2026-12-10 17:50 |
+| PLO5 €10/10 | 10% of checks | Wed around 18:00 | 2026-12-10 18:00 |
 | PLO6 €10/10 | 1% of checks | Mon around 03:00 | 2026-12-09 01:00 |
 | PLO €10/25 | 0% of checks | Thu around 05:00 | 2026-12-10 05:00 |
 | PLO cards €10/25 | 0% of checks | Wed around 22:00 | 2026-12-09 23:00 |
@@ -136,7 +137,7 @@ Average seated players per check on each kind of day, in total and for NLH and O
 | PLO5 €25/50 | 1% of checks | Sat around 21:00 | 2026-12-10 02:50 |
 | PLO €50/50 | 3% of checks | Wed around 15:00 | 2026-12-10 16:30 |
 | PLO CARDS €50/50 | 0% of checks | Sun around 18:00 | 2026-12-10 06:10 |
-| PLO5 €50/50 | 9% of checks | Wed around 19:00 | 2026-12-10 17:50 |
+| PLO5 €50/50 | 9% of checks | Wed around 19:00 | 2026-12-10 18:00 |
 | PLO €50/100 | 1% of checks | Sun around 01:00 | 2026-12-08 12:00 |
 | PLO cards €50/100 | 0% of checks | Wed around 06:00 | 2026-12-09 07:10 |
 | PLO5 €50/100 | 1% of checks | Sat around 01:00 | 2026-12-10 01:50 |
@@ -149,6 +150,7 @@ The most recent ones. The game is read from the tournament's name.
 
 | Tournament | Game | Buy-in | Entries | Seen |
 |:--|:--|--:|--:|:--|
+| EPT PL Omaha High Roller (6-Max) - Unlimited Re-Entry | PLO | €25 000 | 7 | 2026-12-10 18:00 |
 | PokerStars Open Cup - 30 Minute Levels - Unlimited Re-Entry | NLH | €825 | 1079 | 2026-12-10 17:40 |
 | PokerStars Open High Roller - 40 Minute Levels - Unlimited R | NLH | €2 200 | 356 | 2026-12-10 17:10 |
 | Qualifier to EPT Main Event - 'Win Your Seat 50,000 chips' - | NLH | €1 155 | 28 | 2026-12-10 00:10 |
@@ -163,7 +165,6 @@ The most recent ones. The game is read from the tournament's name.
 | King's Prague Mystery Bounty Thursday | NLH | €100 | 68 | 2026-10-22 19:10 → 11-27 04:50 |
 | Satellite to King's Prague Mystery Thursday | NLH | €30 | 73 | 2026-10-21 18:30 → 11-26 18:50 |
 | ČPT Česká Pokerová Tour at King's - Final Day | NLH | €200 | 201 | 2026-11-01 16:00 → 11-23 00:20 |
-| ČPT Česká Pokerová Tour at King's - Day 1C TURBO | NLH | €200 | 47 | 2026-11-01 11:00 → 11-22 15:10 |
 
 ---
 Raw data: `data/kings-prague` (one CSV file per month). Prague is venue 3 in King's feed (`data/kings_venues.json`).
