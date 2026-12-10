@@ -2,17 +2,12 @@
 
 Reads [Card Casino's live cash-game list](https://www.cardcasino.sk/en/cashgames/) together with King's, about every 10 minutes. All times are **Czech time** (same as Poland and Slovakia). Back to [King's](README.md).
 
-**Last check:** 2026-12-10 01:30 — ✅ OK (page, via browser)  
-**Last 24 h:** 120 of 145 checks OK, longest gap 0 h 10 min · **Collecting since:** 2026-10-10 (7569 good checks)
+**Last check:** 2026-12-10 01:40 — ✅ OK (page, via browser)  
+**Last 24 h:** 120 of 145 checks OK, longest gap 0 h 10 min · **Collecting since:** 2026-10-10 (7570 good checks)
 
-## Tables running at 2026-12-10 01:30
+## Tables running at 2026-12-10 01:40
 
-```
-NLH  €1/3     8/8 players
-NLH  €2/5     7/8 players
-NLH  €2/5     8/8 players
-```
-**NLH:** 23 players at 3 tables
+No tables were running.
 
 ## Festivals and schedule
 
@@ -100,7 +95,7 @@ Seated players at each game's tables. 0 = that game wasn't running.
 | Hour | NLH €1/2 | NLH €1/3 | NLH €2/5 | PLO €2/2 | PLO €5/5 | PLO €5/10 | PLO €10/10 | DCH €1/2 | Checks |
 |:--|--:|--:|--:|--:|--:|--:|--:|--:|--:|
 | 00:00 | 🟨 64% | 🟥 20% | 🟥 8% | 🟥 14% | 🟥 18% | 🟥 2% | 🟥 5% | 🟥 2% | 220 |
-| 01:00 | 🟨 53% | 🟥 17% | 🟥 5% | 🟥 14% | 🟥 16% | 🟥 2% | 🟥 5% | 🟥 3% | 223 |
+| 01:00 | 🟨 53% | 🟥 17% | 🟥 5% | 🟥 14% | 🟥 16% | 🟥 2% | 🟥 5% | 🟥 3% | 224 |
 | 02:00 | 🟨 45% | 🟥 13% | 🟥 2% | 🟥 13% | 🟥 16% | 🟥 3% | 🟥 5% | 🟥 3% | 231 |
 | 03:00 | 🟨 39% | 🟥 13% | 🟥 3% | 🟥 10% | 🟥 14% | 🟥 3% | 🟥 4% | 🟥 2% | 223 |
 | 04:00 | 🟨 31% | 🟥 12% | 🟥 1% | 🟥 7% | 🟥 12% | 🟥 2% | 🟥 5% | 🟥 2% | 215 |
@@ -130,8 +125,8 @@ Average seated players per check on each kind of day, in total and for NLH and O
 
 | Days | Dates | Checks | Players | NLH | Omaha | vs normal, same hour |
 |:--|:--|--:|--:|--:|--:|--:|
-| Normal days | 12 Oct – 10 Dec (45 days) | 5430 | 4.7 | 3.5 | 1.0 | +0.0 |
-| 💵 Cash game days: NLH/PLO/PLO5 from €10/20 | 10–11 Oct (2 days) | 240 | 11.9 | 6.2 | 5.7 | +7.6 |
+| Normal days | 12 Oct – 10 Dec (45 days) | 5431 | 4.7 | 3.5 | 1.0 | +0.0 |
+| 💵 Cash game days: NLH/PLO/PLO5 from €10/20 | 10–11 Oct (2 days) | 240 | 11.9 | 6.2 | 5.7 | +7.7 |
 | 🎪 Main Event week | 20–25 Oct (6 days) | 771 | 8.5 | 7.0 | 1.4 | +3.7 |
 | 💵 Cash game days: NLH/PLO €5/5 | 26 Nov – 1 Dec (6 days) | 750 | 7.5 | 5.8 | 1.4 | +2.8 |
 | 📅 Public holidays | 26 Oct – 8 Dec (3 days) | 378 | 5.1 | 3.9 | 1.2 | +0.4 |
