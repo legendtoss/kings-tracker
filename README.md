@@ -6,10 +6,10 @@ Checks King's live cash games and tournaments about every 10 minutes and updates
 
 **🎯 Omaha right now:** no Omaha tables running at any room
 
-**Last check:** 2026-12-10 11:10 — ✅ OK (data feed)  
-**Last 24 h:** 145 of 145 checks OK, longest gap 0 h 10 min · **Collecting since:** 2026-10-06 (8826 good checks)
+**Last check:** 2026-12-10 11:20 — ✅ OK (data feed)  
+**Last 24 h:** 145 of 145 checks OK, longest gap 0 h 10 min · **Collecting since:** 2026-10-06 (8827 good checks)
 
-## Tables running at 2026-12-10 11:10
+## Tables running at 2026-12-10 11:20
 
 No tables were running.
 
@@ -167,7 +167,7 @@ Seated players at each game's tables. 0 = that game wasn't running.
 | 08:00 | 🟨 46% | 🟥 13% | 🟥 0% | 🟥 18% | 🟥 9% | 🟥 0% | 🟥 4% | 🟥 0% | 270 |
 | 09:00 | 🟨 41% | 🟥 8% | 🟥 2% | 🟥 18% | 🟥 7% | 🟥 0% | 🟥 5% | 🟥 0% | 256 |
 | 10:00 | 🟨 47% | 🟥 6% | 🟥 0% | 🟥 18% | 🟥 8% | 🟥 0% | 🟥 6% | 🟥 0% | 250 |
-| 11:00 | 🟨 51% | 🟥 6% | 🟥 0% | 🟥 22% | 🟥 8% | 🟥 0% | 🟥 6% | 🟥 0% | 252 |
+| 11:00 | 🟨 51% | 🟥 6% | 🟥 0% | 🟥 22% | 🟥 8% | 🟥 0% | 🟥 6% | 🟥 0% | 253 |
 | 12:00 | 🟨 61% | 🟥 11% | 🟥 0% | 🟨 30% | 🟥 13% | 🟥 0% | 🟥 4% | 🟥 0% | 257 |
 | 13:00 | 🟨 72% | 🟥 14% | 🟥 0% | 🟨 41% | 🟥 17% | 🟥 0% | 🟥 3% | 🟥 0% | 266 |
 | 14:00 | 🟩 81% | 🟥 19% | 🟥 0% | 🟨 43% | 🟥 19% | 🟥 0% | 🟥 3% | 🟥 0% | 272 |
@@ -187,9 +187,9 @@ Average seated players per check on each kind of day, in total and for NLH and O
 
 | Days | Dates | Checks | Players | NLH | Omaha | vs normal, same hour |
 |:--|:--|--:|--:|--:|--:|--:|
-| Normal days | 6 Oct – 10 Dec (50 days) | 6573 | 31.5 | 22.5 | 9.0 | +0.0 |
+| Normal days | 6 Oct – 10 Dec (50 days) | 6574 | 31.5 | 22.5 | 9.0 | +0.0 |
 | ↳ with an Omaha tournament on the schedule | 10–23 Oct (3 days) | 428 | 50.5 | 36.7 | 13.8 | +19.5 |
-| ↳ without one | 7 Oct – 10 Dec (46 days) | 6088 | 30.2 | 21.6 | 8.6 | -1.4 |
+| ↳ without one | 7 Oct – 10 Dec (46 days) | 6089 | 30.2 | 21.6 | 8.6 | -1.4 |
 | 🎪 WSOP Super Circuit | 28 Oct – 11 Nov (15 days) | 2150 | 30.4 | 17.6 | 12.7 | -0.6 |
 | 📅 Public holidays | 17 Nov (1 day) | 103 | 13.2 | 13.0 | 0.2 | -24.5 |
 
@@ -199,7 +199,7 @@ Cash players grouped by how many players were still in tournaments at the time. 
 
 | Tournament players in action | Checks | Avg cash players | vs usual for that hour |
 |:--|--:|--:|--:|
-| none | 4516 | 19 | -2 |
+| none | 4517 | 19 | -2 |
 | 1–49 | 1702 | 23 | -20 |
 | 50–149 | 1253 | 45 | +3 |
 | 150 or more | 1199 | 73 | +34 |
@@ -210,7 +210,7 @@ NLH and PLO cash players depending on which tournament games were running. The g
 
 | Tournaments in play | Checks | NLH cash players | vs usual | PLO cash players | vs usual |
 |:--|--:|--:|--:|--:|--:|
-| none | 4516 | 12 | -2 | 7 | +0 |
+| none | 4517 | 12 | -2 | 7 | +0 |
 | only NLH tournaments | 3779 | 30 | +1 | 12 | -1 |
 | a PLO tournament | 268 | 53 | +25 | 20 | +7 |
 | other tournament games | 107 | 43 | +24 | 19 | +10 |
@@ -262,11 +262,11 @@ The most recent ones. The game is read from the tournament's name.
 
 | Room | Last check | OK in the last 24 h | Most common problem |
 |:--|:--|--:|:--|
-| King's Rozvadov | ✅ 12-10 11:10 | 145 of 145 | · |
-| [King's Prague](KINGS_PRAGUE.md) | ✅ 12-10 11:10 | 145 of 145 | · |
-| [Grand Casino Aš](GRAND_CASINO_AS.md) | ✅ 12-10 11:10 | 145 of 145 | · |
-| [Card Casino Šamorín](CARD_CASINO.md) | ✅ 12-10 11:10 | 143 of 145 | Card Casino's site didn't answer |
-| [Banco Casino Bratislava](BANCO.md) | ✅ 12-10 11:10 | 143 of 145 | HTTPError: HTTP Error 429: Too Many Requests |
+| King's Rozvadov | ✅ 12-10 11:20 | 145 of 145 | · |
+| [King's Prague](KINGS_PRAGUE.md) | ✅ 12-10 11:20 | 145 of 145 | · |
+| [Grand Casino Aš](GRAND_CASINO_AS.md) | ✅ 12-10 11:20 | 145 of 145 | · |
+| [Card Casino Šamorín](CARD_CASINO.md) | ✅ 12-10 11:20 | 143 of 145 | Card Casino's site didn't answer |
+| [Banco Casino Bratislava](BANCO.md) | ✅ 12-10 11:20 | 143 of 145 | HTTPError: HTTP Error 429: Too Many Requests |
 | [Olympic Park Tallinn](OLYMPIC_TALLINN.md) | ⚠️ 12-10 11:00 | 0 of 48 | couldn't confirm the page shows the right club |
 | [Olympic Voodoo Riga](OLYMPIC_RIGA.md) | ⚠️ 12-10 11:00 | 0 of 48 | couldn't confirm the page shows the right club |
 | [Olympic Casino Vilnius](OLYMPIC_VILNIUS.md) | ⚠️ 12-10 11:00 | 0 of 48 | couldn't confirm the page shows the right club |
