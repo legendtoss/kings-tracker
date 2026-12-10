@@ -2,10 +2,10 @@
 
 Checks [its website](https://bancocasino.sk/ba/en) together with King's, about every 10 minutes. All times are **Czech time** (same as Poland and Slovakia). Back to [King's](README.md).
 
-**Last check:** 2026-12-10 21:00 — ✅ OK  
-**Checks so far:** 8336 successful out of 8907 (since 2026-10-10)
+**Last check:** 2026-12-10 21:10 — ✅ OK  
+**Checks so far:** 8337 successful out of 8908 (since 2026-10-10)
 
-## Tables running at 2026-12-10 21:00
+## Tables running at 2026-12-10 21:10
 
 ```
 PLO 4/5  €2/2     8 players
@@ -13,7 +13,7 @@ PLO 4/5  €2/2     8 players
 **PLO 4/5:** 8 players at 1 table
 
 *The whole list (Banco also shows its Košice casino; the numbers above are Bratislava only):* Bratislava: PLO 4/5 €2/2 8 players (buy-in €100) Košice: Dealer's Choice €1/2 8 players (buy-in €50)  
-**Tournaments running:** 7 Supersatellite to EvBets ME (10x Ticket GTD): 13/19 players, on a break, buy-in €55, €3500 GTD
+**Tournaments running:** 7 Supersatellite to EvBets ME (10x Ticket GTD): 15/21 players, level 5, blinds 300/600, buy-in €55, €3500 GTD
 
 **Note:** Since 13 Oct the tracker reads Banco's cash list and its live tournaments straight from where its page gets them; before that, its page's scripts didn't run in the tracker's browser, so those checks show as errors.
 
@@ -123,7 +123,7 @@ Seated players at each game's tables. 0 = that game wasn't running.
 | 18:00 | 🟨 30% | 🟥 0% | 🟨 51% | 🟥 0% | 🟥 0% | 🟥 22% | 209 |
 | 19:00 | 🟨 32% | 🟥 0% | 🟨 53% | 🟥 0% | 🟥 0% | 🟥 20% | 208 |
 | 20:00 | 🟨 40% | 🟥 0% | 🟨 49% | 🟥 0% | 🟥 3% | 🟥 20% | 207 |
-| 21:00 | 🟨 53% | 🟥 3% | 🟨 53% | 🟥 0% | 🟥 3% | 🟥 20% | 205 |
+| 21:00 | 🟨 53% | 🟥 3% | 🟨 53% | 🟥 0% | 🟥 3% | 🟥 20% | 206 |
 | 22:00 | 🟨 59% | 🟥 3% | 🟨 47% | 🟥 0% | 🟥 3% | 🟥 16% | 200 |
 | 23:00 | 🟨 61% | 🟥 3% | 🟨 34% | 🟥 1% | 🟥 3% | 🟥 15% | 201 |
 
@@ -133,7 +133,7 @@ Average seated players per check on each kind of day, in total and for NLH and O
 
 | Days | Dates | Checks | Players | NLH | Omaha | vs normal, same hour |
 |:--|:--|--:|--:|--:|--:|--:|
-| Normal days | 13 Oct – 10 Dec (35 days) | 4928 | 4.8 | 2.5 | 1.8 | +0.0 |
+| Normal days | 13 Oct – 10 Dec (35 days) | 4929 | 4.8 | 2.5 | 1.8 | +0.0 |
 | 🎪 PPC festival | 4–16 Nov (13 days) | 1846 | 16.1 | 12.0 | 4.0 | +11.2 |
 | 🎪 Masters festival | 1–7 Dec (7 days) | 990 | 16.9 | 9.7 | 7.2 | +12.0 |
 | 📅 Public holidays | 23 Oct – 8 Dec (4 days) | 572 | 4.2 | 2.1 | 1.9 | -0.7 |
@@ -145,7 +145,7 @@ Average seated players per check on each kind of day, in total and for NLH and O
 | NLH €1/3 | 46% of checks | Thu around 01:00 | 2026-12-09 08:20 |
 | NLH €2/5 | 3% of checks | Sat around 07:00 | 2026-11-11 18:10 |
 | PLO €2/2 | 0% of checks | Thu around 02:00 | 2026-11-05 03:30 |
-| PLO 4/5 €2/2 | 34% of checks | Tue around 18:00 | 2026-12-10 21:00 |
+| PLO 4/5 €2/2 | 34% of checks | Tue around 18:00 | 2026-12-10 21:10 |
 | PLO €2/5 | 0% of checks | Sun around 23:00 | 2026-11-09 03:30 |
 | PLO 4/5 €5/5 | 2% of checks | Mon around 07:00 | 2026-12-04 09:00 |
 | PLO 5/6 €5/5 | 3% of checks | Tue around 00:00 | 2026-12-06 14:30 |
