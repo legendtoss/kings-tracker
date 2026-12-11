@@ -2,22 +2,23 @@
 
 Checks King's live cash games and tournaments about every 10 minutes and updates this page by itself. All times are **Czech time** (same as Poland). Also tracking: [King's Prague](KINGS_PRAGUE.md) · [Card Casino Šamorín](CARD_CASINO.md) · [Grand Casino Aš](GRAND_CASINO_AS.md) · [Banco Casino Bratislava](BANCO.md) · [Olympic Park Tallinn](OLYMPIC_TALLINN.md) · [Olympic Voodoo Riga](OLYMPIC_RIGA.md) · [Olympic Casino Vilnius](OLYMPIC_VILNIUS.md).
 
-**Right now:** King's: 2 tables, 16 players · [King's Prague](KINGS_PRAGUE.md) 🎪 EPT Prague: 6 tables, 40 players · [Card Casino Šamorín](CARD_CASINO.md): 1 table, 8 players · [Grand Casino Aš](GRAND_CASINO_AS.md): 0 tables running · [Olympic Park Tallinn](OLYMPIC_TALLINN.md): couldn't be read at 15:00 · [Olympic Voodoo Riga](OLYMPIC_RIGA.md): blocked at 15:00 · [Olympic Vilnius](OLYMPIC_VILNIUS.md) 🎪 Kings of Vilnius: blocked at 15:00 · [Banco](BANCO.md): 1 table, 5 players
+**Right now:** King's: 3 tables, 22 players · [King's Prague](KINGS_PRAGUE.md) 🎪 EPT Prague: 7 tables, 41 players · [Card Casino Šamorín](CARD_CASINO.md): 1 table, 8 players · [Grand Casino Aš](GRAND_CASINO_AS.md): 0 tables running · [Olympic Park Tallinn](OLYMPIC_TALLINN.md): couldn't be read at 15:30 · [Olympic Voodoo Riga](OLYMPIC_RIGA.md): blocked at 15:30 · [Olympic Vilnius](OLYMPIC_VILNIUS.md) 🎪 Kings of Vilnius: blocked at 15:30 · [Banco](BANCO.md): 1 table, 5 players
 
 **🎯 Omaha right now:** [King's Prague](KINGS_PRAGUE.md): PLO5 €5/5, PLO5 €10/10, PLO5 €50/50 (13 players) · [Banco Casino Bratislava](BANCO.md): PLO 4/5 €2/2 (5 players)
 
-**Last check:** 2026-12-11 15:20 — ✅ OK (data feed)  
-**Last 24 h:** 145 of 145 checks OK, longest gap 0 h 10 min · **Collecting since:** 2026-10-06 (8995 good checks)
+**Last check:** 2026-12-11 15:30 — ✅ OK (data feed)  
+**Last 24 h:** 145 of 145 checks OK, longest gap 0 h 10 min · **Collecting since:** 2026-10-06 (8996 good checks)
 
-## Tables running at 2026-12-11 15:20
+## Tables running at 2026-12-11 15:30
 
 ```
 NLH  €1/2     8/8 players
 NLH  €1/2     8/8 players
+NLH  €1/2     6/8 players
 ```
-**NLH:** 16 players at 2 tables
+**NLH:** 22 players at 3 tables
 
-**Tournaments in play:** ZTO Main Event - Day 1C (NLH, €185, 109 of 163 left, late reg open, level 6, blinds 1000/1500/1500) · ZTO Super High Roller - Final Day (NLH, €550, 17 of 36 left, late reg open, level 10, blinds 3000/6000/6000) · Satellite to ZTO ME - Day 1D (NLH, €25, 58 of 63 left, late reg open, level 2, blinds 100/200/200)
+**Tournaments in play:** ZTO Main Event - Day 1C (NLH, €185, 106 of 165 left, late reg open, level 6, blinds 1000/1500/1500) · ZTO Super High Roller - Final Day (NLH, €550, 15 of 36 left, late reg open, level 10, blinds 3000/6000/6000) · Satellite to ZTO ME - Day 1D (NLH, €25, 56 of 69 left, late reg open, level 2, blinds 100/200/200)
 
 ## Festivals and schedule
 
@@ -175,7 +176,7 @@ Seated players at each game's tables. 0 = that game wasn't running.
 | 12:00 | 🟨 59% | 🟥 11% | 🟥 0% | 🟨 29% | 🟥 12% | 🟥 0% | 🟥 3% | 🟥 0% | 269 |
 | 13:00 | 🟨 71% | 🟥 14% | 🟥 0% | 🟨 40% | 🟥 16% | 🟥 0% | 🟥 3% | 🟥 0% | 278 |
 | 14:00 | 🟩 81% | 🟥 19% | 🟥 0% | 🟨 41% | 🟥 19% | 🟥 0% | 🟥 2% | 🟥 0% | 284 |
-| 15:00 | 🟩 87% | 🟨 25% | 🟥 1% | 🟨 49% | 🟨 28% | 🟥 0% | 🟥 2% | 🟥 0% | 282 |
+| 15:00 | 🟩 87% | 🟨 25% | 🟥 1% | 🟨 49% | 🟨 28% | 🟥 0% | 🟥 2% | 🟥 0% | 283 |
 | 16:00 | 🟩 92% | 🟨 27% | 🟥 2% | 🟨 53% | 🟨 38% | 🟥 2% | 🟥 3% | 🟥 0% | 284 |
 | 17:00 | 🟩 92% | 🟨 28% | 🟥 6% | 🟨 61% | 🟨 50% | 🟥 2% | 🟥 3% | 🟥 0% | 280 |
 | 18:00 | 🟩 98% | 🟨 39% | 🟥 6% | 🟨 62% | 🟨 54% | 🟥 2% | 🟥 3% | 🟥 0% | 284 |
@@ -191,9 +192,9 @@ Average seated players per check on each kind of day, in total and for NLH and O
 
 | Days | Dates | Checks | Players | NLH | Omaha | vs normal, same hour |
 |:--|:--|--:|--:|--:|--:|--:|
-| Normal days | 6 Oct – 11 Dec (51 days) | 6742 | 30.9 | 22.2 | 8.8 | -0.0 |
+| Normal days | 6 Oct – 11 Dec (51 days) | 6743 | 30.9 | 22.2 | 8.8 | -0.0 |
 | ↳ with an Omaha tournament on the schedule | 10–23 Oct (3 days) | 428 | 50.5 | 36.7 | 13.8 | +20.0 |
-| ↳ without one | 7 Oct – 11 Dec (47 days) | 6257 | 29.7 | 21.3 | 8.4 | -1.4 |
+| ↳ without one | 7 Oct – 11 Dec (47 days) | 6258 | 29.6 | 21.3 | 8.4 | -1.4 |
 | 🎪 WSOP Super Circuit | 28 Oct – 11 Nov (15 days) | 2150 | 30.4 | 17.6 | 12.7 | -0.1 |
 | 📅 Public holidays | 17 Nov (1 day) | 103 | 13.2 | 13.0 | 0.2 | -24.0 |
 
@@ -206,7 +207,7 @@ Cash players grouped by how many players were still in tournaments at the time. 
 | none | 4569 | 19 | -2 |
 | 1–49 | 1731 | 23 | -20 |
 | 50–149 | 1337 | 43 | +2 |
-| 150 or more | 1202 | 73 | +34 |
+| 150 or more | 1203 | 73 | +34 |
 
 ### Cash games by tournament type
 
@@ -215,7 +216,7 @@ NLH and PLO cash players depending on which tournament games were running. The g
 | Tournaments in play | Checks | NLH cash players | vs usual | PLO cash players | vs usual |
 |:--|--:|--:|--:|--:|--:|
 | none | 4569 | 12 | -2 | 7 | +0 |
-| only NLH tournaments | 3895 | 29 | +0 | 12 | -1 |
+| only NLH tournaments | 3896 | 29 | +0 | 12 | -1 |
 | a PLO tournament | 268 | 53 | +25 | 20 | +7 |
 | other tournament games | 107 | 43 | +25 | 19 | +11 |
 
@@ -223,7 +224,7 @@ NLH and PLO cash players depending on which tournament games were running. The g
 
 | Game | Running in | Most often | Last seen |
 |:--|--:|:--|:--|
-| NLH €1/2 | 79% of checks | Sun around 02:00 | 2026-12-11 15:20 |
+| NLH €1/2 | 79% of checks | Sun around 02:00 | 2026-12-11 15:30 |
 | NLH €2/4 | 31% of checks | Sat around 01:00 | 2026-12-11 04:30 |
 | NLH €5/10 | 6% of checks | Sat around 23:00 | 2026-11-27 18:30 |
 | NLH €10/25 | 2% of checks | Thu around 01:00 | 2026-11-08 08:30 |
@@ -246,9 +247,9 @@ The most recent ones. The game is read from the tournament's name.
 
 | Tournament | Game | Buy-in | Entries | Seen |
 |:--|:--|--:|--:|:--|
-| ZTO Main Event - Day 1C | NLH | €185 | 163 | 2026-12-11 11:00 → 12-11 15:20 |
-| ZTO Super High Roller - Final Day | NLH | €550 | 36 | 2026-12-11 14:00 → 12-11 15:20 |
-| Satellite to ZTO ME - Day 1D | NLH | €25 | 63 | 2026-12-11 15:00 |
+| ZTO Main Event - Day 1C | NLH | €185 | 165 | 2026-12-11 11:00 → 12-11 15:30 |
+| ZTO Super High Roller - Final Day | NLH | €550 | 36 | 2026-12-11 14:00 → 12-11 15:30 |
+| Satellite to ZTO ME - Day 1D | NLH | €25 | 69 | 2026-12-11 15:00 |
 | ZTO Main Event - Day 1B | NLH | €185 | 102 | 2026-12-10 18:00 → 12-11 02:40 |
 | ZTO Super High Roller - Day 1 | NLH | €550 | 27 | 2026-12-10 20:00 → 12-11 02:20 |
 | Satellite to ZTO ME - Day 1C | NLH | €25 | 85 | 2026-12-10 21:00 → 12-11 02:10 |
@@ -266,14 +267,14 @@ The most recent ones. The game is read from the tournament's name.
 
 | Room | Last check | OK in the last 24 h | Most common problem |
 |:--|:--|--:|:--|
-| King's Rozvadov | ✅ 12-11 15:20 | 145 of 145 | · |
-| [King's Prague](KINGS_PRAGUE.md) | ✅ 12-11 15:20 | 145 of 145 | · |
-| [Grand Casino Aš](GRAND_CASINO_AS.md) | ✅ 12-11 15:20 | 145 of 145 | · |
-| [Card Casino Šamorín](CARD_CASINO.md) | ✅ 12-11 15:20 | 145 of 145 | · |
-| [Banco Casino Bratislava](BANCO.md) | ✅ 12-11 15:20 | 143 of 145 | HTTPError: HTTP Error 429: Too Many Requests |
-| [Olympic Park Tallinn](OLYMPIC_TALLINN.md) | ⚠️ 12-11 15:00 | 0 of 48 | blocked by the site's bot protection |
-| [Olympic Voodoo Riga](OLYMPIC_RIGA.md) | ⚠️ 12-11 15:00 | 0 of 48 | blocked by the site's bot protection |
-| [Olympic Casino Vilnius](OLYMPIC_VILNIUS.md) | ⚠️ 12-11 15:00 | 0 of 48 | blocked by the site's bot protection |
+| King's Rozvadov | ✅ 12-11 15:30 | 145 of 145 | · |
+| [King's Prague](KINGS_PRAGUE.md) | ✅ 12-11 15:30 | 145 of 145 | · |
+| [Grand Casino Aš](GRAND_CASINO_AS.md) | ✅ 12-11 15:30 | 145 of 145 | · |
+| [Card Casino Šamorín](CARD_CASINO.md) | ✅ 12-11 15:30 | 145 of 145 | · |
+| [Banco Casino Bratislava](BANCO.md) | ✅ 12-11 15:30 | 143 of 145 | HTTPError: HTTP Error 429: Too Many Requests |
+| [Olympic Park Tallinn](OLYMPIC_TALLINN.md) | ⚠️ 12-11 15:30 | 0 of 49 | blocked by the site's bot protection |
+| [Olympic Voodoo Riga](OLYMPIC_RIGA.md) | ⚠️ 12-11 15:30 | 0 of 49 | blocked by the site's bot protection |
+| [Olympic Casino Vilnius](OLYMPIC_VILNIUS.md) | ⚠️ 12-11 15:30 | 0 of 49 | blocked by the site's bot protection |
 
 ---
 Raw data: the `data` folder, one CSV file per month. To open one in Excel, use Data → From Text/CSV (double-clicking puts everything in one column in Polish Excel). The tracker is `tracker.py`; its schedule is in `.github/workflows/track.yml`.  
