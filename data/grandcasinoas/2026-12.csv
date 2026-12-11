@@ -1446,3 +1446,4 @@
 2026-12-11 01:00,Fri,1,ok,1,1,NLH €1/2 [RUNNING]; PLO/NLH [WAITING],1,7,"[{""name"":""Thursday 3K"",""game"":""NLH"",""status"":""RUNNING"",""left"":7,""entries"":38,""buyin"":60,""prizepool"":3000,""currency"":""EUR"",""level"":15,""blinds"":""5000/10000/10000"",""avg_stack"":162857,""start_stack"":30000,""late_reg_open"":false,""start"":""10.12. 19:00""}]",
 2026-12-11 01:10,Fri,1,ok,0,1,PLO/NLH [WAITING],,,,
 2026-12-11 01:20,Fri,1,ok,0,1,PLO/NLH [WAITING],,,,
+2026-12-11 01:30,Fri,1,ok,0,1,PLO/NLH [WAITING],1,4,"[{""name"":""Thursday 3K"",""game"":""NLH"",""status"":""RUNNING"",""left"":4,""entries"":38,""buyin"":60,""prizepool"":3000,""currency"":""EUR"",""level"":16,""blinds"":""6000/12000/12000"",""avg_stack"":285000,""start_stack"":30000,""late_reg_open"":false,""start"":""10.12. 19:00""}]",
