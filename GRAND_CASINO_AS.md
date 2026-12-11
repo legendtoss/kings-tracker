@@ -2,17 +2,17 @@
 
 Reads [Grand Casino Aš's live cash games](https://www.grandcasinoas.eu/en/poker/poker-live) every 10 minutes and its [current tournaments](https://www.grandcasinoas.eu/en/poker) every 30 minutes. All times are **Czech time** (same as Poland). Back to [King's](README.md).
 
-**Last check:** 2026-12-11 22:50 — ✅ OK  
-**Last 24 h:** 145 of 145 checks OK, longest gap 0 h 11 min · **Collecting since:** 2026-10-10 (9049 good checks)
+**Last check:** 2026-12-11 23:00 — ✅ OK  
+**Last 24 h:** 145 of 145 checks OK, longest gap 0 h 11 min · **Collecting since:** 2026-10-10 (9050 good checks)
 
-## Cash games at 2026-12-11 22:50
+## Cash games at 2026-12-11 23:00
 
 ```
 NLH      €1/2     running
 PLO/NLH           waiting
 ```
 
-**Tournaments in play at 2026-12-11 22:30:** PKO Warm Up (NLH, €90, 83 of 153 left, on a break)
+**Tournaments in play at 2026-12-11 23:00:** PKO Warm Up (NLH, €90, 62 of 154 left, level 10, blinds 800/1600/1600)
 
 ## Festivals and schedule
 
@@ -53,7 +53,7 @@ Average number of running tables (Grand Casino Aš shows which games run, not ho
 | 20:00 | 0.0 | 0.0 | 0.0 | 0.0 | 0.6 | 1.4 | 0.2 | 0.3 |
 | 21:00 | 0.0 | 0.0 | 0.0 | 0.4 | 1.1 | 2.5 | 0.2 | 0.5 |
 | 22:00 | 0.0 | 0.0 | 0.0 | 0.9 | 2.1 | 3.3 | 0.0 | 0.8 |
-| 23:00 | 0.0 | 0.0 | 0.0 | 1.4 | 3.1 | 3.7 | 0.0 | 1.0 |
+| 23:00 | 0.0 | 0.0 | 0.0 | 1.4 | 3.0 | 3.7 | 0.0 | 1.0 |
 
 ## How often each game was running, by hour (all days)
 
@@ -84,7 +84,7 @@ Average number of running tables (Grand Casino Aš shows which games run, not ho
 | 20:00 | 🟥 17% | 🟥 0% | 🟥 3% | 🟥 0% | 🟥 0% | 🟥 2% | 🟥 0% | 252 |
 | 21:00 | 🟥 24% | 🟥 0% | 🟥 6% | 🟥 0% | 🟥 0% | 🟥 2% | 🟥 4% | 253 |
 | 22:00 | 🟨 30% | 🟥 0% | 🟥 7% | 🟥 0% | 🟥 0% | 🟥 2% | 🟥 5% | 253 |
-| 23:00 | 🟨 34% | 🟥 0% | 🟥 10% | 🟥 0% | 🟥 0% | 🟥 4% | 🟥 4% | 247 |
+| 23:00 | 🟨 34% | 🟥 0% | 🟥 10% | 🟥 0% | 🟥 0% | 🟥 4% | 🟥 4% | 248 |
 
 ## Festivals, holidays and normal days
 
@@ -92,9 +92,9 @@ Average running tables per check on each kind of day, in total and for NLH and O
 
 | Days | Dates | Checks | Tables | NLH | Omaha | vs normal, same hour |
 |:--|:--|--:|--:|--:|--:|--:|
-| Normal days | 10 Oct – 11 Dec (42 days) | 6035 | 0.3 | 0.3 | 0.0 | +0.0 |
+| Normal days | 10 Oct – 11 Dec (42 days) | 6036 | 0.3 | 0.3 | 0.0 | -0.0 |
 | ↳ with an Omaha tournament on the schedule | 30 Oct – 27 Nov (3 days) | 432 | 0.7 | 0.6 | 0.0 | +0.4 |
-| ↳ without one | 10 Oct – 11 Dec (39 days) | 5603 | 0.3 | 0.2 | 0.0 | -0.0 |
+| ↳ without one | 10 Oct – 11 Dec (39 days) | 5604 | 0.3 | 0.2 | 0.0 | -0.0 |
 | 🎪 PLO festival | 15–18 Oct (4 days) | 578 | 0.5 | 0.3 | 0.1 | +0.2 |
 | 🎪 GRND festival | 4–15 Nov (12 days) | 1718 | 1.2 | 1.0 | 0.2 | +0.9 |
 | 📅 Public holidays | 28 Oct – 18 Nov (5 days) | 718 | 0.4 | 0.4 | 0.0 | +0.1 |
@@ -105,7 +105,7 @@ The most recent ones. The game is read from the tournament's name.
 
 | Tournament | Game | Buy-in | Entries | Seen |
 |:--|:--|--:|--:|:--|
-| PKO Warm Up | NLH | €90 | 153 | 2026-12-11 19:00 → 12-11 22:30 |
+| PKO Warm Up | NLH | €90 | 154 | 2026-12-11 19:00 → 12-11 23:00 |
 | Thursday 3K | NLH | €60 | 64 | 2026-10-15 20:00 → 12-11 01:30 |
 | Kickstarter | NLH | €50 | 69 | 2026-10-14 19:30 → 12-10 00:30 |
 | Barista Rebel Cup | NLH | €130 | 96 | 2026-10-11 12:30 → 12-06 22:00 |
