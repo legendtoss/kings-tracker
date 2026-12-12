@@ -2,16 +2,16 @@
 
 Reads [Grand Casino Aš's live cash games](https://www.grandcasinoas.eu/en/poker/poker-live) every 10 minutes and its [current tournaments](https://www.grandcasinoas.eu/en/poker) every 30 minutes. All times are **Czech time** (same as Poland). Back to [King's](README.md).
 
-**Last check:** 2026-12-12 12:50 — ✅ OK  
-**Last 24 h:** 145 of 145 checks OK, longest gap 0 h 11 min · **Collecting since:** 2026-10-10 (9133 good checks)
+**Last check:** 2026-12-12 13:00 — ✅ OK  
+**Last 24 h:** 145 of 145 checks OK, longest gap 0 h 11 min · **Collecting since:** 2026-10-10 (9134 good checks)
 
-## Cash games at 2026-12-12 12:50
+## Cash games at 2026-12-12 13:00
 
 ```
 PLO/NLH           waiting
 ```
 
-**Tournaments in play at 2026-12-12 12:30:** none
+**Tournaments in play at 2026-12-12 13:00:** Noon Turbo (NLH, €50, 14 of 14 left, on a break, late reg open)
 
 ## Festivals and schedule
 
@@ -73,7 +73,7 @@ Average number of running tables (Grand Casino Aš shows which games run, not ho
 | 10:00 | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 258 |
 | 11:00 | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 258 |
 | 12:00 | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 260 |
-| 13:00 | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 2% | 🟥 0% | 252 |
+| 13:00 | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 2% | 🟥 0% | 253 |
 | 14:00 | 🟥 0% | 🟥 1% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 2% | 🟥 0% | 252 |
 | 15:00 | 🟥 0% | 🟥 2% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 2% | 🟥 0% | 252 |
 | 16:00 | 🟥 6% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 252 |
@@ -91,9 +91,9 @@ Average running tables per check on each kind of day, in total and for NLH and O
 
 | Days | Dates | Checks | Tables | NLH | Omaha | vs normal, same hour |
 |:--|:--|--:|--:|--:|--:|--:|
-| Normal days | 10 Oct – 12 Dec (43 days) | 6119 | 0.3 | 0.3 | 0.0 | +0.0 |
+| Normal days | 10 Oct – 12 Dec (43 days) | 6120 | 0.3 | 0.3 | 0.0 | +0.0 |
 | ↳ with an Omaha tournament on the schedule | 30 Oct – 27 Nov (3 days) | 432 | 0.7 | 0.6 | 0.0 | +0.4 |
-| ↳ without one | 10 Oct – 12 Dec (40 days) | 5687 | 0.3 | 0.2 | 0.0 | -0.0 |
+| ↳ without one | 10 Oct – 12 Dec (40 days) | 5688 | 0.3 | 0.2 | 0.0 | -0.0 |
 | 🎪 PLO festival | 15–18 Oct (4 days) | 578 | 0.5 | 0.3 | 0.1 | +0.2 |
 | 🎪 GRND festival | 4–15 Nov (12 days) | 1718 | 1.2 | 1.0 | 0.2 | +0.9 |
 | 📅 Public holidays | 28 Oct – 18 Nov (5 days) | 718 | 0.4 | 0.4 | 0.0 | +0.1 |
@@ -104,6 +104,7 @@ The most recent ones. The game is read from the tournament's name.
 
 | Tournament | Game | Buy-in | Entries | Seen |
 |:--|:--|--:|--:|:--|
+| Noon Turbo | NLH | €50 | 57 | 2026-10-17 13:00 → 12-12 13:00 |
 | PKO Warm Up | NLH | €90 | 154 | 2026-12-11 19:00 → 12-12 04:00 |
 | Thursday 3K | NLH | €60 | 64 | 2026-10-15 20:00 → 12-11 01:30 |
 | Kickstarter | NLH | €50 | 69 | 2026-10-14 19:30 → 12-10 00:30 |
@@ -118,7 +119,6 @@ The most recent ones. The game is read from the tournament's name.
 | Isar Poker Main Event | NLH | €150 | 488 | 2026-11-28 13:00 → 11-29 06:00 |
 | StackAttack NLH | NLH | €100 | 198 | 2026-11-28 19:00 → 11-29 04:30 |
 | Stackattack PLO | PLO | €100 | 122 | 2026-11-27 20:00 → 11-28 04:00 |
-| Bullets Mystery Bounty | NLH | €150 | 313 | 2026-11-27 18:00 → 11-28 03:30 |
 
 ---
 Raw data: `data/grandcasinoas` (one CSV file per month).
