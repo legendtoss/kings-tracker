@@ -2,10 +2,10 @@
 
 Checks [its website](https://bancocasino.sk/ba/en) together with King's, about every 10 minutes. All times are **Czech time** (same as Poland and Slovakia). Back to [King's](README.md).
 
-**Last check:** 2026-12-12 02:10 — ✅ OK  
-**Checks so far:** 8509 successful out of 9082 (since 2026-10-10)
+**Last check:** 2026-12-12 02:20 — ✅ OK  
+**Checks so far:** 8510 successful out of 9083 (since 2026-10-10)
 
-## Tables running at 2026-12-12 02:10
+## Tables running at 2026-12-12 02:20
 
 ```
 NLH      €1/3     7 players
@@ -14,7 +14,7 @@ PLO 4/5  €2/2     8 players
 **NLH:** 7 players at 1 table · **PLO 4/5:** 8 players at 1 table
 
 *The whole list (Banco also shows its Košice casino; the numbers above are Bratislava only):* Bratislava: PLO 4/5 €2/2 8 players (buy-in €100), NLH €1/3 7 players (buy-in €100) Košice: NLH €1/3 10 players (buy-in €100)  
-**Tournaments running:** Super Friday: 28/174 players, level 16, blinds 5000/10000, buy-in €50, €8400 GTD
+**Tournaments running:** Super Friday: 26/174 players, level 17, blinds 6000/12000, buy-in €50, €8400 GTD
 
 **Note:** Since 13 Oct the tracker reads Banco's cash list and its live tournaments straight from where its page gets them; before that, its page's scripts didn't run in the tracker's browser, so those checks show as errors.
 
@@ -45,7 +45,7 @@ Seated players at each game's tables. 0 = that game wasn't running.
 |:--|--:|--:|--:|--:|--:|--:|--:|--:|
 | 00:00 | 4 | 6 | 5 | 6 | 3 | 6 | 13 | 6 |
 | 01:00 | 4 | 7 | 4 | 8 | 3 | 9 | 11 | 6 |
-| 02:00 | 2 | 5 | 3 | 7 | 2 | 10 | 13 | 6 |
+| 02:00 | 2 | 5 | 3 | 7 | 2 | 9 | 13 | 6 |
 | 03:00 | 2 | 3 | 3 | 5 | 1 | 9 | 10 | 5 |
 | 04:00 | 2 | 2 | 1 | 4 | 0 | 7 | 9 | 3 |
 | 05:00 | 2 | 1 | 1 | 3 | 0 | 6 | 6 | 2 |
@@ -74,7 +74,7 @@ Seated players at each game's tables. 0 = that game wasn't running.
 |:--|--:|--:|--:|--:|--:|--:|--:|--:|
 | 00:00 | 0 | 0 | 1 | 3 | 4 | 3 | 3 | 2 |
 | 01:00 | 0 | 0 | 1 | 3 | 4 | 1 | 3 | 2 |
-| 02:00 | 0 | 0 | 1 | 3 | 3 | 0 | 2 | 2 |
+| 02:00 | 0 | 0 | 1 | 3 | 3 | 1 | 2 | 2 |
 | 03:00 | 0 | 0 | 2 | 3 | 3 | 1 | 6 | 2 |
 | 04:00 | 0 | 0 | 1 | 1 | 2 | 1 | 4 | 1 |
 | 05:00 | 0 | 0 | 1 | 0 | 2 | 1 | 2 | 1 |
@@ -105,7 +105,7 @@ Seated players at each game's tables. 0 = that game wasn't running.
 |:--|--:|--:|--:|--:|--:|--:|--:|
 | 00:00 | 🟨 59% | 🟥 6% | 🟨 31% | 🟥 0% | 🟥 3% | 🟥 11% | 215 |
 | 01:00 | 🟨 60% | 🟥 6% | 🟨 28% | 🟥 0% | 🟥 3% | 🟥 8% | 216 |
-| 02:00 | 🟨 56% | 🟥 3% | 🟨 26% | 🟥 0% | 🟥 3% | 🟥 8% | 219 |
+| 02:00 | 🟨 56% | 🟥 3% | 🟨 26% | 🟥 0% | 🟥 3% | 🟥 8% | 220 |
 | 03:00 | 🟨 47% | 🟥 4% | 🟨 33% | 🟥 0% | 🟥 3% | 🟥 6% | 211 |
 | 04:00 | 🟨 39% | 🟥 3% | 🟨 28% | 🟥 0% | 🟥 3% | 🟥 4% | 207 |
 | 05:00 | 🟨 34% | 🟥 3% | 🟥 17% | 🟥 0% | 🟥 3% | 🟥 2% | 209 |
@@ -134,7 +134,7 @@ Average seated players per check on each kind of day, in total and for NLH and O
 
 | Days | Dates | Checks | Players | NLH | Omaha | vs normal, same hour |
 |:--|:--|--:|--:|--:|--:|--:|
-| Normal days | 13 Oct – 12 Dec (37 days) | 5101 | 4.8 | 2.4 | 1.9 | -0.0 |
+| Normal days | 13 Oct – 12 Dec (37 days) | 5102 | 4.8 | 2.4 | 1.9 | -0.0 |
 | 🎪 PPC festival | 4–16 Nov (13 days) | 1846 | 16.1 | 12.0 | 4.0 | +11.3 |
 | 🎪 Masters festival | 1–7 Dec (7 days) | 990 | 16.9 | 9.7 | 7.2 | +12.0 |
 | 📅 Public holidays | 23 Oct – 8 Dec (4 days) | 572 | 4.2 | 2.1 | 1.9 | -0.6 |
@@ -143,10 +143,10 @@ Average seated players per check on each kind of day, in total and for NLH and O
 
 | Game | Running in | Most often | Last seen |
 |:--|--:|:--|:--|
-| NLH €1/3 | 45% of checks | Sat around 01:00 | 2026-12-12 02:10 |
+| NLH €1/3 | 45% of checks | Sat around 01:00 | 2026-12-12 02:20 |
 | NLH €2/5 | 3% of checks | Sat around 07:00 | 2026-11-11 18:10 |
 | PLO €2/2 | 0% of checks | Thu around 02:00 | 2026-11-05 03:30 |
-| PLO 4/5 €2/2 | 35% of checks | Tue around 18:00 | 2026-12-12 02:10 |
+| PLO 4/5 €2/2 | 35% of checks | Tue around 18:00 | 2026-12-12 02:20 |
 | PLO €2/5 | 0% of checks | Sun around 23:00 | 2026-11-09 03:30 |
 | PLO 4/5 €5/5 | 2% of checks | Mon around 07:00 | 2026-12-04 09:00 |
 | PLO 5/6 €5/5 | 3% of checks | Tue around 00:00 | 2026-12-06 14:30 |
