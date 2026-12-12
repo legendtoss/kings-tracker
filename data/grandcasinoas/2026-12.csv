@@ -1662,3 +1662,4 @@
 2026-12-12 13:00,Sat,13,ok,0,1,PLO/NLH [WAITING],1,14,"[{""name"":""Noon Turbo"",""game"":""NLH"",""status"":""BREAK"",""left"":14,""entries"":14,""buyin"":50,""prizepool"":2000,""currency"":""EUR"",""avg_stack"":15000,""start_stack"":15000,""late_reg_open"":true,""start"":""12.12. 13:00""}]",
 2026-12-12 13:10,Sat,13,ok,0,1,PLO/NLH [WAITING],,,,
 2026-12-12 13:20,Sat,13,ok,0,1,PLO/NLH [WAITING],,,,
+2026-12-12 13:30,Sat,13,ok,0,1,PLO/NLH [WAITING],1,24,"[{""name"":""Noon Turbo"",""game"":""NLH"",""status"":""RUNNING"",""left"":24,""entries"":26,""buyin"":50,""prizepool"":2000,""currency"":""EUR"",""level"":2,""blinds"":""50/100"",""avg_stack"":16250,""start_stack"":15000,""late_reg_open"":true,""start"":""12.12. 13:00""}]",
