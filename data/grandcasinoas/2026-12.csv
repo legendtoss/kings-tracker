@@ -1599,3 +1599,4 @@
 2026-12-12 02:30,Sat,2,ok,2,1,NLH €1/2 [RUNNING]; NLH €1/2 [RUNNING]; PLO/NLH [WAITING],1,14,"[{""name"":""PKO Warm Up"",""game"":""NLH"",""status"":""RUNNING"",""left"":14,""entries"":154,""buyin"":90,""prizepool"":12320,""currency"":""EUR"",""level"":19,""blinds"":""6000/12000/12000"",""avg_stack"":220000,""start_stack"":20000,""late_reg_open"":false,""start"":""11.12. 19:00""}]",
 2026-12-12 02:40,Sat,2,ok,2,1,NLH €1/2 [RUNNING]; NLH €1/2 [RUNNING]; PLO/NLH [WAITING],,,,
 2026-12-12 02:50,Sat,2,ok,2,1,NLH €1/2 [RUNNING]; NLH €1/2 [RUNNING]; PLO/NLH [WAITING],,,,
+2026-12-12 03:00,Sat,3,ok,2,1,NLH €1/2 [RUNNING]; NLH €1/2 [RUNNING]; PLO/NLH [WAITING],1,11,"[{""name"":""PKO Warm Up"",""game"":""NLH"",""status"":""BREAK"",""left"":11,""entries"":154,""buyin"":90,""prizepool"":12320,""currency"":""EUR"",""avg_stack"":280000,""start_stack"":20000,""late_reg_open"":false,""start"":""11.12. 19:00""}]",
