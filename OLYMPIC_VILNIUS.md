@@ -2,7 +2,7 @@
 
 Reads [OlyBet's live cash games page](https://olybetpoker.com/lt/en/cash-games/) every 30 minutes (their site has bot protection, so the tracker checks gently and simply records it when a check is refused). All times are **Czech time** (Vilnius is one hour ahead). Back to [King's](README.md).
 
-**Last check:** 2026-12-12 07:30 — ⚠️ error: blocked by the site's bot protection — details in `debug/olympic-vilnius_page.json`  
+**Last check:** 2026-12-12 08:00 — ⚠️ error: couldn't confirm the page shows the right club — details in `debug/olympic-vilnius_page.json`  
 **Last 24 h:** 0 of 49 checks OK, longest gap 0 h 30 min · **Collecting since:** 2026-10-10 (326 good checks)
 
 **Club:** Olympic Casino Vilnius, Lietuva
@@ -13,7 +13,7 @@ No tables were running.
 
 **Waiting lists:** 0 players · **All games listed:** Dealer's Choice €1/2 (waiting to start): 1 table, 0/8 players, 0 waiting NLH €1/2 (waiting to start): 1 table, 0/9 players, 0 waiting
 
-**Tournaments on their site at 2026-12-12 03:00:** live 12:00 Olympic Casino Vilnius, Lietuva 25 NLH Main Event Day 2 30,000 €1,100 12:00 Olympic Casino Vilnius, Lietuva 30 NLH Satellite for Queens, 4 x €150 Tickets GTD 10,000 €10 15:00 Olympic Casino Vilnius, Lietuva 31 NLH OlyBet Special Day 1 30,000 €555 17:00 Olympic Casino Vilnius, Lietuva 32 NLH Queens 20,000 €150 20:00 Olympic Casino Vilnius, Lietuva 33 PLO4/PLO5 Progressive Bounty 25,000 €250
+**Tournaments on their site at 2026-12-12 08:00:** live 12:00 Olympic Casino Vilnius, Lietuva 25 NLH Main Event Day 2 30,000 €1,100 12:00 Olympic Casino Vilnius, Lietuva 30 NLH Satellite for Queens, 4 x €150 Tickets GTD 10,000 €10 15:00 Olympic Casino Vilnius, Lietuva 31 NLH OlyBet Special Day 1 30,000 €555 17:00 Olympic Casino Vilnius, Lietuva 32 NLH Queens 20,000 €150 20:00 Olympic Casino Vilnius, Lietuva 33 PLO4/PLO5 Progressive Bounty 25,000 €250
 
 ## Festivals and schedule
 
