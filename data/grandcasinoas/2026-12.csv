@@ -1695,3 +1695,4 @@
 2026-12-12 18:30,Sat,18,ok,0,1,PLO/NLH [WAITING],1,135,"[{""name"":""PLNH Cup"",""game"":""NLH"",""status"":""RUNNING"",""left"":135,""entries"":166,""buyin"":120,""prizepool"":20000,""currency"":""EUR"",""level"":7,""blinds"":""600/1200/1200"",""avg_stack"":61481,""start_stack"":50000,""late_reg_open"":true,""start"":""12.12. 16:00""}]",
 2026-12-12 18:40,Sat,18,ok,0,1,PLO/NLH [WAITING],,,,
 2026-12-12 18:50,Sat,18,ok,0,1,PLO/NLH [WAITING],,,,
+2026-12-12 19:00,Sat,19,ok,1,1,NLH €1/2 [RUNNING]; PLO/NLH [WAITING],1,122,"[{""name"":""PLNH Cup"",""game"":""NLH"",""status"":""RUNNING"",""left"":122,""entries"":174,""buyin"":120,""prizepool"":20000,""currency"":""EUR"",""level"":8,""blinds"":""800/1600/1600"",""avg_stack"":71311,""start_stack"":50000,""late_reg_open"":true,""start"":""12.12. 16:00""}]",
