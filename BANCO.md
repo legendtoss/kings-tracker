@@ -2,15 +2,15 @@
 
 Checks [its website](https://bancocasino.sk/ba/en) together with King's, about every 10 minutes. All times are **Czech time** (same as Poland and Slovakia). Back to [King's](README.md).
 
-**Last check:** 2026-12-12 19:20 — ✅ OK  
-**Checks so far:** 8610 successful out of 9185 (since 2026-10-10)
+**Last check:** 2026-12-12 19:30 — ✅ OK  
+**Checks so far:** 8611 successful out of 9186 (since 2026-10-10)
 
-## Tables running at 2026-12-12 19:20
+## Tables running at 2026-12-12 19:30
 
 No tables were running.
 
-*The whole list (Banco also shows its Košice casino; the numbers above are Bratislava only):* no games listed  
-**Tournaments running:** Saturday Monsterstack: 61/65 players, level 3, blinds 200/400, buy-in €100, €20000 GTD
+*The whole list (Banco also shows its Košice casino; the numbers above are Bratislava only):* Košice: NLH €1/2 5 players (buy-in €50)  
+**Tournaments running:** Saturday Monsterstack: 63/68 players, level 4, blinds 300/600, buy-in €100, €20000 GTD
 
 **Note:** Since 13 Oct the tracker reads Banco's cash list and its live tournaments straight from where its page gets them; before that, its page's scripts didn't run in the tracker's browser, so those checks show as errors.
 
@@ -118,7 +118,7 @@ Seated players at each game's tables. 0 = that game wasn't running.
 | 16:00 | 🟥 15% | 🟥 0% | 🟨 46% | 🟥 0% | 🟥 0% | 🟥 18% | 221 |
 | 17:00 | 🟥 23% | 🟥 0% | 🟨 53% | 🟥 0% | 🟥 0% | 🟥 20% | 217 |
 | 18:00 | 🟨 29% | 🟥 0% | 🟨 51% | 🟥 0% | 🟥 0% | 🟥 20% | 221 |
-| 19:00 | 🟨 30% | 🟥 0% | 🟨 53% | 🟥 0% | 🟥 0% | 🟥 19% | 217 |
+| 19:00 | 🟨 30% | 🟥 0% | 🟨 53% | 🟥 0% | 🟥 0% | 🟥 19% | 218 |
 | 20:00 | 🟨 38% | 🟥 0% | 🟨 51% | 🟥 0% | 🟥 3% | 🟥 19% | 213 |
 | 21:00 | 🟨 50% | 🟥 3% | 🟨 55% | 🟥 0% | 🟥 3% | 🟥 19% | 216 |
 | 22:00 | 🟨 56% | 🟥 3% | 🟨 50% | 🟥 0% | 🟥 3% | 🟥 16% | 212 |
@@ -130,9 +130,9 @@ Average seated players per check on each kind of day, in total and for NLH and O
 
 | Days | Dates | Checks | Players | NLH | Omaha | vs normal, same hour |
 |:--|:--|--:|--:|--:|--:|--:|
-| Normal days | 13 Oct – 12 Dec (37 days) | 5202 | 4.8 | 2.4 | 1.9 | -0.0 |
+| Normal days | 13 Oct – 12 Dec (37 days) | 5203 | 4.8 | 2.4 | 1.9 | -0.0 |
 | 🎪 PPC festival | 4–16 Nov (13 days) | 1846 | 16.1 | 12.0 | 4.0 | +11.3 |
-| 🎪 Masters festival | 1–7 Dec (7 days) | 990 | 16.9 | 9.7 | 7.2 | +12.0 |
+| 🎪 Masters festival | 1–7 Dec (7 days) | 990 | 16.9 | 9.7 | 7.2 | +12.1 |
 | 📅 Public holidays | 23 Oct – 8 Dec (4 days) | 572 | 4.2 | 2.1 | 1.9 | -0.6 |
 
 ## All games seen
