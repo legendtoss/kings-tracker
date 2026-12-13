@@ -2,20 +2,19 @@
 
 Reads [Card Casino's live cash-game list](https://www.cardcasino.sk/en/cashgames/) together with King's, about every 10 minutes. All times are **Czech time** (same as Poland and Slovakia). Back to [King's](README.md).
 
-**Last check:** 2026-12-13 02:20 — ✅ OK (page, via browser)  
-**Last 24 h:** 145 of 145 checks OK, longest gap 0 h 10 min · **Collecting since:** 2026-10-10 (8006 good checks)
+**Last check:** 2026-12-13 02:30 — ✅ OK (page, via browser)  
+**Last 24 h:** 145 of 145 checks OK, longest gap 0 h 10 min · **Collecting since:** 2026-10-10 (8007 good checks)
 
-## Tables running at 2026-12-13 02:20
+## Tables running at 2026-12-13 02:30
 
 ```
 NLH  €1/3     8/8 players
-NLH  €1/3     1/8 players
-NLH  €1/3     5/8 players
+NLH  €1/3     6/8 players
+NLH  €2/5     6/8 players
 NLH  €2/5     7/8 players
-NLH  €2/5     7/8 players
-PLO  €2/2     7/8 players
+PLO  €2/2     6/8 players
 ```
-**NLH:** 28 players at 5 tables · **PLO:** 7 players at 1 table
+**NLH:** 27 players at 4 tables · **PLO:** 6 players at 1 table
 
 ## Festivals and schedule
 
@@ -73,7 +72,7 @@ Seated players at each game's tables. 0 = that game wasn't running.
 |:--|--:|--:|--:|--:|--:|--:|--:|--:|
 | 00:00 | 1 | 9 | 1 | 1 | 2 | 6 | 4 | 3 |
 | 01:00 | 1 | 8 | 1 | 2 | 2 | 6 | 3 | 3 |
-| 02:00 | 1 | 9 | 0 | 1 | 1 | 6 | 2 | 3 |
+| 02:00 | 1 | 9 | 0 | 1 | 1 | 6 | 3 | 3 |
 | 03:00 | 1 | 8 | 0 | 1 | 1 | 6 | 0 | 2 |
 | 04:00 | 1 | 6 | 0 | 1 | 0 | 4 | 0 | 2 |
 | 05:00 | 1 | 5 | 0 | 0 | 0 | 2 | 0 | 1 |
@@ -104,7 +103,7 @@ Seated players at each game's tables. 0 = that game wasn't running.
 |:--|--:|--:|--:|--:|--:|--:|--:|--:|--:|
 | 00:00 | 🟨 59% | 🟨 25% | 🟥 12% | 🟥 19% | 🟥 19% | 🟥 2% | 🟥 5% | 🟥 2% | 238 |
 | 01:00 | 🟨 49% | 🟥 23% | 🟥 10% | 🟥 21% | 🟥 17% | 🟥 2% | 🟥 5% | 🟥 2% | 243 |
-| 02:00 | 🟨 41% | 🟥 21% | 🟥 10% | 🟥 18% | 🟥 17% | 🟥 2% | 🟥 5% | 🟥 2% | 252 |
+| 02:00 | 🟨 41% | 🟥 21% | 🟥 10% | 🟥 18% | 🟥 17% | 🟥 2% | 🟥 5% | 🟥 2% | 253 |
 | 03:00 | 🟨 37% | 🟥 20% | 🟥 10% | 🟥 12% | 🟥 15% | 🟥 2% | 🟥 4% | 🟥 2% | 241 |
 | 04:00 | 🟨 28% | 🟥 15% | 🟥 8% | 🟥 9% | 🟥 13% | 🟥 2% | 🟥 4% | 🟥 2% | 233 |
 | 05:00 | 🟥 18% | 🟥 11% | 🟥 4% | 🟥 5% | 🟥 9% | 🟥 2% | 🟥 2% | 🟥 2% | 246 |
@@ -133,22 +132,22 @@ Average seated players per check on each kind of day, in total and for NLH and O
 
 | Days | Dates | Checks | Players | NLH | Omaha | vs normal, same hour |
 |:--|:--|--:|--:|--:|--:|--:|
-| Normal days | 12 Oct – 13 Dec (48 days) | 5867 | 5.9 | 4.5 | 1.2 | +0.0 |
+| Normal days | 12 Oct – 13 Dec (48 days) | 5868 | 5.9 | 4.5 | 1.2 | +0.0 |
 | 💵 Cash game days: NLH/PLO/PLO5 from €10/20 | 10–11 Oct (2 days) | 240 | 11.9 | 6.2 | 5.7 | +6.5 |
 | 🎪 Main Event week | 20–25 Oct (6 days) | 771 | 8.5 | 7.0 | 1.4 | +2.5 |
 | 💵 Cash game days: NLH/PLO €5/5 | 26 Nov – 1 Dec (6 days) | 750 | 7.5 | 5.8 | 1.4 | +1.6 |
-| 📅 Public holidays | 26 Oct – 8 Dec (3 days) | 378 | 5.1 | 3.9 | 1.2 | -0.7 |
+| 📅 Public holidays | 26 Oct – 8 Dec (3 days) | 378 | 5.1 | 3.9 | 1.2 | -0.8 |
 
 ## All games seen
 
 | Game | Running in | Most often | Last seen |
 |:--|--:|:--|:--|
 | NLH €1/2 | 21% of checks | Fri around 20:00 | 2026-12-08 18:40 |
-| NLH €1/3 | 17% of checks | Sun around 02:00 | 2026-12-13 02:20 |
-| NLH €2/5 | 5% of checks | Thu around 23:00 | 2026-12-13 02:20 |
+| NLH €1/3 | 17% of checks | Sun around 02:00 | 2026-12-13 02:30 |
+| NLH €2/5 | 5% of checks | Thu around 23:00 | 2026-12-13 02:30 |
 | NLH €5/5 | 3% of checks | Thu around 21:00 | 2026-12-01 06:30 |
 | NLH €5/10 | 0% of checks | Fri around 05:00 | 2026-12-11 06:10 |
-| PLO €2/2 | 7% of checks | Sun around 01:00 | 2026-12-13 02:20 |
+| PLO €2/2 | 7% of checks | Sun around 01:00 | 2026-12-13 02:30 |
 | PLO €5/5 | 8% of checks | Mon around 21:00 | 2026-12-12 04:30 |
 | PLO €5/10 | 1% of checks | Tue around 02:00 | 2026-12-01 04:00 |
 | PLO €10/10 | 3% of checks | Sat around 03:00 | 2026-11-30 22:40 |
