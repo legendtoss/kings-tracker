@@ -2,8 +2,8 @@
 
 Checks [its website](https://bancocasino.sk/ba/en) together with King's, about every 10 minutes. All times are **Czech time** (same as Poland and Slovakia). Back to [King's](README.md).
 
-**Last check:** 2026-12-13 01:50 — ⚠️ error: URLError: urlopen error Errno 104 Connection reset by peer  
-**Checks so far:** 8647 successful out of 9224 (since 2026-10-10)
+**Last check:** 2026-12-13 02:00 — ⚠️ error: URLError: urlopen error Errno 104 Connection reset by peer  
+**Checks so far:** 8647 successful out of 9225 (since 2026-10-10)
 
 ## Tables running at 2026-12-13 01:40
 
