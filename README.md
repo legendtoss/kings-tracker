@@ -2,26 +2,27 @@
 
 Checks King's live cash games and tournaments about every 10 minutes and updates this page by itself. All times are **Czech time** (same as Poland). Also tracking: [King's Prague](KINGS_PRAGUE.md) · [Card Casino Šamorín](CARD_CASINO.md) · [Grand Casino Aš](GRAND_CASINO_AS.md) · [Banco Casino Bratislava](BANCO.md) · [Olympic Park Tallinn](OLYMPIC_TALLINN.md) · [Olympic Voodoo Riga](OLYMPIC_RIGA.md) · [Olympic Casino Vilnius](OLYMPIC_VILNIUS.md).
 
-**Right now:** King's: 6 tables, 42 players · [King's Prague](KINGS_PRAGUE.md) 🎪 EPT Prague: 8 tables, 57 players · [Card Casino Šamorín](CARD_CASINO.md): 5 tables, 34 players · [Grand Casino Aš](GRAND_CASINO_AS.md): 4 tables running, 1 waiting · [Olympic Park Tallinn](OLYMPIC_TALLINN.md): blocked at 02:30 · [Olympic Voodoo Riga](OLYMPIC_RIGA.md): blocked at 02:30 · [Olympic Vilnius](OLYMPIC_VILNIUS.md) 🎪 Kings of Vilnius: blocked at 02:30 · [Banco](BANCO.md): 2 tables, 16 players
+**Right now:** King's: 7 tables, 51 players · [King's Prague](KINGS_PRAGUE.md) 🎪 EPT Prague: 7 tables, 50 players · [Card Casino Šamorín](CARD_CASINO.md): 5 tables, 33 players · [Grand Casino Aš](GRAND_CASINO_AS.md): 4 tables running, 1 waiting · [Olympic Park Tallinn](OLYMPIC_TALLINN.md): couldn't be read at 03:00 · [Olympic Voodoo Riga](OLYMPIC_RIGA.md): couldn't be read at 03:00 · [Olympic Vilnius](OLYMPIC_VILNIUS.md) 🎪 Kings of Vilnius: couldn't be read at 03:00 · [Banco](BANCO.md): 2 tables, 16 players
 
-**🎯 Omaha right now:** King's Rozvadov: PLO €2/2 (7 players) · [King's Prague](KINGS_PRAGUE.md): PLO5 €5/5, PLO6 €5/5, PLO5 €25/25 ×3 (35 players) · [Card Casino Šamorín](CARD_CASINO.md): PLO €2/2 (6 players)
+**🎯 Omaha right now:** King's Rozvadov: PLO €2/2 (7 players) · [King's Prague](KINGS_PRAGUE.md): PLO5 €5/5, PLO6 €5/5, PLO5 €25/25 ×3 (34 players) · [Card Casino Šamorín](CARD_CASINO.md): PLO €2/2 (7 players)
 
-**Last check:** 2026-12-13 02:50 — ✅ OK (data feed)  
-**Last 24 h:** 145 of 145 checks OK, longest gap 0 h 10 min · **Collecting since:** 2026-10-06 (9208 good checks)
+**Last check:** 2026-12-13 03:00 — ✅ OK (data feed)  
+**Last 24 h:** 145 of 145 checks OK, longest gap 0 h 10 min · **Collecting since:** 2026-10-06 (9209 good checks)
 
-## Tables running at 2026-12-13 02:50
+## Tables running at 2026-12-13 03:00
 
 ```
 NLH  €1/2     8/8 players
 NLH  €1/2     8/8 players
-NLH  €1/2     7/8 players
-NLH  €1/2     7/9 players
+NLH  €1/2     6/8 players
+NLH  €1/2     9/9 players
+NLH  €1/2     8/8 players
 NLH  €5/10    5/8 players
 PLO  €2/2     7/8 players
 ```
-**NLH:** 35 players at 5 tables · **PLO:** 7 players at 1 table
+**NLH:** 44 players at 6 tables · **PLO:** 7 players at 1 table
 
-**Tournaments in play:** ZTO Main Event - Day 1F (NLH, €185, 29 of 189 left, level 16, blinds 10000/20000/20000) · Saturday Night BANANA Cup (NLH, €135, 8 of 107 left, level 19, blinds 10000/15000/15000)
+**Tournaments in play:** ZTO Main Event - Day 1F (NLH, €185, 29 of 189 left, level 16, blinds 10000/20000/20000) · Saturday Night BANANA Cup (NLH, €135, 7 of 107 left, level 20, blinds 10000/20000/20000)
 
 ## Festivals and schedule
 
@@ -78,7 +79,7 @@ Seated players at each game's tables. 0 = that game wasn't running.
 | 00:00 | 43 | 10 | 12 | 20 | 34 | 74 | 82 | 41 |
 | 01:00 | 35 | 10 | 9 | 17 | 31 | 70 | 76 | 37 |
 | 02:00 | 27 | 7 | 8 | 14 | 27 | 53 | 60 | 30 |
-| 03:00 | 22 | 4 | 7 | 11 | 23 | 39 | 52 | 23 |
+| 03:00 | 22 | 4 | 7 | 11 | 23 | 39 | 51 | 23 |
 | 04:00 | 14 | 4 | 5 | 7 | 17 | 29 | 35 | 16 |
 | 05:00 | 10 | 3 | 5 | 5 | 11 | 21 | 26 | 12 |
 | 06:00 | 8 | 2 | 4 | 3 | 8 | 15 | 18 | 9 |
@@ -136,7 +137,7 @@ Seated players at each game's tables. 0 = that game wasn't running.
 | 00:00 | 7 | 2 | 4 | 5 | 8 | 11 | 13 | 8 |
 | 01:00 | 7 | 2 | 3 | 4 | 7 | 9 | 12 | 7 |
 | 02:00 | 5 | 1 | 3 | 4 | 6 | 8 | 7 | 5 |
-| 03:00 | 4 | 0 | 1 | 3 | 3 | 6 | 6 | 4 |
+| 03:00 | 4 | 0 | 1 | 3 | 3 | 6 | 6 | 3 |
 | 04:00 | 3 | 1 | 0 | 2 | 2 | 3 | 6 | 3 |
 | 05:00 | 2 | 2 | 0 | 1 | 1 | 3 | 3 | 2 |
 | 06:00 | 1 | 1 | 0 | 1 | 1 | 2 | 2 | 1 |
@@ -167,7 +168,7 @@ Seated players at each game's tables. 0 = that game wasn't running.
 | 00:00 | 🟩 99% | 🟨 48% | 🟥 10% | 🟨 74% | 🟨 70% | 🟥 2% | 🟥 14% | 🟥 1% | 301 |
 | 01:00 | 🟩 98% | 🟨 47% | 🟥 9% | 🟨 66% | 🟨 64% | 🟥 2% | 🟥 14% | 🟥 0% | 303 |
 | 02:00 | 🟩 96% | 🟨 40% | 🟥 10% | 🟨 61% | 🟨 56% | 🟥 1% | 🟥 10% | 🟥 0% | 308 |
-| 03:00 | 🟩 93% | 🟨 29% | 🟥 5% | 🟨 50% | 🟨 43% | 🟥 0% | 🟥 9% | 🟥 0% | 290 |
+| 03:00 | 🟩 93% | 🟨 29% | 🟥 5% | 🟨 50% | 🟨 43% | 🟥 0% | 🟥 9% | 🟥 0% | 291 |
 | 04:00 | 🟩 85% | 🟥 18% | 🟥 6% | 🟨 41% | 🟨 33% | 🟥 0% | 🟥 8% | 🟥 0% | 296 |
 | 05:00 | 🟩 81% | 🟥 16% | 🟥 5% | 🟨 33% | 🟨 26% | 🟥 0% | 🟥 7% | 🟥 1% | 291 |
 | 06:00 | 🟨 70% | 🟥 15% | 🟥 2% | 🟨 30% | 🟥 18% | 🟥 0% | 🟥 7% | 🟥 0% | 286 |
@@ -195,9 +196,9 @@ Average seated players per check on each kind of day, in total and for NLH and O
 
 | Days | Dates | Checks | Players | NLH | Omaha | vs normal, same hour |
 |:--|:--|--:|--:|--:|--:|--:|
-| Normal days | 6 Oct – 13 Dec (53 days) | 6955 | 31.3 | 22.6 | 8.7 | +0.0 |
+| Normal days | 6 Oct – 13 Dec (53 days) | 6956 | 31.3 | 22.6 | 8.7 | +0.0 |
 | ↳ with an Omaha tournament on the schedule | 10–23 Oct (3 days) | 428 | 50.5 | 36.7 | 13.8 | +19.8 |
-| ↳ without one | 7 Oct – 13 Dec (49 days) | 6470 | 30.1 | 21.7 | 8.3 | -1.3 |
+| ↳ without one | 7 Oct – 13 Dec (49 days) | 6471 | 30.1 | 21.7 | 8.3 | -1.3 |
 | 🎪 WSOP Super Circuit | 28 Oct – 11 Nov (15 days) | 2150 | 30.4 | 17.6 | 12.7 | -0.3 |
 | 📅 Public holidays | 17 Nov (1 day) | 103 | 13.2 | 13.0 | 0.2 | -24.3 |
 
@@ -208,7 +209,7 @@ Cash players grouped by how many players were still in tournaments at the time. 
 | Tournament players in action | Checks | Avg cash players | vs usual for that hour |
 |:--|--:|--:|--:|
 | none | 4611 | 19 | -2 |
-| 1–49 | 1753 | 23 | -20 |
+| 1–49 | 1754 | 23 | -20 |
 | 50–149 | 1378 | 43 | +2 |
 | 150 or more | 1310 | 71 | +32 |
 
@@ -219,7 +220,7 @@ NLH and PLO cash players depending on which tournament games were running. The g
 | Tournaments in play | Checks | NLH cash players | vs usual | PLO cash players | vs usual |
 |:--|--:|--:|--:|--:|--:|
 | none | 4611 | 12 | -2 | 7 | +0 |
-| only NLH tournaments | 3997 | 29 | +0 | 11 | -1 |
+| only NLH tournaments | 3998 | 29 | +0 | 11 | -1 |
 | a PLO tournament | 337 | 52 | +23 | 17 | +5 |
 | other tournament games | 107 | 43 | +24 | 19 | +11 |
 
@@ -227,12 +228,12 @@ NLH and PLO cash players depending on which tournament games were running. The g
 
 | Game | Running in | Most often | Last seen |
 |:--|--:|:--|:--|
-| NLH €1/2 | 79% of checks | Sun around 02:00 | 2026-12-13 02:50 |
+| NLH €1/2 | 79% of checks | Sun around 02:00 | 2026-12-13 03:00 |
 | NLH €2/4 | 31% of checks | Sat around 18:00 | 2026-12-12 20:20 |
-| NLH €5/10 | 7% of checks | Sat around 23:00 | 2026-12-13 02:50 |
+| NLH €5/10 | 7% of checks | Sat around 23:00 | 2026-12-13 03:00 |
 | NLH €10/25 | 2% of checks | Thu around 01:00 | 2026-11-08 08:30 |
 | NLH €25/50 | 0% of checks | Fri around 05:00 | 2026-11-07 07:50 |
-| PLO €2/2 | 45% of checks | Sun around 02:00 | 2026-12-13 02:50 |
+| PLO €2/2 | 45% of checks | Sun around 02:00 | 2026-12-13 03:00 |
 | PLO5 €5/5 | 44% of checks | Fri around 20:00 | 2026-12-12 23:40 |
 | PLO6 €5/5 | 0% of checks | Thu around 04:00 | 2026-11-26 04:00 |
 | PLO5 €5/10 | 1% of checks | Sat around 16:00 | 2026-11-09 06:20 |
@@ -251,8 +252,8 @@ The most recent ones. The game is read from the tournament's name.
 
 | Tournament | Game | Buy-in | Entries | Seen |
 |:--|:--|--:|--:|:--|
-| ZTO Main Event - Day 1F | NLH | €185 | 189 | 2026-12-12 18:00 → 12-13 02:50 |
-| Saturday Night BANANA Cup | NLH | €135 | 107 | 2026-12-12 21:00 → 12-13 02:50 |
+| ZTO Main Event - Day 1F | NLH | €185 | 189 | 2026-12-12 18:00 → 12-13 03:00 |
+| Saturday Night BANANA Cup | NLH | €135 | 107 | 2026-12-12 21:00 → 12-13 03:00 |
 | ZTO Special 1-DAY Pot Limit Omaha Master | PLO | €300 | 68 | 2026-12-12 14:00 → 12-13 01:20 |
 | ZTO Main Event - Day 1E | NLH | €185 | 306 | 2026-12-12 11:00 → 12-13 00:50 |
 | Flip n Go Satellite (8 handed) to ZTO ME - Day 1F | NLH | €30 | 32 | 2026-12-12 16:00 → 12-12 18:00 |
@@ -271,14 +272,14 @@ The most recent ones. The game is read from the tournament's name.
 
 | Room | Last check | OK in the last 24 h | Most common problem |
 |:--|:--|--:|:--|
-| King's Rozvadov | ✅ 12-13 02:50 | 145 of 145 | · |
-| [King's Prague](KINGS_PRAGUE.md) | ✅ 12-13 02:50 | 145 of 145 | · |
-| [Grand Casino Aš](GRAND_CASINO_AS.md) | ✅ 12-13 02:50 | 145 of 145 | · |
-| [Card Casino Šamorín](CARD_CASINO.md) | ✅ 12-13 02:50 | 145 of 145 | · |
-| [Banco Casino Bratislava](BANCO.md) | ✅ 12-13 02:50 | 138 of 145 | URLError: urlopen error Errno 104 Connection reset by peer |
-| [Olympic Park Tallinn](OLYMPIC_TALLINN.md) | ⚠️ 12-13 02:30 | 0 of 48 | blocked by the site's bot protection |
-| [Olympic Voodoo Riga](OLYMPIC_RIGA.md) | ⚠️ 12-13 02:30 | 0 of 48 | blocked by the site's bot protection |
-| [Olympic Casino Vilnius](OLYMPIC_VILNIUS.md) | ⚠️ 12-13 02:30 | 0 of 48 | blocked by the site's bot protection |
+| King's Rozvadov | ✅ 12-13 03:00 | 145 of 145 | · |
+| [King's Prague](KINGS_PRAGUE.md) | ✅ 12-13 03:00 | 145 of 145 | · |
+| [Grand Casino Aš](GRAND_CASINO_AS.md) | ✅ 12-13 03:00 | 145 of 145 | · |
+| [Card Casino Šamorín](CARD_CASINO.md) | ✅ 12-13 03:00 | 145 of 145 | · |
+| [Banco Casino Bratislava](BANCO.md) | ✅ 12-13 03:00 | 138 of 145 | URLError: urlopen error Errno 104 Connection reset by peer |
+| [Olympic Park Tallinn](OLYMPIC_TALLINN.md) | ⚠️ 12-13 03:00 | 0 of 49 | blocked by the site's bot protection |
+| [Olympic Voodoo Riga](OLYMPIC_RIGA.md) | ⚠️ 12-13 03:00 | 0 of 49 | blocked by the site's bot protection |
+| [Olympic Casino Vilnius](OLYMPIC_VILNIUS.md) | ⚠️ 12-13 03:00 | 0 of 49 | blocked by the site's bot protection |
 
 ---
 Raw data: the `data` folder, one CSV file per month. To open one in Excel, use Data → From Text/CSV (double-clicking puts everything in one column in Polish Excel). The tracker is `tracker.py`; its schedule is in `.github/workflows/track.yml`.  
