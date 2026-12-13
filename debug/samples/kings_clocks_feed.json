@@ -1,6 +1,6 @@
 {
- "saved_on": "2026-12-13",
- "records": 8,
+ "saved_on": "2026-12-14",
+ "records": 6,
  "fields": [
   "activePause",
   "activePlayers",
@@ -49,289 +49,169 @@
  ],
  "sample": [
   {
-   "referenceTime": "2026-12-13T00:00:24.923",
-   "name": "$ZTO$ Main Event - Day 1E",
-   "fullName": "$ZTO$ Main Event - Day 1E",
+   "referenceTime": "2026-12-14T00:00:15.040",
+   "name": "$ZTO$ Main Event - Day 2",
+   "fullName": "$ZTO$ Main Event - Day 2",
    "tournamentName": "$ZTO$ Main Event",
-   "notes": "15% ITM MC 370€ • played till 10%",
-   "color": "#e65100",
-   "background": "chips_with_cards_2.jpg",
-   "status": "RUNNING",
-   "isPaused": false,
+   "notes": "All players ITM",
+   "color": "#4a148c",
+   "background": "kings_cards_with_chips.jpg",
+   "status": "PAUSED",
+   "isPaused": true,
    "currency": "EUR",
    "effectivePrizePool": 300000,
    "guaranteeInEffect": true,
    "overlay": null,
-   "reEntryMaxCount": null,
+   "reEntryMaxCount": 0,
    "startingStack": 75000,
    "openRegistration": false,
-   "lateRegistrationUntilLevel": 10,
-   "expectedLastLevel": 17,
-   "start": "2026-12-12T11:00:03",
-   "pausedSeconds": 3284,
-   "pausedMillis": 3284051,
-   "flightGameTimeDelta": -3284051,
-   "stickerText": "♠♥♦♣ 10x KINGS MILLION EUROPEAN POKER PACKAGES (3500€) included in prizepool ♠♥♦♣\n\n15% (46 players ITM) (min. cash 370€) ♠♥♦♣\n\nDay 1 is played down to the last 10%(31 players) of the field ♠♥♦♣\n\nThe tournament is played as a multi-stack format – if you play multiple flights, only your biggest stack advances to DAY 2 ♠♥♦♣\n\nChipleader of the flight will receive a bonus King's Million European Poker Championship Super Main Event ticket (1.150€) ♦♣♠♥",
-   "totalEntries": 306,
-   "activePlayers": 42,
-   "totalChipCount": 22950000,
-   "averageStack": 546429,
-   "nextBreakStart": "2026-12-13T00:49:47.644",
-   "nextBreakSeconds": null,
-   "entryValue": 185,
-   "serviceFee": 0,
-   "bountyValue": null,
-   "payoutPositions": null,
-   "currentLevel": {
-    "start": "2026-12-12T23:29:47.644",
-    "gameEnd": "2026-12-13T00:09:47.644",
-    "levelEnd": "2026-12-13T00:09:47.644",
-    "number": 16,
-    "gameSeconds": 2400,
-    "breakSeconds": 0,
-    "limits": null,
-    "sb": 10000,
-    "bb": 20000,
-    "ante": 20000
-   },
-   "nextLevels": [
-    {
-     "number": 17,
-     "gameSeconds": 2400,
-     "breakSeconds": 0,
-     "limits": null,
-     "sb": 10000,
-     "bb": 25000,
-     "ante": 25000
-    }
-   ],
-   "softPauseEnd": null,
-   "activePause": null,
-   "plannedEnd": null,
-   "winningStructureType": "STANDARD",
-   "levelCount": 17,
-   "reEntryCountLimit": null,
-   "subName": "15% ITM MC 370€ • played till 10%",
-   "availableTickets": {
-    "buyIn": 185,
-    "serviceFee": 0,
-    "addon": null,
-    "rebuy": null,
-    "addOnLimit": null,
-    "reBuyLimit": null
-   },
-   "tournament_id": 13996
-  },
-  {
-   "referenceTime": "2026-12-13T00:00:25.001",
-   "name": "$ZTO$ Special 1-DAY Pot Limit Omaha Master",
-   "fullName": "$ZTO$ Special 1-DAY Pot Limit Omaha Master",
-   "tournamentName": "$ZTO$ Special 1-DAY Pot Limit Omaha Master",
-   "notes": null,
-   "color": "#004d40",
-   "background": "kings_cards_star.jpg",
-   "status": "PAUSED",
-   "isPaused": true,
-   "currency": "EUR",
-   "effectivePrizePool": 20000,
-   "guaranteeInEffect": true,
-   "overlay": null,
-   "reEntryMaxCount": null,
-   "startingStack": 50000,
-   "openRegistration": false,
-   "lateRegistrationUntilLevel": 12,
-   "expectedLastLevel": null,
-   "start": "2026-12-12T14:00:24",
-   "pausedSeconds": 278,
-   "pausedMillis": 278165,
-   "flightGameTimeDelta": -199827,
-   "stickerText": null,
-   "totalEntries": 68,
-   "activePlayers": 8,
-   "totalChipCount": 3400000,
-   "averageStack": 425000,
+   "lateRegistrationUntilLevel": null,
+   "expectedLastLevel": 27,
+   "start": "2026-12-13T17:01:43",
+   "pausedSeconds": 163,
+   "pausedMillis": 163928,
+   "flightGameTimeDelta": 0,
+   "stickerText": "♠♥♦♣ 10x KINGS MILLION EUROPEAN POKER PACKAGES (3500€) included in prizepool ♠♥♦♣ All players in the Day 2 have already recieved 370 € to their casino wallet ♠♥♦♣ We are playing down to 24 players or untill the end of level 27 ♠♥♦♣",
+   "totalEntries": 1334,
+   "activePlayers": 24,
+   "totalChipCount": 100050000,
+   "averageStack": 4168750,
    "nextBreakStart": null,
    "nextBreakSeconds": null,
-   "entryValue": 300,
+   "entryValue": 185,
    "serviceFee": 0,
    "bountyValue": null,
    "payoutPositions": [
     {
      "from": 1,
      "to": 1,
-     "amount": 5045,
-     "label": null
+     "amount": 32000,
+     "label": "3500€ package"
     },
     {
      "from": 2,
      "to": 2,
-     "amount": 3176,
-     "label": null
+     "amount": 19900,
+     "label": "3500€ package"
     },
     {
      "from": 3,
      "to": 3,
-     "amount": 2148,
-     "label": null
+     "amount": 14400,
+     "label": "3500€ package"
     },
     {
      "from": 4,
      "to": 4,
-     "amount": 1523,
-     "label": null
+     "amount": 10600,
+     "label": "3500€ package"
     },
     {
      "from": 5,
      "to": 5,
-     "amount": 1135,
-     "label": null
+     "amount": 8100,
+     "label": "3500€ package"
     },
     {
      "from": 6,
      "to": 6,
-     "amount": 891,
-     "label": null
+     "amount": 6050,
+     "label": "3500€ package"
     },
     {
      "from": 7,
      "to": 7,
-     "amount": 740,
-     "label": null
+     "amount": 4550,
+     "label": "3500€ package"
     },
     {
      "from": 8,
      "to": 8,
-     "amount": 651,
+     "amount": 3375,
+     "label": "3500€ package"
+    },
+    {
+     "from": 9,
+     "to": 9,
+     "amount": 2500,
+     "label": "3500€ package"
+    },
+    {
+     "from": 10,
+     "to": 10,
+     "amount": 1835,
+     "label": "3500€ package"
+    },
+    {
+     "from": 11,
+     "to": 11,
+     "amount": 1835,
+     "label": null
+    },
+    {
+     "from": 12,
+     "to": 15,
+     "amount": 1335,
+     "label": null
+    },
+    {
+     "from": 16,
+     "to": 20,
+     "amount": 955,
+     "label": null
+    },
+    {
+     "from": 21,
+     "to": 24,
+     "amount": 660,
      "label": null
     }
    ],
    "currentLevel": {
-    "start": "2026-12-12T23:50:03.154",
-    "gameEnd": "2026-12-13T00:10:03.154",
-    "levelEnd": "2026-12-13T00:10:03.154",
-    "number": 20,
-    "gameSeconds": 1200,
-    "breakSeconds": 0,
-    "limits": "",
-    "sb": 10000,
-    "bb": 20000,
-    "ante": 20000
+    "start": "2026-12-13T23:59:27.461",
+    "gameEnd": "2026-12-14T00:44:27.461",
+    "levelEnd": "2026-12-14T00:59:27.461",
+    "number": 24,
+    "gameSeconds": 2700,
+    "breakSeconds": 900,
+    "limits": null,
+    "sb": 60000,
+    "bb": 120000,
+    "ante": 120000
    },
    "nextLevels": [
     {
-     "number": 21,
-     "gameSeconds": 1200,
+     "number": 25,
+     "gameSeconds": 2700,
      "breakSeconds": 0,
-     "limits": "",
-     "sb": 10000,
-     "bb": 25000,
-     "ante": 25000
+     "limits": null,
+     "sb": 100000,
+     "bb": 150000,
+     "ante": 150000
     },
     {
-     "number": 22,
-     "gameSeconds": 1200,
+     "number": 26,
+     "gameSeconds": 2700,
      "breakSeconds": 0,
-     "limits": "",
-     "sb": 15000,
-     "bb": 30000,
-     "ante": 30000
+     "limits": null,
+     "sb": 100000,
+     "bb": 200000,
+     "ante": 200000
     }
    ],
    "softPauseEnd": null,
    "activePause": {
     "type": "SUSPENSION",
     "flightTimeRunning": false,
-    "sinceTime": "2026-12-12T23:59:06.663",
+    "sinceTime": "2026-12-13T23:57:31.112",
     "untilTime": null,
     "previousPause": null
    },
    "plannedEnd": null,
    "winningStructureType": "STANDARD",
-   "levelCount": null,
-   "reEntryCountLimit": null,
-   "availableTickets": {
-    "buyIn": 300,
-    "serviceFee": 0,
-    "addon": null,
-    "rebuy": null,
-    "addOnLimit": null,
-    "reBuyLimit": null
-   },
-   "tournament_id": 14055
-  },
-  {
-   "referenceTime": "2026-12-13T00:00:25.076",
-   "name": "$ZTO$ Main Event - Day 1F",
-   "fullName": "$ZTO$ Main Event - Day 1F",
-   "tournamentName": "$ZTO$ Main Event",
-   "notes": "15% ITM MC 370€ • played till 10%",
-   "color": "#1a237e",
-   "background": "chips_with_cards.jpg",
-   "status": "RUNNING",
-   "isPaused": false,
-   "currency": "EUR",
-   "effectivePrizePool": 300000,
-   "guaranteeInEffect": true,
-   "overlay": null,
-   "reEntryMaxCount": null,
-   "startingStack": 75000,
-   "openRegistration": false,
-   "lateRegistrationUntilLevel": 10,
-   "expectedLastLevel": 19,
-   "start": "2026-12-12T18:00:52",
-   "pausedSeconds": 0,
-   "pausedMillis": 0,
-   "flightGameTimeDelta": 0,
-   "stickerText": "♠♥♦♣ 10x KINGS MILLION EUROPEAN POKER PACKAGES (3500€) included in prizepool ♠♥♦♣\n\n15% of players ITM (min. cash 370€) ♠♥♦♣\n\nDay 1 is played down to the last 10% of the field ♠♥♦♣\n\nThe tournament is played as a multi-stack format – if you play multiple flights, only your biggest stack advances to DAY 2 ♠♥♦♣\n\nChipleader of the flight will receive a bonus King's Million European Poker Championship Super Main Event ticket (1.150€) ♦♣♠♥",
-   "totalEntries": 189,
-   "activePlayers": 65,
-   "totalChipCount": 14175000,
-   "averageStack": 218077,
-   "nextBreakStart": "2026-12-13T00:55:52.998",
-   "nextBreakSeconds": 900,
-   "entryValue": 185,
-   "serviceFee": 0,
-   "bountyValue": null,
-   "payoutPositions": null,
-   "currentLevel": {
-    "start": "2026-12-12T23:55:52.998",
-    "gameEnd": "2026-12-13T00:25:52.998",
-    "levelEnd": "2026-12-13T00:25:52.998",
-    "number": 11,
-    "gameSeconds": 1800,
-    "breakSeconds": 0,
-    "limits": "",
-    "sb": 3000,
-    "bb": 6000,
-    "ante": 6000
-   },
-   "nextLevels": [
-    {
-     "number": 12,
-     "gameSeconds": 1800,
-     "breakSeconds": 900,
-     "limits": "",
-     "sb": 4000,
-     "bb": 8000,
-     "ante": 8000
-    },
-    {
-     "number": 13,
-     "gameSeconds": 1800,
-     "breakSeconds": 0,
-     "limits": "",
-     "sb": 5000,
-     "bb": 10000,
-     "ante": 10000
-    }
-   ],
-   "softPauseEnd": null,
-   "activePause": null,
-   "plannedEnd": null,
-   "winningStructureType": "STANDARD",
-   "levelCount": 19,
-   "reEntryCountLimit": null,
-   "subName": "15% ITM MC 370€ • played till 10%",
+   "levelCount": 27,
+   "reEntryCountLimit": 0,
+   "subName": "All players ITM",
    "availableTickets": {
     "buyIn": 185,
     "serviceFee": 0,
@@ -340,145 +220,133 @@
     "addOnLimit": null,
     "reBuyLimit": null
    },
-   "tournament_id": 13997
+   "tournament_id": 14000
   },
   {
-   "referenceTime": "2026-12-13T00:00:25.153",
-   "name": "Saturday Night BANANA Cup",
-   "fullName": "Saturday Night BANANA Cup",
-   "tournamentName": "Saturday Night BANANA Cup",
+   "referenceTime": "2026-12-14T00:00:15.138",
+   "name": "$ZTO$ High Roller",
+   "fullName": "$ZTO$ High Roller",
+   "tournamentName": "$ZTO$ High Roller",
    "notes": null,
-   "color": "#880e4f",
+   "color": "#bf360c",
    "background": null,
    "status": "RUNNING",
    "isPaused": false,
    "currency": "EUR",
-   "effectivePrizePool": 15000,
+   "effectivePrizePool": 30000,
    "guaranteeInEffect": true,
    "overlay": null,
-   "reEntryMaxCount": 2,
-   "startingStack": 15000,
+   "reEntryMaxCount": null,
+   "startingStack": 100000,
    "openRegistration": false,
    "lateRegistrationUntilLevel": 8,
    "expectedLastLevel": null,
-   "start": "2026-12-12T21:00:37",
-   "pausedSeconds": 86,
-   "pausedMillis": 86859,
-   "flightGameTimeDelta": -86859,
+   "start": "2026-12-13T18:00:23",
+   "pausedSeconds": 460,
+   "pausedMillis": 460918,
+   "flightGameTimeDelta": -460918,
    "stickerText": null,
-   "totalEntries": 107,
-   "activePlayers": 37,
-   "totalChipCount": 1605000,
-   "averageStack": 43378,
-   "nextBreakStart": "2026-12-13T01:02:04.478",
+   "totalEntries": 77,
+   "activePlayers": 18,
+   "totalChipCount": 7700000,
+   "averageStack": 427778,
+   "nextBreakStart": "2026-12-14T00:08:03.935",
    "nextBreakSeconds": 900,
-   "entryValue": 135,
+   "entryValue": 400,
    "serviceFee": 0,
    "bountyValue": null,
    "payoutPositions": [
     {
      "from": 1,
      "to": 1,
-     "amount": 3304,
+     "amount": 7400,
      "label": null
     },
     {
      "from": 2,
      "to": 2,
-     "amount": 2140,
+     "amount": 4573,
      "label": null
     },
     {
      "from": 3,
      "to": 3,
-     "amount": 1441,
+     "amount": 3199,
      "label": null
     },
     {
      "from": 4,
      "to": 4,
-     "amount": 1008,
+     "amount": 2325,
      "label": null
     },
     {
      "from": 5,
      "to": 5,
-     "amount": 735,
+     "amount": 1759,
      "label": null
     },
     {
      "from": 6,
      "to": 6,
-     "amount": 558,
+     "amount": 1386,
      "label": null
     },
     {
      "from": 7,
      "to": 7,
-     "amount": 443,
+     "amount": 1141,
      "label": null
     },
     {
      "from": 8,
      "to": 8,
-     "amount": 368,
+     "amount": 983,
      "label": null
     },
     {
      "from": 9,
      "to": 9,
-     "amount": 321,
+     "amount": 888,
      "label": null
     },
     {
      "from": 10,
-     "to": 11,
-     "amount": 294,
-     "label": null
-    },
-    {
-     "from": 12,
-     "to": 13,
-     "amount": 287,
-     "label": null
-    },
-    {
-     "from": 14,
-     "to": 17,
-     "amount": 280,
+     "to": 12,
+     "amount": 842,
      "label": null
     }
    ],
    "currentLevel": {
-    "start": "2026-12-12T23:47:04.478",
-    "gameEnd": "2026-12-13T00:02:04.478",
-    "levelEnd": "2026-12-13T00:02:04.478",
-    "number": 10,
-    "gameSeconds": 900,
-    "breakSeconds": 0,
+    "start": "2026-12-13T23:43:03.935",
+    "gameEnd": "2026-12-14T00:08:03.935",
+    "levelEnd": "2026-12-14T00:23:03.935",
+    "number": 12,
+    "gameSeconds": 1500,
+    "breakSeconds": 900,
     "limits": null,
-    "sb": 1000,
-    "bb": 1500,
-    "ante": 1500
+    "sb": 10000,
+    "bb": 15000,
+    "ante": 15000
    },
    "nextLevels": [
     {
-     "number": 11,
-     "gameSeconds": 900,
+     "number": 13,
+     "gameSeconds": 1500,
      "breakSeconds": 0,
      "limits": null,
-     "sb": 1000,
-     "bb": 2000,
-     "ante": 2000
+     "sb": 10000,
+     "bb": 20000,
+     "ante": 20000
     },
     {
-     "number": 12,
-     "gameSeconds": 900,
+     "number": 14,
+     "gameSeconds": 1500,
      "breakSeconds": 0,
      "limits": null,
-     "sb": 1500,
-     "bb": 3000,
-     "ante": 3000
+     "sb": 15000,
+     "bb": 30000,
+     "ante": 30000
     }
    ],
    "softPauseEnd": null,
@@ -486,41 +354,112 @@
    "plannedEnd": null,
    "winningStructureType": "STANDARD",
    "levelCount": null,
-   "reEntryCountLimit": 2,
+   "reEntryCountLimit": null,
    "availableTickets": {
-    "buyIn": 135,
+    "buyIn": 400,
     "serviceFee": 0,
     "addon": null,
     "rebuy": null,
     "addOnLimit": null,
     "reBuyLimit": null
    },
-   "tournament_id": 14057
+   "tournament_id": 14058
   },
   {
-   "referenceTime": "2026-12-13T00:00:25.243",
-   "name": "$ZTO$ Main Event - Day 1G Turbo",
-   "fullName": "$ZTO$ Main Event - Day 1G Turbo",
+   "referenceTime": "2026-12-14T00:00:05.902",
+   "name": "Captain Barbarossa Turbo Knockout (Bounty 25€)",
+   "fullName": "Captain Barbarossa Turbo Knockout (Bounty 25€)",
+   "tournamentName": "Captain Barbarossa Turbo Knockout (Bounty 25€)",
+   "notes": null,
+   "color": "#880e4f",
+   "background": null,
+   "status": "READY_FOR_PUBLICATION",
+   "isPaused": false,
+   "currency": "EUR",
+   "effectivePrizePool": 8000,
+   "guaranteeInEffect": true,
+   "overlay": null,
+   "reEntryMaxCount": null,
+   "startingStack": 15000,
+   "openRegistration": true,
+   "lateRegistrationUntilLevel": 8,
+   "expectedLastLevel": null,
+   "start": "2026-12-14T12:00:00",
+   "pausedSeconds": null,
+   "pausedMillis": null,
+   "flightGameTimeDelta": null,
+   "stickerText": null,
+   "totalEntries": 0,
+   "activePlayers": 0,
+   "totalChipCount": 0,
+   "averageStack": 0,
+   "nextBreakStart": null,
+   "nextBreakSeconds": null,
+   "entryValue": 105,
+   "serviceFee": 0,
+   "bountyValue": 25,
+   "payoutPositions": null,
+   "currentLevel": null,
+   "nextLevels": [
+    {
+     "number": 1,
+     "gameSeconds": 900,
+     "breakSeconds": 0,
+     "limits": null,
+     "sb": 100,
+     "bb": 100,
+     "ante": 100
+    },
+    {
+     "number": 2,
+     "gameSeconds": 900,
+     "breakSeconds": 0,
+     "limits": null,
+     "sb": 100,
+     "bb": 200,
+     "ante": 200
+    }
+   ],
+   "softPauseEnd": null,
+   "activePause": null,
+   "plannedEnd": null,
+   "winningStructureType": "STANDARD",
+   "levelCount": null,
+   "reEntryCountLimit": null,
+   "availableTickets": {
+    "buyIn": 105,
+    "serviceFee": 0,
+    "addon": null,
+    "rebuy": null,
+    "addOnLimit": null,
+    "reBuyLimit": null
+   },
+   "tournament_id": 13914
+  },
+  {
+   "referenceTime": "2026-12-14T00:00:05.986",
+   "name": "$ZTO$ Main Event - Final Day",
+   "fullName": "$ZTO$ Main Event - Final Day",
    "tournamentName": "$ZTO$ Main Event",
-   "notes": "15% ITM MC 370€ • played till 10%",
-   "color": "#4a148c",
-   "background": "chips_kings_cards.jpg",
+   "notes": "",
+   "color": "#01579b",
+   "background": "chips_with_cards.jpg",
    "status": "READY_FOR_PUBLICATION",
    "isPaused": false,
    "currency": "EUR",
    "effectivePrizePool": 300000,
    "guaranteeInEffect": true,
    "overlay": null,
-   "reEntryMaxCount": null,
+   "reEntryMaxCount": 0,
    "startingStack": 75000,
-   "openRegistration": true,
-   "lateRegistrationUntilLevel": 10,
-   "expectedLastLevel": 15,
-   "start": "2026-12-13T11:00:00",
+   "openRegistration": false,
+   "lateRegistrationUntilLevel": null,
+   "expectedLastLevel": null,
+   "start": "2026-12-14T14:00:00",
    "pausedSeconds": null,
    "pausedMillis": null,
    "flightGameTimeDelta": null,
-   "stickerText": "♠♥♦♣ 10x KINGS MILLION EUROPEAN POKER PACKAGES (3500€) included in prizepool ♠♥♦♣\n\n15% of players ITM (min. cash 370€) ♠♥♦♣\n\nDay 1 is played down to the last 10% of the field ♠♥♦♣\n\nThe tournament is played as a multi-stack format – if you play multiple flights, only your biggest stack advances to DAY 2 ♠♥♦♣\n",
+   "stickerText": "♠♥♦♣ 10x KINGS MILLION EUROPEAN POKER PACKAGES (3500€) included in prizepool ♠♥♦♣",
    "totalEntries": 0,
    "activePlayers": 0,
    "totalChipCount": 0,
@@ -530,35 +469,119 @@
    "entryValue": 185,
    "serviceFee": 0,
    "bountyValue": null,
-   "payoutPositions": null,
+   "payoutPositions": [
+    {
+     "from": 1,
+     "to": 1,
+     "amount": 32000,
+     "label": "3500€ package"
+    },
+    {
+     "from": 2,
+     "to": 2,
+     "amount": 19900,
+     "label": "3500€ package"
+    },
+    {
+     "from": 3,
+     "to": 3,
+     "amount": 14400,
+     "label": "3500€ package"
+    },
+    {
+     "from": 4,
+     "to": 4,
+     "amount": 10600,
+     "label": "3500€ package"
+    },
+    {
+     "from": 5,
+     "to": 5,
+     "amount": 8100,
+     "label": "3500€ package"
+    },
+    {
+     "from": 6,
+     "to": 6,
+     "amount": 6050,
+     "label": "3500€ package"
+    },
+    {
+     "from": 7,
+     "to": 7,
+     "amount": 4550,
+     "label": "3500€ package"
+    },
+    {
+     "from": 8,
+     "to": 8,
+     "amount": 3375,
+     "label": "3500€ package"
+    },
+    {
+     "from": 9,
+     "to": 9,
+     "amount": 2500,
+     "label": "3500€ package"
+    },
+    {
+     "from": 10,
+     "to": 10,
+     "amount": 1835,
+     "label": "3500€ package"
+    },
+    {
+     "from": 11,
+     "to": 11,
+     "amount": 1835,
+     "label": null
+    },
+    {
+     "from": 12,
+     "to": 15,
+     "amount": 1335,
+     "label": null
+    },
+    {
+     "from": 16,
+     "to": 20,
+     "amount": 955,
+     "label": null
+    },
+    {
+     "from": 21,
+     "to": 24,
+     "amount": 660,
+     "label": null
+    }
+   ],
    "currentLevel": null,
    "nextLevels": [
     {
-     "number": 1,
-     "gameSeconds": 900,
+     "number": 28,
+     "gameSeconds": 3600,
      "breakSeconds": 0,
-     "limits": "",
-     "sb": 200,
-     "bb": 400,
-     "ante": 400
+     "limits": null,
+     "sb": 150000,
+     "bb": 300000,
+     "ante": 300000
     },
     {
-     "number": 2,
-     "gameSeconds": 900,
-     "breakSeconds": 0,
-     "limits": "",
-     "sb": 300,
-     "bb": 600,
-     "ante": 600
+     "number": 29,
+     "gameSeconds": 3600,
+     "breakSeconds": 900,
+     "limits": null,
+     "sb": 200000,
+     "bb": 400000,
+     "ante": 400000
     }
    ],
    "softPauseEnd": null,
    "activePause": null,
    "plannedEnd": null,
    "winningStructureType": "STANDARD",
-   "levelCount": 15,
-   "reEntryCountLimit": null,
-   "subName": "15% ITM MC 370€ • played till 10%",
+   "levelCount": null,
+   "reEntryCountLimit": 0,
    "availableTickets": {
     "buyIn": 185,
     "serviceFee": 0,
@@ -567,7 +590,78 @@
     "addOnLimit": null,
     "reBuyLimit": null
    },
-   "tournament_id": 13998
+   "tournament_id": 14001
+  },
+  {
+   "referenceTime": "2026-12-14T00:00:06.083",
+   "name": "Satellite to PPT ME - Day 1A",
+   "fullName": "Satellite to PPT ME - Day 1A",
+   "tournamentName": "Satellite to PPT ME - Day 1A",
+   "notes": null,
+   "color": "#f57f17",
+   "background": null,
+   "status": "READY_FOR_PUBLICATION",
+   "isPaused": false,
+   "currency": "EUR",
+   "effectivePrizePool": 3300,
+   "guaranteeInEffect": true,
+   "overlay": null,
+   "reEntryMaxCount": null,
+   "startingStack": 10000,
+   "openRegistration": true,
+   "lateRegistrationUntilLevel": 8,
+   "expectedLastLevel": null,
+   "start": "2026-12-14T15:00:00",
+   "pausedSeconds": null,
+   "pausedMillis": null,
+   "flightGameTimeDelta": null,
+   "stickerText": null,
+   "totalEntries": 0,
+   "activePlayers": 0,
+   "totalChipCount": 0,
+   "averageStack": 0,
+   "nextBreakStart": null,
+   "nextBreakSeconds": null,
+   "entryValue": 45,
+   "serviceFee": 0,
+   "bountyValue": null,
+   "payoutPositions": null,
+   "currentLevel": null,
+   "nextLevels": [
+    {
+     "number": 1,
+     "gameSeconds": 900,
+     "breakSeconds": 0,
+     "limits": null,
+     "sb": 100,
+     "bb": 100,
+     "ante": 100
+    },
+    {
+     "number": 2,
+     "gameSeconds": 900,
+     "breakSeconds": 0,
+     "limits": null,
+     "sb": 100,
+     "bb": 200,
+     "ante": 200
+    }
+   ],
+   "softPauseEnd": null,
+   "activePause": null,
+   "plannedEnd": null,
+   "winningStructureType": "SATELLITE",
+   "levelCount": null,
+   "reEntryCountLimit": null,
+   "availableTickets": {
+    "buyIn": 45,
+    "serviceFee": 0,
+    "addon": null,
+    "rebuy": null,
+    "addOnLimit": null,
+    "reBuyLimit": null
+   },
+   "tournament_id": 13907
   }
  ]
 }

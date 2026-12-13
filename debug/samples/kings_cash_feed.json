@@ -1,6 +1,6 @@
 {
- "saved_on": "2026-12-13",
- "records": 9,
+ "saved_on": "2026-12-14",
+ "records": 6,
  "fields": [
   "gameProfile",
   "gameType",
@@ -15,56 +15,24 @@
  "sample": [
   {
    "status": "PLAYING",
-   "startTime": "2026-12-12T20:15:44",
-   "startPlayingTime": "2026-12-12T20:21:21",
+   "startTime": "2026-12-13T23:16:25",
+   "startPlayingTime": "2026-12-13T23:44:09",
    "seatCount": 8,
-   "playerCount": 8,
+   "playerCount": 3,
    "gameType": {
-    "id": 10,
-    "name": "No Limit Holdem"
+    "id": 9,
+    "name": "Omaha Poker"
    },
    "gameProfile": {
-    "id": 5,
-    "name": "NLH 5-10",
+    "id": 69,
+    "name": "PLO 5-5 5cards",
     "params": {
      "smallBlind": 5,
-     "bigBlind": 10,
+     "bigBlind": 5,
      "buyInMin": null,
      "buyInMax": null
     },
-    "blindsFormatted": "€ 5/10"
-   },
-   "table": {
-    "id": 33,
-    "name": "PK47",
-    "type": "CASH_GAME",
-    "zone": {
-     "id": 8,
-     "name": "FABERGE"
-    }
-   },
-   "venue": 1
-  },
-  {
-   "status": "PLAYING",
-   "startTime": "2026-12-12T13:15:43",
-   "startPlayingTime": "2026-12-12T13:18:49",
-   "seatCount": 8,
-   "playerCount": 8,
-   "gameType": {
-    "id": 10,
-    "name": "No Limit Holdem"
-   },
-   "gameProfile": {
-    "id": 147,
-    "name": "NLH 1-2",
-    "params": {
-     "smallBlind": 1,
-     "bigBlind": 2,
-     "buyInMin": null,
-     "buyInMax": null
-    },
-    "blindsFormatted": "€ 1/2"
+    "blindsFormatted": "€ 5/5"
    },
    "table": {
     "id": 38,
@@ -79,28 +47,28 @@
   },
   {
    "status": "PLAYING",
-   "startTime": "2026-12-12T20:16:17",
-   "startPlayingTime": "2026-12-12T20:17:31",
+   "startTime": "2026-12-13T22:53:25",
+   "startPlayingTime": "2026-12-13T23:04:39",
    "seatCount": 8,
-   "playerCount": 8,
+   "playerCount": 7,
    "gameType": {
-    "id": 9,
-    "name": "Omaha Poker"
+    "id": 10,
+    "name": "No Limit Holdem"
    },
    "gameProfile": {
-    "id": 2,
-    "name": "PLO 2-2",
+    "id": 142,
+    "name": "NLH 2-4",
     "params": {
      "smallBlind": 2,
-     "bigBlind": 2,
+     "bigBlind": 4,
      "buyInMin": null,
      "buyInMax": null
     },
-    "blindsFormatted": "€ 2/2"
+    "blindsFormatted": "€ 2/4"
    },
    "table": {
-    "id": 31,
-    "name": "PK45",
+    "id": 33,
+    "name": "PK47",
     "type": "CASH_GAME",
     "zone": {
      "id": 8,
@@ -111,8 +79,8 @@
   },
   {
    "status": "PLAYING",
-   "startTime": "2026-12-12T19:50:48",
-   "startPlayingTime": "2026-12-12T19:55:13",
+   "startTime": "2026-12-13T07:06:19",
+   "startPlayingTime": "2026-12-13T07:06:23",
    "seatCount": 8,
    "playerCount": 8,
    "gameType": {
@@ -131,8 +99,8 @@
     "blindsFormatted": "€ 1/2"
    },
    "table": {
-    "id": 34,
-    "name": "PK48",
+    "id": 42,
+    "name": "PK56",
     "type": "CASH_GAME",
     "zone": {
      "id": 8,
@@ -143,10 +111,10 @@
   },
   {
    "status": "PLAYING",
-   "startTime": "2026-12-12T18:35:06",
-   "startPlayingTime": "2026-12-12T18:35:46",
-   "seatCount": 9,
-   "playerCount": 9,
+   "startTime": "2026-12-13T12:37:23",
+   "startPlayingTime": "2026-12-13T12:41:55",
+   "seatCount": 8,
+   "playerCount": 8,
    "gameType": {
     "id": 10,
     "name": "No Limit Holdem"
@@ -163,12 +131,44 @@
     "blindsFormatted": "€ 1/2"
    },
    "table": {
-    "id": 43,
-    "name": "PK57",
+    "id": 40,
+    "name": "PK54",
     "type": "CASH_GAME",
     "zone": {
-     "id": 9,
-     "name": "BALCONY"
+     "id": 8,
+     "name": "FABERGE"
+    }
+   },
+   "venue": 1
+  },
+  {
+   "status": "PLAYING",
+   "startTime": "2026-12-13T14:58:21",
+   "startPlayingTime": "2026-12-13T15:04:47",
+   "seatCount": 8,
+   "playerCount": 8,
+   "gameType": {
+    "id": 10,
+    "name": "No Limit Holdem"
+   },
+   "gameProfile": {
+    "id": 147,
+    "name": "NLH 1-2",
+    "params": {
+     "smallBlind": 1,
+     "bigBlind": 2,
+     "buyInMin": null,
+     "buyInMax": null
+    },
+    "blindsFormatted": "€ 1/2"
+   },
+   "table": {
+    "id": 36,
+    "name": "PK50",
+    "type": "CASH_GAME",
+    "zone": {
+     "id": 8,
+     "name": "FABERGE"
     }
    },
    "venue": 1
