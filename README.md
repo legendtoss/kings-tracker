@@ -2,18 +2,18 @@
 
 Checks King's live cash games and tournaments about every 10 minutes and updates this page by itself. All times are **Czech time** (same as Poland). Also tracking: [King's Prague](KINGS_PRAGUE.md) · [Card Casino Šamorín](CARD_CASINO.md) · [Grand Casino Aš](GRAND_CASINO_AS.md) · [Banco Casino Bratislava](BANCO.md) · [Olympic Park Tallinn](OLYMPIC_TALLINN.md) · [Olympic Voodoo Riga](OLYMPIC_RIGA.md) · [Olympic Casino Vilnius](OLYMPIC_VILNIUS.md).
 
-**Right now:** King's: 0 tables, 0 players · [King's Prague](KINGS_PRAGUE.md): 0 tables, 0 players · [Card Casino Šamorín](CARD_CASINO.md): 1 table, 8 players · [Grand Casino Aš](GRAND_CASINO_AS.md): 0 tables running · [Olympic Park Tallinn](OLYMPIC_TALLINN.md): blocked at 17:00 · [Olympic Voodoo Riga](OLYMPIC_RIGA.md): blocked at 17:00 · [Olympic Vilnius](OLYMPIC_VILNIUS.md): blocked at 17:00 · [Banco](BANCO.md): 1 table, 8 players
+**Right now:** King's: 0 tables, 0 players · [King's Prague](KINGS_PRAGUE.md): 0 tables, 0 players · [Card Casino Šamorín](CARD_CASINO.md): 1 table, 7 players · [Grand Casino Aš](GRAND_CASINO_AS.md): 0 tables running · [Olympic Park Tallinn](OLYMPIC_TALLINN.md): blocked at 17:00 · [Olympic Voodoo Riga](OLYMPIC_RIGA.md): blocked at 17:00 · [Olympic Vilnius](OLYMPIC_VILNIUS.md): blocked at 17:00 · [Banco](BANCO.md): 1 table, 8 players
 
 **🎯 Omaha right now:** [Banco Casino Bratislava](BANCO.md): PLO 4/5 €2/2 (8 players)
 
-**Last check:** 2026-12-14 17:10 — ✅ OK (data feed)  
-**Last 24 h:** 145 of 145 checks OK, longest gap 0 h 10 min · **Collecting since:** 2026-10-06 (9438 good checks)
+**Last check:** 2026-12-14 17:20 — ✅ OK (data feed)  
+**Last 24 h:** 145 of 145 checks OK, longest gap 0 h 10 min · **Collecting since:** 2026-10-06 (9439 good checks)
 
-## Tables running at 2026-12-14 17:10
+## Tables running at 2026-12-14 17:20
 
 No tables were running.
 
-**Tournaments in play:** Captain Barbarossa Turbo Knockout (Bounty 25 ) (NLH, €105, €25 bounty, 3 of 54 left, level 18, blinds 6000/12000/12000) · ZTO Main Event - Final Day (NLH, €185, 16 of 1334 left, level 26, blinds 100000/200000/200000) · Satellite to PPT ME - Day 1A (NLH, €45, 17 of 46 left, late reg open, level 8, blinds 400/800/800)
+**Tournaments in play:** Captain Barbarossa Turbo Knockout (Bounty 25 ) (NLH, €105, €25 bounty, 2 of 54 left, level 19, blinds 10000/15000/15000) · ZTO Main Event - Final Day (NLH, €185, 15 of 1334 left, level 26, blinds 100000/200000/200000) · Satellite to PPT ME - Day 1A (NLH, €45, 19 of 50 left, late reg open, level 8, blinds 400/800/800)
 
 ## Festivals and schedule
 
@@ -75,7 +75,7 @@ Seated players at each game's tables. 0 = that game wasn't running.
 | 14:00 | 8 | 7 | 5 | 5 | 20 | 32 | 35 | 17 |
 | 15:00 | 11 | 6 | 7 | 9 | 23 | 39 | 41 | 20 |
 | 16:00 | 12 | 8 | 7 | 15 | 30 | 46 | 41 | 24 |
-| 17:00 | 13 | 9 | 7 | 19 | 38 | 53 | 42 | 27 |
+| 17:00 | 12 | 9 | 7 | 19 | 38 | 53 | 42 | 27 |
 | 18:00 | 11 | 10 | 10 | 23 | 44 | 58 | 41 | 30 |
 | 19:00 | 13 | 10 | 12 | 30 | 51 | 66 | 43 | 34 |
 | 20:00 | 16 | 11 | 14 | 37 | 61 | 74 | 43 | 38 |
@@ -164,7 +164,7 @@ Seated players at each game's tables. 0 = that game wasn't running.
 | 14:00 | 🟩 80% | 🟥 18% | 🟥 0% | 🟨 38% | 🟥 20% | 🟥 0% | 🟥 2% | 🟥 0% | 302 |
 | 15:00 | 🟩 86% | 🟥 23% | 🟥 1% | 🟨 47% | 🟨 28% | 🟥 0% | 🟥 2% | 🟥 0% | 303 |
 | 16:00 | 🟩 91% | 🟨 25% | 🟥 2% | 🟨 51% | 🟨 37% | 🟥 2% | 🟥 3% | 🟥 0% | 308 |
-| 17:00 | 🟩 92% | 🟨 27% | 🟥 5% | 🟨 60% | 🟨 48% | 🟥 2% | 🟥 3% | 🟥 0% | 300 |
+| 17:00 | 🟩 91% | 🟨 27% | 🟥 5% | 🟨 60% | 🟨 48% | 🟥 2% | 🟥 3% | 🟥 0% | 301 |
 | 18:00 | 🟩 98% | 🟨 40% | 🟥 5% | 🟨 63% | 🟨 53% | 🟥 2% | 🟥 3% | 🟥 0% | 302 |
 | 19:00 | 🟩 98% | 🟨 44% | 🟥 4% | 🟨 64% | 🟨 59% | 🟥 2% | 🟥 5% | 🟥 0% | 304 |
 | 20:00 | 🟩 99% | 🟨 46% | 🟥 4% | 🟨 66% | 🟨 60% | 🟥 2% | 🟥 6% | 🟥 0% | 303 |
@@ -178,9 +178,9 @@ Average seated players per check on each kind of day, in total and for NLH and O
 
 | Days | Dates | Checks | Players | NLH | Omaha | vs normal, same hour |
 |:--|:--|--:|--:|--:|--:|--:|
-| Normal days | 6 Oct – 14 Dec (54 days) | 7185 | 30.8 | 22.3 | 8.5 | -0.0 |
+| Normal days | 6 Oct – 14 Dec (54 days) | 7186 | 30.8 | 22.3 | 8.5 | -0.0 |
 | ↳ with an Omaha tournament on the schedule | 10–23 Oct (3 days) | 428 | 50.5 | 36.7 | 13.8 | +20.1 |
-| ↳ without one | 7 Oct – 14 Dec (50 days) | 6700 | 29.6 | 21.5 | 8.1 | -1.3 |
+| ↳ without one | 7 Oct – 14 Dec (50 days) | 6701 | 29.6 | 21.5 | 8.1 | -1.3 |
 | 🎪 WSOP Super Circuit | 28 Oct – 11 Nov (15 days) | 2150 | 30.4 | 17.6 | 12.7 | -0.0 |
 | 📅 Public holidays | 17 Nov (1 day) | 103 | 13.2 | 13.0 | 0.2 | -24.0 |
 
@@ -191,7 +191,7 @@ Cash players grouped by how many players were still in tournaments at the time. 
 | Tournament players in action | Checks | Avg cash players | vs usual for that hour |
 |:--|--:|--:|--:|
 | none | 4707 | 19 | -2 |
-| 1–49 | 1815 | 23 | -19 |
+| 1–49 | 1816 | 23 | -19 |
 | 50–149 | 1450 | 42 | +1 |
 | 150 or more | 1310 | 71 | +32 |
 
@@ -202,7 +202,7 @@ NLH and PLO cash players depending on which tournament games were running. The g
 | Tournaments in play | Checks | NLH cash players | vs usual | PLO cash players | vs usual |
 |:--|--:|--:|--:|--:|--:|
 | none | 4707 | 12 | -2 | 7 | +1 |
-| only NLH tournaments | 4116 | 29 | +0 | 11 | -1 |
+| only NLH tournaments | 4117 | 29 | +0 | 11 | -1 |
 | a PLO tournament | 337 | 52 | +24 | 17 | +5 |
 | other tournament games | 122 | 40 | +22 | 16 | +9 |
 
@@ -235,9 +235,9 @@ The most recent ones. The game is read from the tournament's name.
 
 | Tournament | Game | Buy-in | Entries | Seen |
 |:--|:--|--:|--:|:--|
-| Captain Barbarossa Turbo Knockout (Bounty 25 ) | NLH | €105 | 54 | 2026-12-14 12:00 → 12-14 17:10 |
-| ZTO Main Event - Final Day | NLH | €185 | 1334 | 2026-12-14 14:00 → 12-14 17:10 |
-| Satellite to PPT ME - Day 1A | NLH | €45 | 46 | 2026-12-14 15:00 → 12-14 17:10 |
+| Captain Barbarossa Turbo Knockout (Bounty 25 ) | NLH | €105 | 54 | 2026-12-14 12:00 → 12-14 17:20 |
+| ZTO Main Event - Final Day | NLH | €185 | 1334 | 2026-12-14 14:00 → 12-14 17:20 |
+| Satellite to PPT ME - Day 1A | NLH | €45 | 50 | 2026-12-14 15:00 → 12-14 17:20 |
 | ZTO High Roller | NLH | €400 | 77 | 2026-12-13 18:00 → 12-14 03:10 |
 | ZTO Main Event - Day 2 | NLH | €185 | 1334 | 2026-12-13 17:00 → 12-14 00:30 |
 | ZTO Main Event - 1G Turbo | NLH | €185 | 188 | 2026-12-13 11:00 → 12-13 16:20 |
@@ -255,11 +255,11 @@ The most recent ones. The game is read from the tournament's name.
 
 | Room | Last check | OK in the last 24 h | Most common problem |
 |:--|:--|--:|:--|
-| King's Rozvadov | ✅ 12-14 17:10 | 145 of 145 | · |
-| [King's Prague](KINGS_PRAGUE.md) | ✅ 12-14 17:10 | 145 of 145 | · |
-| [Grand Casino Aš](GRAND_CASINO_AS.md) | ✅ 12-14 17:10 | 145 of 145 | · |
-| [Card Casino Šamorín](CARD_CASINO.md) | ✅ 12-14 17:10 | 145 of 145 | · |
-| [Banco Casino Bratislava](BANCO.md) | ✅ 12-14 17:10 | 145 of 145 | · |
+| King's Rozvadov | ✅ 12-14 17:20 | 145 of 145 | · |
+| [King's Prague](KINGS_PRAGUE.md) | ✅ 12-14 17:20 | 145 of 145 | · |
+| [Grand Casino Aš](GRAND_CASINO_AS.md) | ✅ 12-14 17:20 | 145 of 145 | · |
+| [Card Casino Šamorín](CARD_CASINO.md) | ✅ 12-14 17:20 | 145 of 145 | · |
+| [Banco Casino Bratislava](BANCO.md) | ✅ 12-14 17:20 | 145 of 145 | · |
 | [Olympic Park Tallinn](OLYMPIC_TALLINN.md) | ⚠️ 12-14 17:00 | 0 of 48 | couldn't confirm the page shows the right club |
 | [Olympic Voodoo Riga](OLYMPIC_RIGA.md) | ⚠️ 12-14 17:00 | 0 of 48 | couldn't confirm the page shows the right club |
 | [Olympic Casino Vilnius](OLYMPIC_VILNIUS.md) | ⚠️ 12-14 17:00 | 0 of 48 | blocked by the site's bot protection |
