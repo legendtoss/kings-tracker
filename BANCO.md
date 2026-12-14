@@ -2,10 +2,10 @@
 
 Checks [its website](https://bancocasino.sk/ba/en) together with King's, about every 10 minutes. All times are **Czech time** (same as Poland and Slovakia). Back to [King's](README.md).
 
-**Last check:** 2026-12-14 22:10 — ✅ OK  
-**Checks so far:** 8910 successful out of 9490 (since 2026-10-10)
+**Last check:** 2026-12-14 22:20 — ✅ OK  
+**Checks so far:** 8911 successful out of 9491 (since 2026-10-10)
 
-## Tables running at 2026-12-14 22:10
+## Tables running at 2026-12-14 22:20
 
 ```
 NLH      €1/3     8 players
@@ -65,7 +65,7 @@ Seated players at each game's tables. 0 = that game wasn't running.
 | 19:00 | 5 | 1 | 2 | 2 | 4 | 1 | 2 | 2 |
 | 20:00 | 5 | 2 | 2 | 2 | 3 | 3 | 3 | 3 |
 | 21:00 | 6 | 2 | 3 | 2 | 4 | 4 | 5 | 4 |
-| 22:00 | 8 | 4 | 4 | 3 | 4 | 4 | 5 | 4 |
+| 22:00 | 8 | 4 | 4 | 3 | 4 | 4 | 5 | 5 |
 | 23:00 | 8 | 4 | 5 | 1 | 5 | 6 | 5 | 5 |
 
 ### PLO 4/5
@@ -125,7 +125,7 @@ Seated players at each game's tables. 0 = that game wasn't running.
 | 19:00 | 🟨 31% | 🟥 0% | 🟨 56% | 🟥 0% | 🟥 0% | 🟥 18% | 231 |
 | 20:00 | 🟨 38% | 🟥 0% | 🟨 55% | 🟥 0% | 🟥 3% | 🟥 18% | 231 |
 | 21:00 | 🟨 49% | 🟥 3% | 🟨 56% | 🟥 0% | 🟥 3% | 🟥 21% | 234 |
-| 22:00 | 🟨 53% | 🟥 3% | 🟨 50% | 🟥 0% | 🟥 3% | 🟥 17% | 226 |
+| 22:00 | 🟨 53% | 🟥 3% | 🟨 51% | 🟥 0% | 🟥 3% | 🟥 17% | 227 |
 | 23:00 | 🟨 54% | 🟥 3% | 🟨 38% | 🟥 1% | 🟥 3% | 🟥 16% | 225 |
 
 ## Festivals, holidays and normal days
@@ -134,7 +134,7 @@ Average seated players per check on each kind of day, in total and for NLH and O
 
 | Days | Dates | Checks | Players | NLH | Omaha | vs normal, same hour |
 |:--|:--|--:|--:|--:|--:|--:|
-| Normal days | 13 Oct – 14 Dec (39 days) | 5502 | 4.8 | 2.3 | 1.9 | -0.0 |
+| Normal days | 13 Oct – 14 Dec (39 days) | 5503 | 4.8 | 2.3 | 1.9 | -0.0 |
 | 🎪 PPC festival | 4–16 Nov (13 days) | 1846 | 16.1 | 12.0 | 4.0 | +11.2 |
 | 🎪 Masters festival | 1–7 Dec (7 days) | 990 | 16.9 | 9.7 | 7.2 | +12.0 |
 | 📅 Public holidays | 23 Oct – 8 Dec (4 days) | 572 | 4.2 | 2.1 | 1.9 | -0.7 |
@@ -143,10 +143,10 @@ Average seated players per check on each kind of day, in total and for NLH and O
 
 | Game | Running in | Most often | Last seen |
 |:--|--:|:--|:--|
-| NLH €1/3 | 44% of checks | Sat around 02:00 | 2026-12-14 22:10 |
+| NLH €1/3 | 44% of checks | Sat around 02:00 | 2026-12-14 22:20 |
 | NLH €2/5 | 3% of checks | Sat around 07:00 | 2026-11-11 18:10 |
 | PLO €2/2 | 0% of checks | Thu around 02:00 | 2026-11-05 03:30 |
-| PLO 4/5 €2/2 | 35% of checks | Tue around 18:00 | 2026-12-14 22:10 |
+| PLO 4/5 €2/2 | 35% of checks | Tue around 18:00 | 2026-12-14 22:20 |
 | PLO €2/5 | 0% of checks | Sun around 23:00 | 2026-11-09 03:30 |
 | PLO 4/5 €5/5 | 2% of checks | Mon around 07:00 | 2026-12-04 09:00 |
 | PLO 5/6 €5/5 | 2% of checks | Tue around 00:00 | 2026-12-06 14:30 |
