@@ -2,10 +2,10 @@
 
 Prague's tables come in the same King's data feed as Rozvadov's, so they're read at every check (about every 10 minutes) without any extra visits, together with Prague's tournament clocks. All times are **Czech time** (same as Poland). Back to [King's Rozvadov](README.md).
 
-**Last check:** 2026-12-14 02:10 — ✅ OK  
-**Last 24 h:** 145 of 145 checks OK, longest gap 0 h 10 min · **Collecting since:** 2026-10-17 (8011 good checks)
+**Last check:** 2026-12-14 02:20 — ✅ OK  
+**Last 24 h:** 145 of 145 checks OK, longest gap 0 h 10 min · **Collecting since:** 2026-10-17 (8012 good checks)
 
-## Tables running at 2026-12-14 02:10
+## Tables running at 2026-12-14 02:20
 
 ```
 PLO5  €5/5     8/8 players
@@ -71,7 +71,7 @@ Seated players at each game's tables. 0 = that game wasn't running.
 |:--|--:|--:|--:|--:|--:|
 | 00:00 | 🟨 47% | 🟥 1% | 🟥 4% | 🟥 2% | 263 |
 | 01:00 | 🟨 38% | 🟥 0% | 🟥 4% | 🟥 2% | 264 |
-| 02:00 | 🟥 20% | 🟥 1% | 🟥 0% | 🟥 2% | 267 |
+| 02:00 | 🟥 20% | 🟥 1% | 🟥 0% | 🟥 2% | 268 |
 | 03:00 | 🟥 5% | 🟥 0% | 🟥 0% | 🟥 0% | 255 |
 | 04:00 | 🟥 3% | 🟥 0% | 🟥 0% | 🟥 0% | 255 |
 | 05:00 | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 254 |
@@ -100,7 +100,7 @@ Average seated players per check on each kind of day, in total and for NLH and O
 
 | Days | Dates | Checks | Players | NLH | Omaha | vs normal, same hour |
 |:--|:--|--:|--:|--:|--:|--:|
-| Normal days | 17 Oct – 14 Dec (45 days) | 6038 | 0.9 | 0.8 | 0.1 | +0.0 |
+| Normal days | 17 Oct – 14 Dec (45 days) | 6039 | 0.9 | 0.8 | 0.1 | +0.0 |
 | 🎪 EPT Prague | 2–13 Dec (12 days) | 1726 | 68.5 | 31.4 | 37.2 | +67.7 |
 | 📅 Public holidays | 28 Oct – 17 Nov (2 days) | 247 | 0.0 | 0.0 | 0.0 | -1.0 |
 
@@ -115,7 +115,7 @@ Average seated players per check on each kind of day, in total and for NLH and O
 | NLH €10/25 | 3% of checks | Thu around 06:00 | 2026-12-11 23:10 |
 | NLH €25/50 | 0% of checks | Mon around 21:00 | 2026-12-08 02:30 |
 | PLO €2/2 | 1% of checks | Mon around 00:00 | 2026-12-09 08:20 |
-| PLO5 €5/5 | 16% of checks | Thu around 02:00 | 2026-12-14 02:10 |
+| PLO5 €5/5 | 16% of checks | Thu around 02:00 | 2026-12-14 02:20 |
 | PLO6 €5/5 | 0% of checks | Sun around 00:00 | 2026-12-13 03:40 |
 | PLO €5/10 | 0% of checks | Wed around 02:00 | 2026-12-08 23:50 |
 | PLO5 €5/10 | 0% of checks | Mon around 03:00 | 2026-12-07 06:10 |
