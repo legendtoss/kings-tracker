@@ -6,14 +6,14 @@ Checks King's live cash games and tournaments about every 10 minutes and updates
 
 **🎯 Omaha right now:** no Omaha tables running at any room
 
-**Last check:** 2026-12-15 15:10 — ✅ OK (data feed)  
-**Last 24 h:** 144 of 144 checks OK, longest gap 0 h 20 min · **Collecting since:** 2026-10-06 (9569 good checks)
+**Last check:** 2026-12-15 15:20 — ✅ OK (data feed)  
+**Last 24 h:** 144 of 144 checks OK, longest gap 0 h 20 min · **Collecting since:** 2026-10-06 (9570 good checks)
 
-## Tables running at 2026-12-15 15:10
+## Tables running at 2026-12-15 15:20
 
 No tables were running.
 
-**Tournaments in play:** Charles Vane Morning Turbo (NLH, €130, 18 of 49 left, level 10, blinds 1000/1500/1500) · Satellite to PPT ME - Day 1B (NLH, €45, 22 of 22 left, late reg open, level 1, blinds 100/100/100)
+**Tournaments in play:** Charles Vane Morning Turbo (NLH, €130, 17 of 49 left, level 10, blinds 1000/1500/1500) · Satellite to PPT ME - Day 1B (NLH, €45, 25 of 25 left, late reg open, level 2, blinds 100/200/200)
 
 ## Festivals and schedule
 
@@ -162,7 +162,7 @@ Seated players at each game's tables. 0 = that game wasn't running.
 | 12:00 | 🟨 59% | 🟥 12% | 🟥 0% | 🟨 27% | 🟥 12% | 🟥 0% | 🟥 3% | 🟥 0% | 292 |
 | 13:00 | 🟨 69% | 🟥 15% | 🟥 0% | 🟨 36% | 🟥 17% | 🟥 0% | 🟥 3% | 🟥 0% | 302 |
 | 14:00 | 🟩 78% | 🟥 17% | 🟥 0% | 🟨 38% | 🟥 19% | 🟥 0% | 🟥 2% | 🟥 0% | 308 |
-| 15:00 | 🟩 85% | 🟥 23% | 🟥 1% | 🟨 47% | 🟨 28% | 🟥 0% | 🟥 2% | 🟥 0% | 305 |
+| 15:00 | 🟩 85% | 🟥 23% | 🟥 1% | 🟨 46% | 🟨 27% | 🟥 0% | 🟥 2% | 🟥 0% | 306 |
 | 16:00 | 🟩 91% | 🟨 25% | 🟥 2% | 🟨 51% | 🟨 37% | 🟥 2% | 🟥 3% | 🟥 0% | 308 |
 | 17:00 | 🟩 91% | 🟨 27% | 🟥 5% | 🟨 60% | 🟨 48% | 🟥 2% | 🟥 3% | 🟥 0% | 304 |
 | 18:00 | 🟩 98% | 🟨 39% | 🟥 5% | 🟨 61% | 🟨 52% | 🟥 2% | 🟥 3% | 🟥 0% | 308 |
@@ -178,9 +178,9 @@ Average seated players per check on each kind of day, in total and for NLH and O
 
 | Days | Dates | Checks | Players | NLH | Omaha | vs normal, same hour |
 |:--|:--|--:|--:|--:|--:|--:|
-| Normal days | 6 Oct – 15 Dec (55 days) | 7316 | 30.4 | 22.0 | 8.4 | -0.0 |
+| Normal days | 6 Oct – 15 Dec (55 days) | 7317 | 30.4 | 22.0 | 8.4 | -0.0 |
 | ↳ with an Omaha tournament on the schedule | 10–23 Oct (3 days) | 428 | 50.5 | 36.7 | 13.8 | +20.6 |
-| ↳ without one | 7 Oct – 15 Dec (51 days) | 6831 | 29.1 | 21.2 | 8.0 | -1.3 |
+| ↳ without one | 7 Oct – 15 Dec (51 days) | 6832 | 29.1 | 21.2 | 8.0 | -1.3 |
 | 🎪 WSOP Super Circuit | 28 Oct – 11 Nov (15 days) | 2150 | 30.4 | 17.6 | 12.7 | +0.4 |
 | 📅 Public holidays | 17 Nov (1 day) | 103 | 13.2 | 13.0 | 0.2 | -23.4 |
 
@@ -191,7 +191,7 @@ Cash players grouped by how many players were still in tournaments at the time. 
 | Tournament players in action | Checks | Avg cash players | vs usual for that hour |
 |:--|--:|--:|--:|
 | none | 4766 | 19 | -2 |
-| 1–49 | 1887 | 22 | -19 |
+| 1–49 | 1888 | 22 | -19 |
 | 50–149 | 1450 | 42 | +2 |
 | 150 or more | 1310 | 71 | +33 |
 
@@ -202,7 +202,7 @@ NLH and PLO cash players depending on which tournament games were running. The g
 | Tournaments in play | Checks | NLH cash players | vs usual | PLO cash players | vs usual |
 |:--|--:|--:|--:|--:|--:|
 | none | 4766 | 12 | -2 | 7 | +1 |
-| only NLH tournaments | 4188 | 29 | +0 | 11 | -1 |
+| only NLH tournaments | 4189 | 29 | +0 | 11 | -1 |
 | a PLO tournament | 337 | 52 | +24 | 17 | +5 |
 | other tournament games | 122 | 40 | +22 | 16 | +9 |
 
@@ -235,8 +235,8 @@ The most recent ones. The game is read from the tournament's name.
 
 | Tournament | Game | Buy-in | Entries | Seen |
 |:--|:--|--:|--:|:--|
-| Charles Vane Morning Turbo | NLH | €130 | 49 | 2026-12-15 12:20 → 12-15 15:10 |
-| Satellite to PPT ME - Day 1B | NLH | €45 | 22 | 2026-12-15 15:00 |
+| Charles Vane Morning Turbo | NLH | €130 | 49 | 2026-12-15 12:20 → 12-15 15:20 |
+| Satellite to PPT ME - Day 1B | NLH | €45 | 25 | 2026-12-15 15:00 |
 | Pirates Poker Treasure Christmas Mystery Bounty - Day 1A SPE | NLH | €230 | 39 | 2026-12-14 18:50 → 12-15 02:20 |
 | ZTO Main Event - Final Day | NLH | €185 | 1334 | 2026-12-14 14:00 → 12-15 00:10 |
 | Satellite to PPT ME - Day 1A | NLH | €45 | 55 | 2026-12-14 15:00 → 12-14 18:30 |
@@ -255,11 +255,11 @@ The most recent ones. The game is read from the tournament's name.
 
 | Room | Last check | OK in the last 24 h | Most common problem |
 |:--|:--|--:|:--|
-| King's Rozvadov | ✅ 12-15 15:10 | 144 of 144 | · |
-| [King's Prague](KINGS_PRAGUE.md) | ✅ 12-15 15:10 | 144 of 144 | · |
-| [Grand Casino Aš](GRAND_CASINO_AS.md) | ✅ 12-15 15:10 | 144 of 144 | · |
-| [Card Casino Šamorín](CARD_CASINO.md) | ✅ 12-15 15:10 | 144 of 144 | · |
-| [Banco Casino Bratislava](BANCO.md) | ✅ 12-15 15:10 | 141 of 144 | HTTPError: HTTP Error 429: Too Many Requests |
+| King's Rozvadov | ✅ 12-15 15:20 | 144 of 144 | · |
+| [King's Prague](KINGS_PRAGUE.md) | ✅ 12-15 15:20 | 144 of 144 | · |
+| [Grand Casino Aš](GRAND_CASINO_AS.md) | ✅ 12-15 15:20 | 144 of 144 | · |
+| [Card Casino Šamorín](CARD_CASINO.md) | ✅ 12-15 15:20 | 144 of 144 | · |
+| [Banco Casino Bratislava](BANCO.md) | ✅ 12-15 15:20 | 141 of 144 | HTTPError: HTTP Error 429: Too Many Requests |
 | [Olympic Park Tallinn](OLYMPIC_TALLINN.md) | ⚠️ 12-15 15:00 | 0 of 48 | blocked by the site's bot protection |
 | [Olympic Voodoo Riga](OLYMPIC_RIGA.md) | ⚠️ 12-15 15:00 | 0 of 48 | couldn't confirm the page shows the right club |
 | [Olympic Casino Vilnius](OLYMPIC_VILNIUS.md) | ⚠️ 12-15 15:00 | 0 of 48 | blocked by the site's bot protection |
