@@ -2,14 +2,14 @@
 
 Checks King's live cash games and tournaments about every 10 minutes and updates this page by itself. All times are **Czech time** (same as Poland). Also tracking: [King's Prague](KINGS_PRAGUE.md) · [Card Casino Šamorín](CARD_CASINO.md) · [Grand Casino Aš](GRAND_CASINO_AS.md) · [Banco Casino Bratislava](BANCO.md) · [Olympic Park Tallinn](OLYMPIC_TALLINN.md) · [Olympic Voodoo Riga](OLYMPIC_RIGA.md) · [Olympic Casino Vilnius](OLYMPIC_VILNIUS.md).
 
-**Right now:** King's: 2 tables, 12 players · [King's Prague](KINGS_PRAGUE.md): 0 tables, 0 players · [Card Casino Šamorín](CARD_CASINO.md): 2 tables, 10 players · [Grand Casino Aš](GRAND_CASINO_AS.md): 0 tables running · [Olympic Park Tallinn](OLYMPIC_TALLINN.md): blocked at 00:00 · [Olympic Voodoo Riga](OLYMPIC_RIGA.md): blocked at 00:00 · [Olympic Vilnius](OLYMPIC_VILNIUS.md): blocked at 00:00 · [Banco](BANCO.md): 2 tables, 16 players
+**Right now:** King's: 2 tables, 12 players · [King's Prague](KINGS_PRAGUE.md): 0 tables, 0 players · [Card Casino Šamorín](CARD_CASINO.md): 2 tables, 10 players · [Grand Casino Aš](GRAND_CASINO_AS.md): 0 tables running · [Olympic Park Tallinn](OLYMPIC_TALLINN.md): blocked at 00:30 · [Olympic Voodoo Riga](OLYMPIC_RIGA.md): couldn't be read at 00:30 · [Olympic Vilnius](OLYMPIC_VILNIUS.md): blocked at 00:30 · [Banco](BANCO.md): 2 tables, 16 players
 
 **🎯 Omaha right now:** [Banco Casino Bratislava](BANCO.md): PLO 4/5 €2/2 (8 players)
 
-**Last check:** 2026-12-16 00:20 — ✅ OK (data feed)  
-**Last 24 h:** 144 of 144 checks OK, longest gap 0 h 20 min · **Collecting since:** 2026-10-06 (9624 good checks)
+**Last check:** 2026-12-16 00:30 — ✅ OK (data feed)  
+**Last 24 h:** 144 of 144 checks OK, longest gap 0 h 20 min · **Collecting since:** 2026-10-06 (9625 good checks)
 
-## Tables running at 2026-12-16 00:20
+## Tables running at 2026-12-16 00:30
 
 ```
 NLH  €1/2     6/8 players
@@ -17,7 +17,7 @@ NLH  €2/4     6/8 players
 ```
 **NLH:** 12 players at 2 tables
 
-**Tournaments in play:** Pirates Poker Treasure Christmas Mystery Bounty - Day 1B SPE (NLH, €230, €100 bounty, 14 of 42 left, late reg open, level 10, blinds 1500/3000/3000)
+**Tournaments in play:** Pirates Poker Treasure Christmas Mystery Bounty - Day 1B SPE (NLH, €230, €100 bounty, 15 of 44 left, late reg open, level 10, blinds 1500/3000/3000)
 
 ## Festivals and schedule
 
@@ -120,7 +120,7 @@ Seated players at each game's tables. 0 = that game wasn't running.
 
 | Hour | Mon | Tue | Wed | Thu | Fri | Sat | Sun | All days |
 |:--|--:|--:|--:|--:|--:|--:|--:|--:|
-| 00:00 | 6 | 2 | 4 | 5 | 8 | 11 | 13 | 7 |
+| 00:00 | 6 | 2 | 3 | 5 | 8 | 11 | 13 | 7 |
 | 01:00 | 6 | 2 | 3 | 4 | 7 | 9 | 12 | 6 |
 | 02:00 | 5 | 1 | 3 | 4 | 6 | 8 | 7 | 5 |
 | 03:00 | 3 | 0 | 1 | 3 | 3 | 6 | 6 | 3 |
@@ -151,7 +151,7 @@ Seated players at each game's tables. 0 = that game wasn't running.
 
 | Hour | NLH €1/2 | NLH €2/4 | NLH €5/10 | PLO €2/2 | PLO5 €5/5 | PLO5 €5/10 | PLO5 €10/10 | NLH Crazy Pineapple €2/4 | Checks |
 |:--|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| 00:00 | 🟩 99% | 🟨 49% | 🟥 11% | 🟨 73% | 🟨 67% | 🟥 2% | 🟥 13% | 🟥 1% | 316 |
+| 00:00 | 🟩 99% | 🟨 49% | 🟥 11% | 🟨 73% | 🟨 67% | 🟥 2% | 🟥 13% | 🟥 1% | 317 |
 | 01:00 | 🟩 98% | 🟨 47% | 🟥 11% | 🟨 66% | 🟨 62% | 🟥 2% | 🟥 13% | 🟥 0% | 315 |
 | 02:00 | 🟩 96% | 🟨 41% | 🟥 11% | 🟨 61% | 🟨 54% | 🟥 1% | 🟥 10% | 🟥 0% | 320 |
 | 03:00 | 🟩 93% | 🟨 29% | 🟥 7% | 🟨 51% | 🟨 41% | 🟥 0% | 🟥 9% | 🟥 0% | 308 |
@@ -182,9 +182,9 @@ Average seated players per check on each kind of day, in total and for NLH and O
 
 | Days | Dates | Checks | Players | NLH | Omaha | vs normal, same hour |
 |:--|:--|--:|--:|--:|--:|--:|
-| Normal days | 6 Oct – 16 Dec (56 days) | 7371 | 30.2 | 21.9 | 8.3 | +0.0 |
+| Normal days | 6 Oct – 16 Dec (56 days) | 7372 | 30.2 | 21.9 | 8.3 | +0.0 |
 | ↳ with an Omaha tournament on the schedule | 10–23 Oct (3 days) | 428 | 50.5 | 36.7 | 13.8 | +20.8 |
-| ↳ without one | 7 Oct – 16 Dec (52 days) | 6886 | 29.0 | 21.1 | 7.9 | -1.3 |
+| ↳ without one | 7 Oct – 16 Dec (52 days) | 6887 | 29.0 | 21.1 | 7.9 | -1.3 |
 | 🎪 WSOP Super Circuit | 28 Oct – 11 Nov (15 days) | 2150 | 30.4 | 17.6 | 12.7 | +0.7 |
 | 📅 Public holidays | 17 Nov (1 day) | 103 | 13.2 | 13.0 | 0.2 | -23.1 |
 
@@ -195,7 +195,7 @@ Cash players grouped by how many players were still in tournaments at the time. 
 | Tournament players in action | Checks | Avg cash players | vs usual for that hour |
 |:--|--:|--:|--:|
 | none | 4766 | 19 | -1 |
-| 1–49 | 1942 | 22 | -20 |
+| 1–49 | 1943 | 22 | -20 |
 | 50–149 | 1450 | 42 | +2 |
 | 150 or more | 1310 | 71 | +33 |
 
@@ -206,7 +206,7 @@ NLH and PLO cash players depending on which tournament games were running. The g
 | Tournaments in play | Checks | NLH cash players | vs usual | PLO cash players | vs usual |
 |:--|--:|--:|--:|--:|--:|
 | none | 4766 | 12 | -2 | 7 | +1 |
-| only NLH tournaments | 4243 | 28 | +0 | 11 | -1 |
+| only NLH tournaments | 4244 | 28 | +0 | 11 | -1 |
 | a PLO tournament | 337 | 52 | +24 | 17 | +5 |
 | other tournament games | 122 | 40 | +22 | 16 | +9 |
 
@@ -214,8 +214,8 @@ NLH and PLO cash players depending on which tournament games were running. The g
 
 | Game | Running in | Most often | Last seen |
 |:--|--:|:--|:--|
-| NLH €1/2 | 79% of checks | Sun around 02:00 | 2026-12-16 00:20 |
-| NLH €2/4 | 30% of checks | Sat around 18:00 | 2026-12-16 00:20 |
+| NLH €1/2 | 79% of checks | Sun around 02:00 | 2026-12-16 00:30 |
+| NLH €2/4 | 30% of checks | Sat around 18:00 | 2026-12-16 00:30 |
 | NLH €5/5 | 0% of checks | Mon around 06:00 | 2026-12-14 06:50 |
 | NLH €5/10 | 7% of checks | Sat around 23:00 | 2026-12-15 03:00 |
 | NLH €10/25 | 2% of checks | Thu around 01:00 | 2026-11-08 08:30 |
@@ -239,7 +239,7 @@ The most recent ones. The game is read from the tournament's name.
 
 | Tournament | Game | Buy-in | Entries | Seen |
 |:--|:--|--:|--:|:--|
-| Pirates Poker Treasure Christmas Mystery Bounty - Day 1B SPE | NLH | €230 | 42 | 2026-12-15 18:30 → 12-16 00:20 |
+| Pirates Poker Treasure Christmas Mystery Bounty - Day 1B SPE | NLH | €230 | 44 | 2026-12-15 18:30 → 12-16 00:30 |
 | Satellite to PPT ME - Day 1B | NLH | €45 | 66 | 2026-12-15 15:00 → 12-15 18:50 |
 | Charles Vane Morning Turbo | NLH | €130 | 49 | 2026-12-15 12:20 → 12-15 17:20 |
 | Pirates Poker Treasure Christmas Mystery Bounty - Day 1A SPE | NLH | €230 | 39 | 2026-12-14 18:50 → 12-15 02:20 |
@@ -259,14 +259,14 @@ The most recent ones. The game is read from the tournament's name.
 
 | Room | Last check | OK in the last 24 h | Most common problem |
 |:--|:--|--:|:--|
-| King's Rozvadov | ✅ 12-16 00:20 | 144 of 144 | · |
-| [King's Prague](KINGS_PRAGUE.md) | ✅ 12-16 00:20 | 144 of 144 | · |
-| [Grand Casino Aš](GRAND_CASINO_AS.md) | ✅ 12-16 00:20 | 144 of 144 | · |
-| [Card Casino Šamorín](CARD_CASINO.md) | ✅ 12-16 00:20 | 144 of 144 | · |
-| [Banco Casino Bratislava](BANCO.md) | ✅ 12-16 00:20 | 137 of 144 | HTTPError: HTTP Error 429: Too Many Requests |
-| [Olympic Park Tallinn](OLYMPIC_TALLINN.md) | ⚠️ 12-16 00:00 | 0 of 48 | blocked by the site's bot protection |
-| [Olympic Voodoo Riga](OLYMPIC_RIGA.md) | ⚠️ 12-16 00:00 | 0 of 48 | blocked by the site's bot protection |
-| [Olympic Casino Vilnius](OLYMPIC_VILNIUS.md) | ⚠️ 12-16 00:00 | 0 of 48 | blocked by the site's bot protection |
+| King's Rozvadov | ✅ 12-16 00:30 | 144 of 144 | · |
+| [King's Prague](KINGS_PRAGUE.md) | ✅ 12-16 00:30 | 144 of 144 | · |
+| [Grand Casino Aš](GRAND_CASINO_AS.md) | ✅ 12-16 00:30 | 144 of 144 | · |
+| [Card Casino Šamorín](CARD_CASINO.md) | ✅ 12-16 00:30 | 144 of 144 | · |
+| [Banco Casino Bratislava](BANCO.md) | ✅ 12-16 00:30 | 137 of 144 | HTTPError: HTTP Error 429: Too Many Requests |
+| [Olympic Park Tallinn](OLYMPIC_TALLINN.md) | ⚠️ 12-16 00:30 | 0 of 49 | blocked by the site's bot protection |
+| [Olympic Voodoo Riga](OLYMPIC_RIGA.md) | ⚠️ 12-16 00:30 | 0 of 49 | couldn't confirm the page shows the right club |
+| [Olympic Casino Vilnius](OLYMPIC_VILNIUS.md) | ⚠️ 12-16 00:30 | 0 of 49 | blocked by the site's bot protection |
 
 ---
 Raw data: the `data` folder, one CSV file per month. To open one in Excel, use Data → From Text/CSV (double-clicking puts everything in one column in Polish Excel). The tracker is `tracker.py`; its schedule is in `.github/workflows/track.yml`.  
