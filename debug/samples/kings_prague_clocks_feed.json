@@ -1,6 +1,6 @@
 {
- "saved_on": "2026-12-15",
- "records": 1,
+ "saved_on": "2026-12-16",
+ "records": 2,
  "fields": [
   "activePause",
   "activePlayers",
@@ -49,14 +49,14 @@
  ],
  "sample": [
   {
-   "referenceTime": "2026-12-15T00:00:59.617",
+   "referenceTime": "2026-12-15T23:59:43.117",
    "name": "King's Prague Beginner's Mystery Bounty",
    "fullName": "King's Prague Beginner's Mystery Bounty",
    "tournamentName": "King's Prague Beginner's Mystery Bounty",
    "notes": "(1x KOK Highroller tkt incl.)",
    "color": "#4a148c",
    "background": "kings_all_in.jpg",
-   "status": "READY_FOR_PUBLICATION",
+   "status": "RUNNING",
    "isPaused": false,
    "currency": "EUR",
    "effectivePrizePool": 5000,
@@ -64,43 +64,115 @@
    "overlay": null,
    "reEntryMaxCount": null,
    "startingStack": 40000,
-   "openRegistration": true,
+   "openRegistration": false,
    "lateRegistrationUntilLevel": 10,
    "expectedLastLevel": null,
-   "start": "2026-12-15T18:00:00",
-   "pausedSeconds": null,
-   "pausedMillis": null,
-   "flightGameTimeDelta": null,
+   "start": "2026-12-15T18:00:04",
+   "pausedSeconds": 0,
+   "pausedMillis": 0,
+   "flightGameTimeDelta": 0,
    "stickerText": " ♣♠️♦♥️ 1x KoK Prague Highroller ticket incl. 500€ - 9.1.2027 - 50.000€ GTD ♣♠️♦♥️ 🍀GOOD LUCK🍀♣♠️♦♥️ 🍀 HODNĚ ŠTĚSTÍ 🍀♣♠️♦",
-   "totalEntries": 0,
-   "activePlayers": 0,
-   "totalChipCount": 0,
-   "averageStack": 0,
-   "nextBreakStart": null,
-   "nextBreakSeconds": null,
+   "totalEntries": 77,
+   "activePlayers": 13,
+   "totalChipCount": 3080000,
+   "averageStack": 236923,
+   "nextBreakStart": "2026-12-16T01:10:04.233",
+   "nextBreakSeconds": 600,
    "entryValue": 30,
    "serviceFee": 0,
    "bountyValue": 20,
-   "payoutPositions": null,
-   "currentLevel": null,
-   "nextLevels": [
+   "payoutPositions": [
     {
-     "sb": 100,
-     "bb": 200,
-     "number": 1,
-     "gameSeconds": 1200,
-     "breakSeconds": 0,
-     "limits": "",
-     "ante": 200
+     "from": 1,
+     "to": 1,
+     "amount": 594,
+     "label": "ticket"
     },
     {
-     "sb": 100,
-     "bb": 300,
-     "number": 2,
+     "from": 2,
+     "to": 2,
+     "amount": 422,
+     "label": null
+    },
+    {
+     "from": 3,
+     "to": 3,
+     "amount": 276,
+     "label": null
+    },
+    {
+     "from": 4,
+     "to": 4,
+     "amount": 213,
+     "label": null
+    },
+    {
+     "from": 5,
+     "to": 5,
+     "amount": 168,
+     "label": null
+    },
+    {
+     "from": 6,
+     "to": 6,
+     "amount": 132,
+     "label": null
+    },
+    {
+     "from": 7,
+     "to": 7,
+     "amount": 104,
+     "label": null
+    },
+    {
+     "from": 8,
+     "to": 8,
+     "amount": 81,
+     "label": null
+    },
+    {
+     "from": 9,
+     "to": 9,
+     "amount": 62,
+     "label": null
+    },
+    {
+     "from": 10,
+     "to": 11,
+     "amount": 54,
+     "label": null
+    }
+   ],
+   "currentLevel": {
+    "start": "2026-12-15T23:50:04.233",
+    "gameEnd": "2026-12-16T00:10:04.233",
+    "levelEnd": "2026-12-16T00:10:04.233",
+    "sb": 4000,
+    "bb": 8000,
+    "number": 16,
+    "limits": "",
+    "gameSeconds": 1200,
+    "breakSeconds": 0,
+    "ante": 8000
+   },
+   "nextLevels": [
+    {
+     "sb": 5000,
+     "bb": 10000,
+     "number": 17,
+     "limits": "",
      "gameSeconds": 1200,
      "breakSeconds": 0,
+     "ante": 10000
+    },
+    {
+     "sb": 6000,
+     "bb": 12000,
+     "number": 18,
      "limits": "",
-     "ante": 300
+     "gameSeconds": 1200,
+     "breakSeconds": 0,
+     "ante": 12000
     }
    ],
    "softPauseEnd": null,
@@ -119,6 +191,77 @@
     "reBuyLimit": null
    },
    "tournament_id": 14256
+  },
+  {
+   "referenceTime": "2026-12-16T00:00:16.718",
+   "name": "Satellite to King's Prague Mystery Thursday",
+   "fullName": "Satellite to King's Prague Mystery Thursday",
+   "tournamentName": "Satellite to King's Prague Mystery Thursday",
+   "notes": null,
+   "color": "#f57f17",
+   "background": null,
+   "status": "READY_FOR_PUBLICATION",
+   "isPaused": false,
+   "currency": "EUR",
+   "effectivePrizePool": 1500,
+   "guaranteeInEffect": true,
+   "overlay": null,
+   "reEntryMaxCount": null,
+   "startingStack": 15000,
+   "openRegistration": true,
+   "lateRegistrationUntilLevel": 10,
+   "expectedLastLevel": null,
+   "start": "2026-12-16T18:00:00",
+   "pausedSeconds": null,
+   "pausedMillis": null,
+   "flightGameTimeDelta": null,
+   "stickerText": null,
+   "totalEntries": 0,
+   "activePlayers": 0,
+   "totalChipCount": 0,
+   "averageStack": 0,
+   "nextBreakStart": null,
+   "nextBreakSeconds": null,
+   "entryValue": 20,
+   "serviceFee": 0,
+   "bountyValue": null,
+   "payoutPositions": null,
+   "currentLevel": null,
+   "nextLevels": [
+    {
+     "sb": 100,
+     "bb": 100,
+     "number": 1,
+     "limits": "",
+     "gameSeconds": 1200,
+     "breakSeconds": 0,
+     "ante": 100
+    },
+    {
+     "sb": 100,
+     "bb": 200,
+     "number": 2,
+     "limits": "",
+     "gameSeconds": 1200,
+     "breakSeconds": 0,
+     "ante": 200
+    }
+   ],
+   "softPauseEnd": null,
+   "activePause": null,
+   "plannedEnd": null,
+   "winningStructureType": "SATELLITE",
+   "levelCount": null,
+   "reEntryCountLimit": null,
+   "availableTickets": {
+    "buyIn": 20,
+    "serviceFee": 0,
+    "addon": null,
+    "rebuy": null,
+    "addOnLimit": null,
+    "reBuyLimit": null
+   },
+   "tournament_id": 14257
   }
  ]
 }
