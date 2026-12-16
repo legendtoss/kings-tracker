@@ -2,14 +2,14 @@
 
 Prague's tables come in the same King's data feed as Rozvadov's, so they're read at every check (about every 10 minutes) without any extra visits, together with Prague's tournament clocks. All times are **Czech time** (same as Poland). Back to [King's Rozvadov](README.md).
 
-**Last check:** 2026-12-16 02:10 — ✅ OK  
-**Last 24 h:** 144 of 144 checks OK, longest gap 0 h 20 min · **Collecting since:** 2026-10-17 (8298 good checks)
+**Last check:** 2026-12-16 02:20 — ✅ OK  
+**Last 24 h:** 144 of 144 checks OK, longest gap 0 h 20 min · **Collecting since:** 2026-10-17 (8299 good checks)
 
-## Tables running at 2026-12-16 02:10
+## Tables running at 2026-12-16 02:20
 
 No tables were running.
 
-**Tournaments in play:** King's Prague Beginner's Mystery Bounty (NLH, €30, €20 bounty, 4 of 77 left, level 21, blinds 15000/30000/30000)
+**Tournaments in play:** King's Prague Beginner's Mystery Bounty (NLH, €30, €20 bounty, 3 of 77 left, level 21, blinds 15000/30000/30000)
 
 ## Festivals and schedule
 
@@ -68,7 +68,7 @@ Seated players at each game's tables. 0 = that game wasn't running.
 |:--|--:|--:|--:|--:|--:|
 | 00:00 | 🟨 45% | 🟥 1% | 🟥 4% | 🟥 2% | 275 |
 | 01:00 | 🟨 37% | 🟥 0% | 🟥 4% | 🟥 2% | 276 |
-| 02:00 | 🟥 19% | 🟥 1% | 🟥 0% | 🟥 3% | 279 |
+| 02:00 | 🟥 19% | 🟥 1% | 🟥 0% | 🟥 3% | 280 |
 | 03:00 | 🟥 5% | 🟥 0% | 🟥 0% | 🟥 1% | 267 |
 | 04:00 | 🟥 3% | 🟥 0% | 🟥 0% | 🟥 0% | 267 |
 | 05:00 | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 266 |
@@ -97,7 +97,7 @@ Average seated players per check on each kind of day, in total and for NLH and O
 
 | Days | Dates | Checks | Players | NLH | Omaha | vs normal, same hour |
 |:--|:--|--:|--:|--:|--:|--:|
-| Normal days | 17 Oct – 16 Dec (47 days) | 6325 | 0.8 | 0.8 | 0.1 | +0.0 |
+| Normal days | 17 Oct – 16 Dec (47 days) | 6326 | 0.8 | 0.8 | 0.1 | +0.0 |
 | 🎪 EPT Prague | 2–13 Dec (12 days) | 1726 | 68.5 | 31.4 | 37.2 | +67.7 |
 | 📅 Public holidays | 28 Oct – 17 Nov (2 days) | 247 | 0.0 | 0.0 | 0.0 | -0.9 |
 
@@ -140,7 +140,7 @@ The most recent ones. The game is read from the tournament's name.
 
 | Tournament | Game | Buy-in | Entries | Seen |
 |:--|:--|--:|--:|:--|
-| King's Prague Beginner's Mystery Bounty | NLH | €30 | 77 | 2026-10-20 18:20 → 12-16 02:10 |
+| King's Prague Beginner's Mystery Bounty | NLH | €30 | 77 | 2026-10-20 18:20 → 12-16 02:20 |
 | Hyper Turbo - Freezeout | NLH | €550 | 323 | 2026-12-10 18:30 → 12-10 21:20 |
 | Qualifier to EPT Main Event - 'Win Your Seat 50,000 chips' - | NLH | €1 155 | 115 | 2026-12-10 00:10 → 12-10 20:50 |
 | PokerStars Open Main Event - 40 Minute Levels - Single Re-En | NLH | €1 100 | 3946 | 2026-12-10 20:10 |
