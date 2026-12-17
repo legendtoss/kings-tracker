@@ -2,19 +2,19 @@
 
 Checks [its website](https://bancocasino.sk/ba/en) together with King's, about every 10 minutes. All times are **Czech time** (same as Poland and Slovakia). Back to [King's](README.md).
 
-**Last check:** 2026-12-17 14:00 — ✅ OK  
-**Checks so far:** 9283 successful out of 9872 (since 2026-10-10)
+**Last check:** 2026-12-17 14:10 — ✅ OK  
+**Checks so far:** 9284 successful out of 9873 (since 2026-10-10)
 
-## Tables running at 2026-12-17 14:00
+## Tables running at 2026-12-17 14:10
 
 ```
 PLO 4/5  €2/2     6 players
-PLO 4/5  €2/2     6 players
+PLO 4/5  €2/2     7 players
 ```
-**PLO 4/5:** 12 players at 2 tables
+**PLO 4/5:** 13 players at 2 tables
 
-*The whole list (Banco also shows its Košice casino; the numbers above are Bratislava only):* Bratislava: PLO 4/5 €2/2 6 players (buy-in €100), PLO 4/5 €2/2 6 players (buy-in €100)  
-**Tournaments running:** 2 EvBets Live Main Event Day 1/D, starts at 15:00, buy-in €350, €300000 GTD 7 Supersatellite to EvBets ME (10x Ticket GTD): 26/30 players, level 3, blinds 100/300, buy-in €70, €3500 GTD 8 EvBets PLO High Roller (1-day Event), starts at 17:00, buy-in €700
+*The whole list (Banco also shows its Košice casino; the numbers above are Bratislava only):* Bratislava: PLO 4/5 €2/2 6 players (buy-in €100), PLO 4/5 €2/2 7 players (buy-in €100)  
+**Tournaments running:** 2 EvBets Live Main Event Day 1/D, starts at 15:00, buy-in €350, €300000 GTD 7 Supersatellite to EvBets ME (10x Ticket GTD): 32/37 players, level 3, blinds 100/300, buy-in €70, €3500 GTD 8 EvBets PLO High Roller (1-day Event), starts at 17:00, buy-in €700
 
 **Note:** Since 13 Oct the tracker reads Banco's cash list and its live tournaments straight from where its page gets them; before that, its page's scripts didn't run in the tracker's browser, so those checks show as errors.
 
@@ -86,7 +86,7 @@ Seated players at each game's tables. 0 = that game wasn't running.
 | 11:00 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 12:00 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 13:00 | 0 | 1 | 1 | 1 | 0 | 0 | 0 | 0 |
-| 14:00 | 1 | 4 | 2 | 2 | 3 | 0 | 0 | 2 |
+| 14:00 | 1 | 4 | 2 | 3 | 3 | 0 | 0 | 2 |
 | 15:00 | 1 | 4 | 3 | 2 | 4 | 0 | 0 | 2 |
 | 16:00 | 4 | 5 | 5 | 4 | 4 | 0 | 0 | 3 |
 | 17:00 | 5 | 5 | 6 | 6 | 4 | 0 | 1 | 4 |
@@ -117,7 +117,7 @@ Seated players at each game's tables. 0 = that game wasn't running.
 | 11:00 | 🟥 1% | 🟥 0% | 🟥 1% | 🟥 0% | 🟥 0% | 🟥 0% | 244 |
 | 12:00 | 🟥 3% | 🟥 0% | 🟥 3% | 🟥 0% | 🟥 0% | 🟥 0% | 252 |
 | 13:00 | 🟥 2% | 🟥 0% | 🟥 7% | 🟥 0% | 🟥 0% | 🟥 0% | 251 |
-| 14:00 | 🟥 15% | 🟥 0% | 🟨 32% | 🟥 0% | 🟥 0% | 🟥 6% | 245 |
+| 14:00 | 🟥 15% | 🟥 0% | 🟨 32% | 🟥 0% | 🟥 0% | 🟥 6% | 246 |
 | 15:00 | 🟥 16% | 🟥 0% | 🟨 33% | 🟥 0% | 🟥 0% | 🟥 13% | 243 |
 | 16:00 | 🟥 19% | 🟥 0% | 🟨 47% | 🟥 0% | 🟥 0% | 🟥 16% | 245 |
 | 17:00 | 🟨 25% | 🟥 0% | 🟨 55% | 🟥 0% | 🟥 0% | 🟥 18% | 239 |
@@ -134,7 +134,7 @@ Average seated players per check on each kind of day, in total and for NLH and O
 
 | Days | Dates | Checks | Players | NLH | Omaha | vs normal, same hour |
 |:--|:--|--:|--:|--:|--:|--:|
-| Normal days | 13 Oct – 17 Dec (42 days) | 5875 | 5.2 | 2.6 | 2.0 | -0.0 |
+| Normal days | 13 Oct – 17 Dec (42 days) | 5876 | 5.2 | 2.6 | 2.0 | -0.0 |
 | 🎪 PPC festival | 4–16 Nov (13 days) | 1846 | 16.1 | 12.0 | 4.0 | +10.8 |
 | 🎪 Masters festival | 1–7 Dec (7 days) | 990 | 16.9 | 9.7 | 7.2 | +11.6 |
 | 📅 Public holidays | 23 Oct – 8 Dec (4 days) | 572 | 4.2 | 2.1 | 1.9 | -1.1 |
@@ -146,7 +146,7 @@ Average seated players per check on each kind of day, in total and for NLH and O
 | NLH €1/3 | 45% of checks | Thu around 01:00 | 2026-12-17 08:00 |
 | NLH €2/5 | 3% of checks | Sat around 07:00 | 2026-11-11 18:10 |
 | PLO €2/2 | 0% of checks | Thu around 02:00 | 2026-11-05 03:30 |
-| PLO 4/5 €2/2 | 36% of checks | Wed around 19:00 | 2026-12-17 14:00 |
+| PLO 4/5 €2/2 | 36% of checks | Wed around 19:00 | 2026-12-17 14:10 |
 | PLO €2/5 | 0% of checks | Sun around 23:00 | 2026-11-09 03:30 |
 | PLO 4/5 €5/5 | 2% of checks | Mon around 07:00 | 2026-12-04 09:00 |
 | PLO 5/6 €5/5 | 2% of checks | Tue around 00:00 | 2026-12-06 14:30 |
