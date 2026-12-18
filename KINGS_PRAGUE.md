@@ -2,14 +2,14 @@
 
 Prague's tables come in the same King's data feed as Rozvadov's, so they're read at every check (about every 10 minutes) without any extra visits, together with Prague's tournament clocks. All times are **Czech time** (same as Poland). Back to [King's Rozvadov](README.md).
 
-**Last check:** 2026-12-18 17:20 — ✅ OK  
-**Last 24 h:** 145 of 145 checks OK, longest gap 0 h 10 min · **Collecting since:** 2026-10-17 (8677 good checks)
+**Last check:** 2026-12-18 17:30 — ✅ OK  
+**Last 24 h:** 145 of 145 checks OK, longest gap 0 h 10 min · **Collecting since:** 2026-10-17 (8678 good checks)
 
-## Tables running at 2026-12-18 17:20
+## Tables running at 2026-12-18 17:30
 
 No tables were running.
 
-**Tournaments in play:** Satellite to ČPT 1 Million - Day 1A (NLH, €30, 35 of 62 left, late reg open, level 6, blinds 300/600/600)
+**Tournaments in play:** Satellite to ČPT 1 Million - Day 1A (NLH, €30, 37 of 68 left, late reg open, level 7, blinds 400/800/800)
 
 ## Festivals and schedule
 
@@ -83,7 +83,7 @@ Seated players at each game's tables. 0 = that game wasn't running.
 | 14:00 | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 283 |
 | 15:00 | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 286 |
 | 16:00 | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 284 |
-| 17:00 | 🟥 2% | 🟥 0% | 🟥 0% | 🟥 0% | 280 |
+| 17:00 | 🟥 2% | 🟥 0% | 🟥 0% | 🟥 0% | 281 |
 | 18:00 | 🟥 9% | 🟥 0% | 🟥 0% | 🟥 0% | 278 |
 | 19:00 | 🟥 11% | 🟥 0% | 🟥 1% | 🟥 0% | 282 |
 | 20:00 | 🟥 21% | 🟥 0% | 🟥 0% | 🟥 0% | 287 |
@@ -97,7 +97,7 @@ Average seated players per check on each kind of day, in total and for NLH and O
 
 | Days | Dates | Checks | Players | NLH | Omaha | vs normal, same hour |
 |:--|:--|--:|--:|--:|--:|--:|
-| Normal days | 17 Oct – 18 Dec (49 days) | 6704 | 0.8 | 0.8 | 0.1 | +0.0 |
+| Normal days | 17 Oct – 18 Dec (49 days) | 6705 | 0.8 | 0.8 | 0.1 | +0.0 |
 | 🎪 EPT Prague | 2–13 Dec (12 days) | 1726 | 68.5 | 31.4 | 37.2 | +67.7 |
 | 📅 Public holidays | 28 Oct – 17 Nov (2 days) | 247 | 0.0 | 0.0 | 0.0 | -0.9 |
 
@@ -140,7 +140,7 @@ The most recent ones. The game is read from the tournament's name.
 
 | Tournament | Game | Buy-in | Entries | Seen |
 |:--|:--|--:|--:|:--|
-| Satellite to ČPT 1 Million - Day 1A | NLH | €30 | 83 | 2026-10-30 16:10 → 12-18 17:20 |
+| Satellite to ČPT 1 Million - Day 1A | NLH | €30 | 83 | 2026-10-30 16:10 → 12-18 17:30 |
 | King's Prague Mystery Bounty Thursday | NLH | €100 | 76 | 2026-10-22 19:10 → 12-18 04:40 |
 | Satellite to King's Prague Mystery Thursday | NLH | €30 | 73 | 2026-10-21 18:30 → 12-17 19:10 |
 | EPT Main Event - Single Re-Entry | NLH | €5 300 | 180 | 2026-12-16 10:50 |
