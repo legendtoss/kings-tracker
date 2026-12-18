@@ -2,15 +2,12 @@
 
 Reads [Card Casino's live cash-game list](https://www.cardcasino.sk/en/cashgames/) together with King's, about every 10 minutes. All times are **Czech time** (same as Poland and Slovakia). Back to [King's](README.md).
 
-**Last check:** 2026-12-18 21:00 — ✅ OK (page, via browser)  
-**Last 24 h:** 145 of 145 checks OK, longest gap 0 h 10 min · **Collecting since:** 2026-10-10 (8837 good checks)
+**Last check:** 2026-12-18 21:10 — ✅ OK (page, via browser)  
+**Last 24 h:** 145 of 145 checks OK, longest gap 0 h 10 min · **Collecting since:** 2026-10-10 (8838 good checks)
 
-## Tables running at 2026-12-18 21:00
+## Tables running at 2026-12-18 21:10
 
-```
-NLH  €1/2     8/8 players
-```
-**NLH:** 8 players at 1 table
+No tables were running.
 
 ## Festivals and schedule
 
@@ -118,7 +115,7 @@ Seated players at each game's tables. 0 = that game wasn't running.
 | 18:00 | 🟥 13% | 🟥 20% | 🟥 6% | 🟥 7% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 1% | 286 |
 | 19:00 | 🟨 31% | 🟥 24% | 🟥 6% | 🟥 11% | 🟥 4% | 🟥 0% | 🟥 1% | 🟥 0% | 281 |
 | 20:00 | 🟨 54% | 🟥 24% | 🟥 6% | 🟥 14% | 🟥 10% | 🟥 0% | 🟥 1% | 🟥 0% | 286 |
-| 21:00 | 🟨 62% | 🟨 26% | 🟥 11% | 🟥 13% | 🟥 15% | 🟥 2% | 🟥 1% | 🟥 0% | 278 |
+| 21:00 | 🟨 61% | 🟨 25% | 🟥 11% | 🟥 13% | 🟥 15% | 🟥 2% | 🟥 1% | 🟥 0% | 279 |
 | 22:00 | 🟨 63% | 🟥 24% | 🟥 12% | 🟥 13% | 🟥 17% | 🟥 1% | 🟥 2% | 🟥 1% | 278 |
 | 23:00 | 🟨 60% | 🟥 24% | 🟥 14% | 🟥 15% | 🟥 18% | 🟥 2% | 🟥 2% | 🟥 2% | 267 |
 
@@ -128,7 +125,7 @@ Average seated players per check on each kind of day, in total and for NLH and O
 
 | Days | Dates | Checks | Players | NLH | Omaha | vs normal, same hour |
 |:--|:--|--:|--:|--:|--:|--:|
-| Normal days | 12 Oct – 18 Dec (53 days) | 6698 | 6.0 | 4.6 | 1.2 | -0.0 |
+| Normal days | 12 Oct – 18 Dec (53 days) | 6699 | 6.0 | 4.6 | 1.2 | +0.0 |
 | 💵 Cash game days: NLH/PLO/PLO5 from €10/20 | 10–11 Oct (2 days) | 240 | 11.9 | 6.2 | 5.7 | +6.4 |
 | 🎪 Main Event week | 20–25 Oct (6 days) | 771 | 8.5 | 7.0 | 1.4 | +2.4 |
 | 💵 Cash game days: NLH/PLO €5/5 | 26 Nov – 1 Dec (6 days) | 750 | 7.5 | 5.8 | 1.4 | +1.4 |
