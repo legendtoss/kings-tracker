@@ -2,16 +2,16 @@
 
 Reads [Grand Casino Aš's live cash games](https://www.grandcasinoas.eu/en/poker/poker-live) every 10 minutes and its [current tournaments](https://www.grandcasinoas.eu/en/poker) every 30 minutes. All times are **Czech time** (same as Poland). Back to [King's](README.md).
 
-**Last check:** 2026-12-18 19:20 — ✅ OK  
-**Last 24 h:** 145 of 145 checks OK, longest gap 0 h 10 min · **Collecting since:** 2026-10-10 (10035 good checks)
+**Last check:** 2026-12-18 19:30 — ✅ OK  
+**Last 24 h:** 145 of 145 checks OK, longest gap 0 h 10 min · **Collecting since:** 2026-10-10 (10036 good checks)
 
-## Cash games at 2026-12-18 19:20
+## Cash games at 2026-12-18 19:30
 
 ```
 PLO/NLH           waiting
 ```
 
-**Tournaments in play at 2026-12-18 19:00:** Super Seven (NLH, €80, 69 of 71 left, late reg open, level 4, blinds 200/400/400)
+**Tournaments in play at 2026-12-18 19:30:** Super Seven (NLH, €80, 70 of 82 left, late reg open, level 6, blinds 400/800/800)
 
 ## Festivals and schedule
 
@@ -79,7 +79,7 @@ Average number of running tables (Grand Casino Aš shows which games run, not ho
 | 16:00 | 🟥 5% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 294 |
 | 17:00 | 🟥 4% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 291 |
 | 18:00 | 🟥 6% | 🟥 0% | 🟥 2% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 293 |
-| 19:00 | 🟥 13% | 🟥 0% | 🟥 4% | 🟥 0% | 🟥 0% | 🟥 1% | 🟥 0% | 292 |
+| 19:00 | 🟥 13% | 🟥 0% | 🟥 4% | 🟥 0% | 🟥 0% | 🟥 1% | 🟥 0% | 293 |
 | 20:00 | 🟥 17% | 🟥 0% | 🟥 2% | 🟥 0% | 🟥 0% | 🟥 2% | 🟥 0% | 288 |
 | 21:00 | 🟥 23% | 🟥 0% | 🟥 5% | 🟥 0% | 🟥 0% | 🟥 2% | 🟥 3% | 289 |
 | 22:00 | 🟨 28% | 🟥 0% | 🟥 6% | 🟥 0% | 🟥 0% | 🟥 2% | 🟥 4% | 289 |
@@ -91,9 +91,9 @@ Average running tables per check on each kind of day, in total and for NLH and O
 
 | Days | Dates | Checks | Tables | NLH | Omaha | vs normal, same hour |
 |:--|:--|--:|--:|--:|--:|--:|
-| Normal days | 10 Oct – 18 Dec (49 days) | 7021 | 0.3 | 0.2 | 0.0 | -0.0 |
+| Normal days | 10 Oct – 18 Dec (49 days) | 7022 | 0.3 | 0.2 | 0.0 | -0.0 |
 | ↳ with an Omaha tournament on the schedule | 30 Oct – 27 Nov (3 days) | 432 | 0.7 | 0.6 | 0.0 | +0.4 |
-| ↳ without one | 10 Oct – 18 Dec (46 days) | 6589 | 0.3 | 0.2 | 0.0 | -0.0 |
+| ↳ without one | 10 Oct – 18 Dec (46 days) | 6590 | 0.3 | 0.2 | 0.0 | -0.0 |
 | 🎪 PLO festival | 15–18 Oct (4 days) | 578 | 0.5 | 0.3 | 0.1 | +0.2 |
 | 🎪 GRND festival | 4–15 Nov (12 days) | 1718 | 1.2 | 1.0 | 0.2 | +0.9 |
 | 📅 Public holidays | 28 Oct – 18 Nov (5 days) | 718 | 0.4 | 0.4 | 0.0 | +0.1 |
@@ -104,7 +104,7 @@ The most recent ones. The game is read from the tournament's name.
 
 | Tournament | Game | Buy-in | Entries | Seen |
 |:--|:--|--:|--:|:--|
-| Super Seven | NLH | €80 | 71 | 2026-12-18 18:00 → 12-18 19:00 |
+| Super Seven | NLH | €80 | 82 | 2026-12-18 18:00 → 12-18 19:30 |
 | Thursday 3K | NLH | €60 | 64 | 2026-10-15 20:00 → 12-18 01:30 |
 | Kickstarter | NLH | €50 | 69 | 2026-10-14 19:30 → 12-17 01:30 |
 | PLNH Speedracer | NLH | €70 | 91 | 2026-12-12 20:30 → 12-13 03:30 |
