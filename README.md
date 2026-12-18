@@ -2,24 +2,23 @@
 
 Checks King's live cash games and tournaments about every 10 minutes and updates this page by itself. All times are **Czech time** (same as Poland). Also tracking: [King's Prague](KINGS_PRAGUE.md) · [Card Casino Šamorín](CARD_CASINO.md) · [Grand Casino Aš](GRAND_CASINO_AS.md) · [Banco Casino Bratislava](BANCO.md) · [Olympic Park Tallinn](OLYMPIC_TALLINN.md) · [Olympic Voodoo Riga](OLYMPIC_RIGA.md) · [Olympic Casino Vilnius](OLYMPIC_VILNIUS.md).
 
-**Right now:** King's: 4 tables, 24 players · [King's Prague](KINGS_PRAGUE.md): 0 tables, 0 players · [Card Casino Šamorín](CARD_CASINO.md): 0 tables, 0 players · [Grand Casino Aš](GRAND_CASINO_AS.md): 0 tables running · [Olympic Park Tallinn](OLYMPIC_TALLINN.md): couldn't be read at 16:00 · [Olympic Voodoo Riga](OLYMPIC_RIGA.md): blocked at 16:00 · [Olympic Vilnius](OLYMPIC_VILNIUS.md): blocked at 16:00 · [Banco](BANCO.md): 3 tables, 22 players
+**Right now:** King's: 3 tables, 24 players · [King's Prague](KINGS_PRAGUE.md): 0 tables, 0 players · [Card Casino Šamorín](CARD_CASINO.md): 0 tables, 0 players · [Grand Casino Aš](GRAND_CASINO_AS.md): 0 tables running · [Olympic Park Tallinn](OLYMPIC_TALLINN.md): couldn't be read at 16:00 · [Olympic Voodoo Riga](OLYMPIC_RIGA.md): blocked at 16:00 · [Olympic Vilnius](OLYMPIC_VILNIUS.md): blocked at 16:00 · [Banco](BANCO.md): 3 tables, 22 players
 
 **🎯 Omaha right now:** King's Rozvadov: PLO €2/2 (8 players) · [Banco Casino Bratislava](BANCO.md): PLO 4/5 €2/2 ×2 (14 players)
 
-**Last check:** 2026-12-18 16:10 — ✅ OK (data feed)  
-**Last 24 h:** 145 of 145 checks OK, longest gap 0 h 10 min · **Collecting since:** 2026-10-06 (10007 good checks)
+**Last check:** 2026-12-18 16:20 — ✅ OK (data feed)  
+**Last 24 h:** 145 of 145 checks OK, longest gap 0 h 10 min · **Collecting since:** 2026-10-06 (10008 good checks)
 
-## Tables running at 2026-12-18 16:10
+## Tables running at 2026-12-18 16:20
 
 ```
-NLH  €1/2     6/8 players
-NLH  €1/2     6/8 players
-NLH  €1/2     4/8 players
+NLH  €1/2     8/8 players
+NLH  €1/2     8/8 players
 PLO  €2/2     8/8 players
 ```
-**NLH:** 16 players at 3 tables · **PLO:** 8 players at 1 table
+**NLH:** 16 players at 2 tables · **PLO:** 8 players at 1 table
 
-**Tournaments in play:** Pirates Poker Treasure Christmas Mystery Bounty - Day 1E (NLH, €230, €100 bounty, 178 of 304 left, late reg open, level 7, blinds 600/1200/1200) · Cornelius Jol Turbo Pot Limit Omaha (PLO, €200, 32 of 73 left, late reg open, level 8, blinds 600/1200/1200) · Satellite to PPT ME - Day 1F (NLH, €45, 66 of 91 left, late reg open, level 5, blinds 200/500/500)
+**Tournaments in play:** Pirates Poker Treasure Christmas Mystery Bounty - Day 1E (NLH, €230, €100 bounty, 177 of 307 left, late reg open, level 7, blinds 600/1200/1200) · Cornelius Jol Turbo Pot Limit Omaha (PLO, €200, 29 of 74 left, level 9, blinds 1000/1500/1500) · Satellite to PPT ME - Day 1F (NLH, €45, 63 of 97 left, late reg open, level 5, blinds 200/500/500)
 
 ## Festivals and schedule
 
@@ -80,7 +79,7 @@ Seated players at each game's tables. 0 = that game wasn't running.
 | 13:00 | 5 | 3 | 5 | 2 | 14 | 23 | 25 | 11 |
 | 14:00 | 8 | 6 | 5 | 4 | 20 | 32 | 35 | 16 |
 | 15:00 | 11 | 5 | 6 | 9 | 23 | 39 | 41 | 19 |
-| 16:00 | 12 | 7 | 6 | 14 | 30 | 46 | 41 | 23 |
+| 16:00 | 12 | 7 | 6 | 14 | 29 | 46 | 41 | 23 |
 | 17:00 | 12 | 8 | 7 | 18 | 38 | 53 | 42 | 26 |
 | 18:00 | 11 | 9 | 10 | 21 | 44 | 58 | 41 | 28 |
 | 19:00 | 12 | 10 | 12 | 28 | 51 | 66 | 43 | 32 |
@@ -169,7 +168,7 @@ Seated players at each game's tables. 0 = that game wasn't running.
 | 13:00 | 🟨 69% | 🟥 14% | 🟥 0% | 🟨 36% | 🟥 16% | 🟥 0% | 🟥 3% | 🟥 0% | 320 |
 | 14:00 | 🟩 78% | 🟥 16% | 🟥 0% | 🟨 36% | 🟥 18% | 🟥 0% | 🟥 2% | 🟥 0% | 326 |
 | 15:00 | 🟩 83% | 🟥 21% | 🟥 1% | 🟨 45% | 🟨 26% | 🟥 0% | 🟥 2% | 🟥 0% | 327 |
-| 16:00 | 🟩 89% | 🟥 23% | 🟥 2% | 🟨 48% | 🟨 35% | 🟥 2% | 🟥 3% | 🟥 0% | 328 |
+| 16:00 | 🟩 89% | 🟥 23% | 🟥 2% | 🟨 48% | 🟨 35% | 🟥 2% | 🟥 3% | 🟥 0% | 329 |
 | 17:00 | 🟩 91% | 🟨 25% | 🟥 5% | 🟨 56% | 🟨 45% | 🟥 2% | 🟥 3% | 🟥 0% | 322 |
 | 18:00 | 🟩 98% | 🟨 37% | 🟥 5% | 🟨 58% | 🟨 49% | 🟥 2% | 🟥 3% | 🟥 0% | 326 |
 | 19:00 | 🟩 98% | 🟨 42% | 🟥 4% | 🟨 60% | 🟨 55% | 🟥 2% | 🟥 5% | 🟥 0% | 328 |
@@ -184,9 +183,9 @@ Average seated players per check on each kind of day, in total and for NLH and O
 
 | Days | Dates | Checks | Players | NLH | Omaha | vs normal, same hour |
 |:--|:--|--:|--:|--:|--:|--:|
-| Normal days | 6 Oct – 18 Dec (58 days) | 7754 | 29.3 | 21.3 | 8.0 | +0.0 |
+| Normal days | 6 Oct – 18 Dec (58 days) | 7755 | 29.3 | 21.3 | 8.0 | +0.0 |
 | ↳ with an Omaha tournament on the schedule | 10–23 Oct (3 days) | 428 | 50.5 | 36.7 | 13.8 | +21.6 |
-| ↳ without one | 7 Oct – 18 Dec (54 days) | 7269 | 28.1 | 20.4 | 7.6 | -1.3 |
+| ↳ without one | 7 Oct – 18 Dec (54 days) | 7270 | 28.1 | 20.4 | 7.6 | -1.3 |
 | 🎪 WSOP Super Circuit | 28 Oct – 11 Nov (15 days) | 2150 | 30.4 | 17.6 | 12.7 | +1.5 |
 | 📅 Public holidays | 17 Nov (1 day) | 103 | 13.2 | 13.0 | 0.2 | -22.2 |
 
@@ -199,7 +198,7 @@ Cash players grouped by how many players were still in tournaments at the time. 
 | none | 4937 | 18 | -1 |
 | 1–49 | 2063 | 21 | -19 |
 | 50–149 | 1523 | 41 | +2 |
-| 150 or more | 1328 | 70 | +33 |
+| 150 or more | 1329 | 70 | +33 |
 
 ### Cash games by tournament type
 
@@ -209,20 +208,20 @@ NLH and PLO cash players depending on which tournament games were running. The g
 |:--|--:|--:|--:|--:|--:|
 | none | 4937 | 12 | -2 | 7 | +1 |
 | only NLH tournaments | 4438 | 28 | -0 | 11 | -1 |
-| a PLO tournament | 354 | 50 | +23 | 17 | +5 |
+| a PLO tournament | 355 | 50 | +23 | 17 | +5 |
 | other tournament games | 122 | 40 | +23 | 16 | +9 |
 
 ## All games seen
 
 | Game | Running in | Most often | Last seen |
 |:--|--:|:--|:--|
-| NLH €1/2 | 78% of checks | Sun around 02:00 | 2026-12-18 16:10 |
+| NLH €1/2 | 78% of checks | Sun around 02:00 | 2026-12-18 16:20 |
 | NLH €2/4 | 30% of checks | Sat around 18:00 | 2026-12-17 23:10 |
 | NLH €5/5 | 0% of checks | Mon around 06:00 | 2026-12-14 06:50 |
 | NLH €5/10 | 7% of checks | Sat around 23:00 | 2026-12-15 03:00 |
 | NLH €10/25 | 2% of checks | Thu around 01:00 | 2026-11-08 08:30 |
 | NLH €25/50 | 0% of checks | Fri around 05:00 | 2026-11-07 07:50 |
-| PLO €2/2 | 42% of checks | Sun around 02:00 | 2026-12-18 16:10 |
+| PLO €2/2 | 42% of checks | Sun around 02:00 | 2026-12-18 16:20 |
 | PLO5 €5/5 | 41% of checks | Fri around 20:00 | 2026-12-18 05:20 |
 | PLO6 €5/5 | 0% of checks | Thu around 04:00 | 2026-11-26 04:00 |
 | PLO5 €5/10 | 1% of checks | Sat around 16:00 | 2026-11-09 06:20 |
@@ -241,9 +240,9 @@ The most recent ones. The game is read from the tournament's name.
 
 | Tournament | Game | Buy-in | Entries | Seen |
 |:--|:--|--:|--:|:--|
-| Pirates Poker Treasure Christmas Mystery Bounty - Day 1E | NLH | €230 | 304 | 2026-12-18 11:00 → 12-18 16:10 |
-| Cornelius Jol Turbo Pot Limit Omaha | PLO | €200 | 73 | 2026-12-18 14:00 → 12-18 16:10 |
-| Satellite to PPT ME - Day 1F | NLH | €45 | 91 | 2026-12-18 15:00 → 12-18 16:10 |
+| Pirates Poker Treasure Christmas Mystery Bounty - Day 1E | NLH | €230 | 307 | 2026-12-18 11:00 → 12-18 16:20 |
+| Cornelius Jol Turbo Pot Limit Omaha | PLO | €200 | 74 | 2026-12-18 14:00 → 12-18 16:20 |
+| Satellite to PPT ME - Day 1F | NLH | €45 | 97 | 2026-12-18 15:00 → 12-18 16:20 |
 | Pirates tresure mystery - 1D | NLH | €230 | 170 | 2026-12-17 18:00 → 12-18 03:10 |
 | Satellite to PPT ME - Day 1E | NLH | €45 | 116 | 2026-12-17 21:00 → 12-18 02:30 |
 | Satellite to PPT ME - Day 1D | NLH | €45 | 122 | 2026-12-17 15:00 → 12-17 19:30 |
@@ -261,11 +260,11 @@ The most recent ones. The game is read from the tournament's name.
 
 | Room | Last check | OK in the last 24 h | Most common problem |
 |:--|:--|--:|:--|
-| King's Rozvadov | ✅ 12-18 16:10 | 145 of 145 | · |
-| [King's Prague](KINGS_PRAGUE.md) | ✅ 12-18 16:10 | 145 of 145 | · |
-| [Grand Casino Aš](GRAND_CASINO_AS.md) | ✅ 12-18 16:10 | 145 of 145 | · |
-| [Card Casino Šamorín](CARD_CASINO.md) | ✅ 12-18 16:10 | 145 of 145 | · |
-| [Banco Casino Bratislava](BANCO.md) | ✅ 12-18 16:10 | 142 of 145 | HTTPError: HTTP Error 429: Too Many Requests |
+| King's Rozvadov | ✅ 12-18 16:20 | 145 of 145 | · |
+| [King's Prague](KINGS_PRAGUE.md) | ✅ 12-18 16:20 | 145 of 145 | · |
+| [Grand Casino Aš](GRAND_CASINO_AS.md) | ✅ 12-18 16:20 | 145 of 145 | · |
+| [Card Casino Šamorín](CARD_CASINO.md) | ✅ 12-18 16:20 | 145 of 145 | · |
+| [Banco Casino Bratislava](BANCO.md) | ✅ 12-18 16:20 | 142 of 145 | HTTPError: HTTP Error 429: Too Many Requests |
 | [Olympic Park Tallinn](OLYMPIC_TALLINN.md) | ⚠️ 12-18 16:00 | 0 of 48 | couldn't confirm the page shows the right club |
 | [Olympic Voodoo Riga](OLYMPIC_RIGA.md) | ⚠️ 12-18 16:00 | 0 of 48 | blocked by the site's bot protection |
 | [Olympic Casino Vilnius](OLYMPIC_VILNIUS.md) | ⚠️ 12-18 16:00 | 0 of 48 | blocked by the site's bot protection |
