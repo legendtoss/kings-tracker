@@ -2,14 +2,14 @@
 
 Reads [Grand Casino Aš's live cash games](https://www.grandcasinoas.eu/en/poker/poker-live) every 10 minutes and its [current tournaments](https://www.grandcasinoas.eu/en/poker) every 30 minutes. All times are **Czech time** (same as Poland). Back to [King's](README.md).
 
-**Last check:** 2026-12-18 01:50 — ✅ OK  
-**Last 24 h:** 145 of 145 checks OK, longest gap 0 h 10 min · **Collecting since:** 2026-10-10 (9930 good checks)
+**Last check:** 2026-12-18 02:00 — ✅ OK  
+**Last 24 h:** 145 of 145 checks OK, longest gap 0 h 10 min · **Collecting since:** 2026-10-10 (9931 good checks)
 
-## Cash games at 2026-12-18 01:50
+## Cash games at 2026-12-18 02:00
 
 No cash games listed.
 
-**Tournaments in play at 2026-12-18 01:30:** Thursday 3K (NLH, €60, 4 of 52 left, level 16, blinds 6000/12000/12000)
+**Tournaments in play at 2026-12-18 02:00:** none
 
 ## Festivals and schedule
 
@@ -60,7 +60,7 @@ Average number of running tables (Grand Casino Aš shows which games run, not ho
 |:--|--:|--:|--:|--:|--:|--:|--:|--:|
 | 00:00 | 🟨 33% | 🟥 0% | 🟥 8% | 🟥 0% | 🟥 2% | 🟥 4% | 🟥 4% | 289 |
 | 01:00 | 🟨 29% | 🟥 0% | 🟥 8% | 🟥 0% | 🟥 2% | 🟥 4% | 🟥 2% | 289 |
-| 02:00 | 🟨 29% | 🟥 0% | 🟥 7% | 🟥 0% | 🟥 2% | 🟥 4% | 🟥 2% | 289 |
+| 02:00 | 🟨 29% | 🟥 0% | 🟥 7% | 🟥 0% | 🟥 2% | 🟥 4% | 🟥 2% | 290 |
 | 03:00 | 🟥 24% | 🟥 0% | 🟥 6% | 🟥 1% | 🟥 2% | 🟥 4% | 🟥 1% | 284 |
 | 04:00 | 🟥 24% | 🟥 0% | 🟥 5% | 🟥 1% | 🟥 1% | 🟥 1% | 🟥 0% | 289 |
 | 05:00 | 🟥 19% | 🟥 0% | 🟥 2% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 288 |
@@ -89,9 +89,9 @@ Average running tables per check on each kind of day, in total and for NLH and O
 
 | Days | Dates | Checks | Tables | NLH | Omaha | vs normal, same hour |
 |:--|:--|--:|--:|--:|--:|--:|
-| Normal days | 10 Oct – 18 Dec (49 days) | 6916 | 0.3 | 0.3 | 0.0 | -0.0 |
+| Normal days | 10 Oct – 18 Dec (49 days) | 6917 | 0.3 | 0.3 | 0.0 | -0.0 |
 | ↳ with an Omaha tournament on the schedule | 30 Oct – 27 Nov (3 days) | 432 | 0.7 | 0.6 | 0.0 | +0.4 |
-| ↳ without one | 10 Oct – 18 Dec (46 days) | 6484 | 0.3 | 0.2 | 0.0 | -0.0 |
+| ↳ without one | 10 Oct – 18 Dec (46 days) | 6485 | 0.3 | 0.2 | 0.0 | -0.0 |
 | 🎪 PLO festival | 15–18 Oct (4 days) | 578 | 0.5 | 0.3 | 0.1 | +0.2 |
 | 🎪 GRND festival | 4–15 Nov (12 days) | 1718 | 1.2 | 1.0 | 0.2 | +0.9 |
 | 📅 Public holidays | 28 Oct – 18 Nov (5 days) | 718 | 0.4 | 0.4 | 0.0 | +0.1 |
