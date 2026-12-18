@@ -2573,3 +2573,4 @@
 2026-12-18 21:00,Fri,21,ok,0,1,PLO/NLH [WAITING],1,72,"[{""name"":""Super Seven"",""game"":""NLH"",""status"":""RUNNING"",""left"":72,""entries"":109,""buyin"":80,""prizepool"":7777,""currency"":""EUR"",""level"":11,""blinds"":""2000/4000/4000"",""avg_stack"":116569,""start_stack"":77000,""late_reg_open"":false,""start"":""18.12. 18:00""}]",
 2026-12-18 21:10,Fri,21,ok,0,1,PLO/NLH [WAITING],,,,
 2026-12-18 21:20,Fri,21,ok,0,1,PLO/NLH [WAITING],,,,
+2026-12-18 21:30,Fri,21,ok,1,1,NLH €1/2 [RUNNING]; PLO/NLH [WAITING],1,50,"[{""name"":""Super Seven"",""game"":""NLH"",""status"":""RUNNING"",""left"":50,""entries"":109,""buyin"":80,""prizepool"":7777,""currency"":""EUR"",""level"":13,""blinds"":""3000/6000/6000"",""avg_stack"":167860,""start_stack"":77000,""late_reg_open"":false,""start"":""18.12. 18:00""}]",
