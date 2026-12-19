@@ -2,7 +2,7 @@
 
 Reads [OlyBet's live cash games page](https://olybetpoker.com/ee/en/cash-games/) every 30 minutes (their site has bot protection, so the tracker checks gently and simply records it when a check is refused). All times are **Czech time** (Tallinn is one hour ahead). Back to [King's](README.md).
 
-**Last check:** 2026-12-19 20:30 — ⚠️ error: blocked by the site's bot protection — details in `debug/olympic-tallinn_page.json`  
+**Last check:** 2026-12-19 21:00 — ⚠️ error: couldn't confirm the page shows the right club — details in `debug/olympic-tallinn_page.json`  
 **Last 24 h:** 0 of 49 checks OK, longest gap 0 h 30 min · **Collecting since:** 2026-10-10 (273 good checks)
 
 **Club:** Olympic Park Casino
@@ -13,7 +13,7 @@ No tables were running.
 
 **Waiting lists:** 6 players · **All games listed:** NLH €1/3 (closed): 0 tables, 0/0 players, 3 waiting PLO/PLO5 €1/3 (closed): 0 tables, 0/0 players, 2 waiting PLO €5/5 (closed): 0 tables, 0/0 players, 0 waiting NLH €5/5 (closed): 0 tables, 0/0 players, 1 waiting
 
-**Tournaments on their site at 2026-12-19 06:00:** live 12:00 Olympic Park Casino 12 SAT OR CASH HIGH ROLLER €1,100 - 131K 20,000 €200 13:00 Olympic Park Casino 6 UDSO MAIN EVENT Day 2 50,000 €550 14:00 Olympic Park Casino 13 UDSO CUP Day 1 30,000 €400 18:00 Olympic Park Casino 14 UDSO HIGH ROLLER Day 1 40,000 €1,100
+**Tournaments on their site at 2026-12-19 21:00:** live 13:00 Olympic Park Casino 6 UDSO MAIN EVENT Day 2 50,000 €550 13:00 Olympic Park Casino 12 SAT OR CASH HIGH ROLLER €1,100 - 131K 20,000 €200 14:00 Olympic Park Casino 13 UDSO CUP Day 1 30,000 €400 19:00 Olympic Park Casino 14 UDSO HIGH ROLLER Day 1 40,000 €1,100
 
 ## Festivals and schedule
 
