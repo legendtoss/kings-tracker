@@ -2,10 +2,10 @@
 
 Reads [Card Casino's live cash-game list](https://www.cardcasino.sk/en/cashgames/) together with King's, about every 10 minutes. All times are **Czech time** (same as Poland and Slovakia). Back to [King's](README.md).
 
-**Last check:** 2026-12-19 04:00 — ✅ OK (page, via browser)  
-**Last 24 h:** 145 of 145 checks OK, longest gap 0 h 10 min · **Collecting since:** 2026-10-10 (8879 good checks)
+**Last check:** 2026-12-19 04:10 — ✅ OK (page, via browser)  
+**Last 24 h:** 145 of 145 checks OK, longest gap 0 h 10 min · **Collecting since:** 2026-10-10 (8880 good checks)
 
-## Tables running at 2026-12-19 04:00
+## Tables running at 2026-12-19 04:10
 
 No tables were running.
 
@@ -98,7 +98,7 @@ Seated players at each game's tables. 0 = that game wasn't running.
 | 01:00 | 🟨 48% | 🟥 24% | 🟥 9% | 🟥 20% | 🟥 16% | 🟥 1% | 🟥 4% | 🟥 2% | 279 |
 | 02:00 | 🟨 41% | 🟥 23% | 🟥 10% | 🟥 19% | 🟥 15% | 🟥 2% | 🟥 4% | 🟥 2% | 291 |
 | 03:00 | 🟨 34% | 🟥 21% | 🟥 12% | 🟥 14% | 🟥 13% | 🟥 2% | 🟥 3% | 🟥 2% | 283 |
-| 04:00 | 🟨 25% | 🟥 17% | 🟥 11% | 🟥 10% | 🟥 11% | 🟥 2% | 🟥 4% | 🟥 2% | 270 |
+| 04:00 | 🟨 25% | 🟥 17% | 🟥 11% | 🟥 10% | 🟥 11% | 🟥 2% | 🟥 4% | 🟥 2% | 271 |
 | 05:00 | 🟥 16% | 🟥 13% | 🟥 5% | 🟥 6% | 🟥 7% | 🟥 2% | 🟥 2% | 🟥 1% | 282 |
 | 06:00 | 🟥 8% | 🟥 12% | 🟥 4% | 🟥 3% | 🟥 6% | 🟥 2% | 🟥 2% | 🟥 3% | 275 |
 | 07:00 | 🟥 4% | 🟥 9% | 🟥 4% | 🟥 2% | 🟥 6% | 🟥 2% | 🟥 2% | 🟥 2% | 271 |
@@ -125,7 +125,7 @@ Average seated players per check on each kind of day, in total and for NLH and O
 
 | Days | Dates | Checks | Players | NLH | Omaha | vs normal, same hour |
 |:--|:--|--:|--:|--:|--:|--:|
-| Normal days | 12 Oct – 19 Dec (54 days) | 6740 | 6.0 | 4.6 | 1.2 | +0.0 |
+| Normal days | 12 Oct – 19 Dec (54 days) | 6741 | 6.0 | 4.6 | 1.2 | +0.0 |
 | 💵 Cash game days: NLH/PLO/PLO5 from €10/20 | 10–11 Oct (2 days) | 240 | 11.9 | 6.2 | 5.7 | +6.5 |
 | 🎪 Main Event week | 20–25 Oct (6 days) | 771 | 8.5 | 7.0 | 1.4 | +2.4 |
 | 💵 Cash game days: NLH/PLO €5/5 | 26 Nov – 1 Dec (6 days) | 750 | 7.5 | 5.8 | 1.4 | +1.5 |
