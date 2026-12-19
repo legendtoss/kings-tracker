@@ -2715,3 +2715,4 @@
 2026-12-19 20:40,Sat,20,ok,0,1,PLO/NLH [WAITING],,,,
 2026-12-19 20:50,Sat,20,ok,0,1,PLO/NLH [WAITING],,,,
 2026-12-19 21:00,Sat,21,ok,0,1,PLO/NLH [WAITING],1,81,"[{""name"":""Classic Deepstack"",""game"":""NLH"",""status"":""RUNNING"",""left"":81,""entries"":136,""buyin"":80,""prizepool"":10000,""currency"":""EUR"",""level"":9,""blinds"":""800/1600/1600"",""avg_stack"":67160,""start_stack"":40000,""late_reg_open"":false,""start"":""19.12. 17:00""}]",
+2026-12-19 21:10,Sat,21,ok,1,1,NLH €1/2 [RUNNING]; PLO/NLH [WAITING],,,,
