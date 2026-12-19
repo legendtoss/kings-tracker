@@ -1,5 +1,5 @@
 {
- "saved_on": "2026-12-19",
+ "saved_on": "2026-12-20",
  "records": 1,
  "fields": [
   "gameProfile",
@@ -15,10 +15,10 @@
  "sample": [
   {
    "status": "PLAYING",
-   "startTime": "2026-12-18T22:17:34",
-   "startPlayingTime": "2026-12-18T22:24:25",
+   "startTime": "2026-12-19T23:13:18",
+   "startPlayingTime": "2026-12-19T23:41:11",
    "seatCount": 8,
-   "playerCount": 5,
+   "playerCount": 8,
    "gameType": {
     "id": 10,
     "name": "No Limit Holdem"
