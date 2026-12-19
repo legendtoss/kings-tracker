@@ -2,16 +2,16 @@
 
 Reads [Grand Casino Aš's live cash games](https://www.grandcasinoas.eu/en/poker/poker-live) every 10 minutes and its [current tournaments](https://www.grandcasinoas.eu/en/poker) every 30 minutes. All times are **Czech time** (same as Poland). Back to [King's](README.md).
 
-**Last check:** 2026-12-19 19:50 — ✅ OK  
-**Last 24 h:** 145 of 145 checks OK, longest gap 0 h 10 min · **Collecting since:** 2026-10-10 (10182 good checks)
+**Last check:** 2026-12-19 20:00 — ✅ OK  
+**Last 24 h:** 145 of 145 checks OK, longest gap 0 h 10 min · **Collecting since:** 2026-10-10 (10183 good checks)
 
-## Cash games at 2026-12-19 19:50
+## Cash games at 2026-12-19 20:00
 
 ```
 PLO/NLH           waiting
 ```
 
-**Tournaments in play at 2026-12-19 19:30:** Classic Deepstack (NLH, €80, 88 of 113 left, late reg open, level 6, blinds 400/800/800)
+**Tournaments in play at 2026-12-19 20:00:** Classic Deepstack (NLH, €80, 82 of 122 left, late reg open, level 8, blinds 600/1200/1200)
 
 ## Festivals and schedule
 
@@ -80,7 +80,7 @@ Average number of running tables (Grand Casino Aš shows which games run, not ho
 | 17:00 | 🟥 4% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 297 |
 | 18:00 | 🟥 7% | 🟥 0% | 🟥 2% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 299 |
 | 19:00 | 🟥 13% | 🟥 0% | 🟥 4% | 🟥 0% | 🟥 0% | 🟥 1% | 🟥 0% | 301 |
-| 20:00 | 🟥 17% | 🟥 0% | 🟥 2% | 🟥 0% | 🟥 0% | 🟥 2% | 🟥 0% | 294 |
+| 20:00 | 🟥 17% | 🟥 0% | 🟥 2% | 🟥 0% | 🟥 0% | 🟥 2% | 🟥 0% | 295 |
 | 21:00 | 🟥 23% | 🟥 0% | 🟥 5% | 🟥 0% | 🟥 0% | 🟥 2% | 🟥 3% | 295 |
 | 22:00 | 🟨 29% | 🟥 0% | 🟥 6% | 🟥 0% | 🟥 0% | 🟥 2% | 🟥 4% | 295 |
 | 23:00 | 🟨 34% | 🟥 0% | 🟥 8% | 🟥 0% | 🟥 0% | 🟥 3% | 🟥 3% | 295 |
@@ -91,9 +91,9 @@ Average running tables per check on each kind of day, in total and for NLH and O
 
 | Days | Dates | Checks | Tables | NLH | Omaha | vs normal, same hour |
 |:--|:--|--:|--:|--:|--:|--:|
-| Normal days | 10 Oct – 19 Dec (50 days) | 7168 | 0.3 | 0.3 | 0.0 | +0.0 |
+| Normal days | 10 Oct – 19 Dec (50 days) | 7169 | 0.3 | 0.3 | 0.0 | +0.0 |
 | ↳ with an Omaha tournament on the schedule | 30 Oct – 27 Nov (3 days) | 432 | 0.7 | 0.6 | 0.0 | +0.4 |
-| ↳ without one | 10 Oct – 19 Dec (47 days) | 6736 | 0.3 | 0.2 | 0.0 | -0.0 |
+| ↳ without one | 10 Oct – 19 Dec (47 days) | 6737 | 0.3 | 0.2 | 0.0 | -0.0 |
 | 🎪 PLO festival | 15–18 Oct (4 days) | 578 | 0.5 | 0.3 | 0.1 | +0.2 |
 | 🎪 GRND festival | 4–15 Nov (12 days) | 1718 | 1.2 | 1.0 | 0.2 | +0.9 |
 | 📅 Public holidays | 28 Oct – 18 Nov (5 days) | 718 | 0.4 | 0.4 | 0.0 | +0.1 |
@@ -104,7 +104,7 @@ The most recent ones. The game is read from the tournament's name.
 
 | Tournament | Game | Buy-in | Entries | Seen |
 |:--|:--|--:|--:|:--|
-| Classic Deepstack | NLH | €80 | 143 | 2026-10-17 18:00 → 12-19 19:30 |
+| Classic Deepstack | NLH | €80 | 143 | 2026-10-17 18:00 → 12-19 20:00 |
 | Noon Turbo | NLH | €50 | 57 | 2026-10-17 13:00 → 12-19 17:00 |
 | Super Seven | NLH | €80 | 109 | 2026-12-18 18:00 → 12-19 01:30 |
 | Thursday 3K | NLH | €60 | 64 | 2026-10-15 20:00 → 12-18 01:30 |
