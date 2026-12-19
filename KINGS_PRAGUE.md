@@ -2,17 +2,17 @@
 
 Prague's tables come in the same King's data feed as Rozvadov's, so they're read at every check (about every 10 minutes) without any extra visits, together with Prague's tournament clocks. All times are **Czech time** (same as Poland). Back to [King's Rozvadov](README.md).
 
-**Last check:** 2026-12-19 23:40 — ✅ OK  
-**Last 24 h:** 145 of 145 checks OK, longest gap 0 h 10 min · **Collecting since:** 2026-10-17 (8859 good checks)
+**Last check:** 2026-12-19 23:50 — ✅ OK  
+**Last 24 h:** 145 of 145 checks OK, longest gap 0 h 10 min · **Collecting since:** 2026-10-17 (8860 good checks)
 
-## Tables running at 2026-12-19 23:40
+## Tables running at 2026-12-19 23:50
 
 ```
-NLH  €2/4     5/8 players
+NLH  €2/4     8/8 players
 ```
-**NLH:** 5 players at 1 table
+**NLH:** 8 players at 1 table
 
-**Tournaments in play:** ČPT Česká Pokerová Tour at King's - Day 1B (NLH, €200, 28 of 95 left, late reg open, level 10, blinds 1000/2500/2500)
+**Tournaments in play:** ČPT Česká Pokerová Tour at King's - Day 1B (NLH, €200, 29 of 96 left, late reg open, level 10, blinds 1000/2500/2500)
 
 ## Festivals and schedule
 
@@ -61,7 +61,7 @@ Seated players at each game's tables. 0 = that game wasn't running.
 | 20:00 | 0 | 1 | 0 | 0 | 0 | 2 | 2 | 1 |
 | 21:00 | 0 | 2 | 0 | 1 | 3 | 3 | 2 | 2 |
 | 22:00 | 2 | 3 | 1 | 2 | 5 | 5 | 2 | 3 |
-| 23:00 | 3 | 3 | 2 | 2 | 7 | 5 | 2 | 3 |
+| 23:00 | 3 | 3 | 2 | 2 | 7 | 5 | 2 | 4 |
 
 ## How often each game was running, by hour (all days)
 
@@ -92,7 +92,7 @@ Seated players at each game's tables. 0 = that game wasn't running.
 | 20:00 | 🟥 20% | 🟥 0% | 🟥 0% | 🟥 0% | 299 |
 | 21:00 | 🟨 34% | 🟥 0% | 🟥 1% | 🟥 0% | 297 |
 | 22:00 | 🟨 49% | 🟥 0% | 🟥 1% | 🟥 2% | 298 |
-| 23:00 | 🟨 52% | 🟥 0% | 🟥 3% | 🟥 2% | 297 |
+| 23:00 | 🟨 52% | 🟥 0% | 🟥 3% | 🟥 2% | 298 |
 
 ## Festivals, holidays and normal days
 
@@ -100,7 +100,7 @@ Average seated players per check on each kind of day, in total and for NLH and O
 
 | Days | Dates | Checks | Players | NLH | Omaha | vs normal, same hour |
 |:--|:--|--:|--:|--:|--:|--:|
-| Normal days | 17 Oct – 19 Dec (50 days) | 6886 | 0.8 | 0.8 | 0.1 | +0.0 |
+| Normal days | 17 Oct – 19 Dec (50 days) | 6887 | 0.8 | 0.8 | 0.1 | +0.0 |
 | 🎪 EPT Prague | 2–13 Dec (12 days) | 1726 | 68.5 | 31.4 | 37.2 | +67.7 |
 | 📅 Public holidays | 28 Oct – 17 Nov (2 days) | 247 | 0.0 | 0.0 | 0.0 | -0.9 |
 
@@ -109,7 +109,7 @@ Average seated players per check on each kind of day, in total and for NLH and O
 | Game | Running in | Most often | Last seen |
 |:--|--:|:--|:--|
 | NLH €1/2 | 0% of checks | Wed around 23:00 | 2026-12-09 23:40 |
-| NLH €2/4 | 10% of checks | Fri around 23:00 | 2026-12-19 23:40 |
+| NLH €2/4 | 10% of checks | Fri around 23:00 | 2026-12-19 23:50 |
 | NLH €2/5 | 14% of checks | Wed around 15:00 | 2026-12-13 06:10 |
 | NLH €5/10 | 10% of checks | Sat around 02:00 | 2026-12-14 00:10 |
 | NLH €10/25 | 3% of checks | Thu around 06:00 | 2026-12-11 23:10 |
@@ -143,7 +143,7 @@ The most recent ones. The game is read from the tournament's name.
 
 | Tournament | Game | Buy-in | Entries | Seen |
 |:--|:--|--:|--:|:--|
-| ČPT Česká Pokerová Tour at King's - Day 1B | NLH | €200 | 101 | 2026-10-31 16:10 → 12-19 23:40 |
+| ČPT Česká Pokerová Tour at King's - Day 1B | NLH | €200 | 101 | 2026-10-31 16:10 → 12-19 23:50 |
 | Satellite to ČPT 1 Million - Day 1B | NLH | €30 | 88 | 2026-10-31 13:10 → 12-19 16:10 |
 | ČPT Česká Pokerová Tour at King's - Day 1A SPEED | NLH | €200 | 56 | 2026-10-30 19:10 → 12-19 03:00 |
 | Satellite to ČPT 1 Million - Day 1A | NLH | €30 | 83 | 2026-10-30 16:10 → 12-18 19:30 |
