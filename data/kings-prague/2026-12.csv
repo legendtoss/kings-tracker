@@ -2799,3 +2799,4 @@
 2026-12-20 10:40,Sun,10,ok,0,0,,0,0,,
 2026-12-20 10:50,Sun,10,ok,0,0,,0,0,,
 2026-12-20 11:00,Sun,11,ok,0,0,,1,7,ČPT Česká Pokerová Tour at King's - Day 1C TURBO 7/7 [REGISTRATION_OPEN],"[{""name"":""ČPT Česká Pokerová Tour at King's - Day 1C TURBO"",""game"":""NLH"",""status"":""REGISTRATION_OPEN"",""left"":7,""entries"":7,""buyin"":200,""fee"":0,""prizepool"":40000,""currency"":""EUR"",""avg_stack"":50000,""start_stack"":50000,""late_reg_open"":true,""late_reg_until_level"":10,""start"":""2026-12-20T11:00""}]"
+2026-12-20 11:10,Sun,11,ok,0,0,,1,8,ČPT Česká Pokerová Tour at King's - Day 1C TURBO 8/8,"[{""name"":""ČPT Česká Pokerová Tour at King's - Day 1C TURBO"",""game"":""NLH"",""status"":""RUNNING"",""left"":8,""entries"":8,""buyin"":200,""fee"":0,""prizepool"":40000,""currency"":""EUR"",""level"":1,""blinds"":""100/200/200"",""avg_stack"":50000,""start_stack"":50000,""late_reg_open"":true,""late_reg_until_level"":10,""start"":""2026-12-20T11:05""}]"
