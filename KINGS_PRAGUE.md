@@ -2,10 +2,10 @@
 
 Prague's tables come in the same King's data feed as Rozvadov's, so they're read at every check (about every 10 minutes) without any extra visits, together with Prague's tournament clocks. All times are **Czech time** (same as Poland). Back to [King's Rozvadov](README.md).
 
-**Last check:** 2026-12-21 00:20 — ✅ OK  
-**Last 24 h:** 140 of 140 checks OK, longest gap 0 h 20 min · **Collecting since:** 2026-10-17 (9002 good checks)
+**Last check:** 2026-12-21 00:30 — ✅ OK  
+**Last 24 h:** 140 of 140 checks OK, longest gap 0 h 20 min · **Collecting since:** 2026-10-17 (9003 good checks)
 
-## Tables running at 2026-12-21 00:20
+## Tables running at 2026-12-21 00:30
 
 No tables were running.
 
@@ -35,7 +35,7 @@ Seated players at each game's tables. 0 = that game wasn't running.
 
 | Hour | Mon | Tue | Wed | Thu | Fri | Sat | Sun | All days |
 |:--|--:|--:|--:|--:|--:|--:|--:|--:|
-| 00:00 | 2 | 3 | 1 | 2 | 2 | 7 | 6 | 3 |
+| 00:00 | 1 | 3 | 1 | 2 | 2 | 7 | 6 | 3 |
 | 01:00 | 1 | 2 | 1 | 2 | 2 | 6 | 4 | 3 |
 | 02:00 | 1 | 1 | 0 | 1 | 1 | 3 | 2 | 1 |
 | 03:00 | 1 | 0 | 0 | 1 | 0 | 1 | 0 | 0 |
@@ -66,7 +66,7 @@ Seated players at each game's tables. 0 = that game wasn't running.
 
 | Hour | NLH €2/4 | NLH €5/10 | PLO €2/2 | PLO5 €5/5 | Checks |
 |:--|--:|--:|--:|--:|--:|
-| 00:00 | 🟨 47% | 🟥 1% | 🟥 4% | 🟥 2% | 301 |
+| 00:00 | 🟨 47% | 🟥 1% | 🟥 4% | 🟥 2% | 302 |
 | 01:00 | 🟨 38% | 🟥 0% | 🟥 3% | 🟥 2% | 300 |
 | 02:00 | 🟥 21% | 🟥 1% | 🟥 0% | 🟥 3% | 307 |
 | 03:00 | 🟥 7% | 🟥 0% | 🟥 0% | 🟥 1% | 297 |
@@ -97,7 +97,7 @@ Average seated players per check on each kind of day, in total and for NLH and O
 
 | Days | Dates | Checks | Players | NLH | Omaha | vs normal, same hour |
 |:--|:--|--:|--:|--:|--:|--:|
-| Normal days | 17 Oct – 21 Dec (52 days) | 7029 | 0.8 | 0.7 | 0.1 | +0.0 |
+| Normal days | 17 Oct – 21 Dec (52 days) | 7030 | 0.8 | 0.7 | 0.1 | +0.0 |
 | 🎪 EPT Prague | 2–13 Dec (12 days) | 1726 | 68.5 | 31.4 | 37.2 | +67.7 |
 | 📅 Public holidays | 28 Oct – 17 Nov (2 days) | 247 | 0.0 | 0.0 | 0.0 | -0.9 |
 
