@@ -1,6 +1,6 @@
 {
- "saved_on": "2026-12-21",
- "records": 6,
+ "saved_on": "2026-12-22",
+ "records": 3,
  "fields": [
   "activePause",
   "activePlayers",
@@ -49,524 +49,93 @@
  ],
  "sample": [
   {
-   "referenceTime": "2026-12-21T00:00:18.274",
-   "name": "Pirates mystery ME  - DAY 2",
-   "fullName": "Pirates mystery ME  - DAY 2",
-   "tournamentName": "Pirates mystery ME ",
-   "notes": "All players ITM and Mystery Bounty phase",
-   "color": "#b71c1c",
-   "background": "kings_cards_with_chips.jpg",
+   "referenceTime": "2026-12-22T00:00:27.175",
+   "name": "CPM Christmas Edit. - Day 1A",
+   "fullName": "CPM Christmas Edit. - Day 1A",
+   "tournamentName": "CPM Christmas Edit.",
+   "notes": "15% ITM min cash 300€ • played till 10%",
+   "color": "#880e4f",
+   "background": "all_in_kings.jpg",
    "status": "RUNNING",
    "isPaused": false,
    "currency": "EUR",
-   "effectivePrizePool": 1000000,
+   "effectivePrizePool": 400000,
    "guaranteeInEffect": true,
    "overlay": null,
-   "reEntryMaxCount": 0,
+   "reEntryMaxCount": null,
    "startingStack": 50000,
    "openRegistration": false,
-   "lateRegistrationUntilLevel": null,
-   "expectedLastLevel": 28,
-   "start": "2026-12-20T17:21:23",
-   "pausedSeconds": 77,
-   "pausedMillis": 77043,
-   "flightGameTimeDelta": -77043,
-   "stickerText": "♠♥♦♣ 10x KINGS MILLION EUROPEAN POKER PACKAGES (3500€) included in prizepool ♠♥♦♣ All qualifiers in DAY 2 are ITM ♥♦♣♠ Play down to last 24 players or end of level 28",
-   "totalEntries": 3039,
-   "activePlayers": 64,
-   "totalChipCount": 151950000,
-   "averageStack": 2374219,
-   "nextBreakStart": "2026-12-21T00:28:40.894",
-   "nextBreakSeconds": 900,
-   "entryValue": 230,
-   "serviceFee": 0,
-   "bountyValue": 100,
-   "payoutPositions": [
-    {
-     "from": 1,
-     "to": 1,
-     "amount": 76500,
-     "label": "3500€ package"
-    },
-    {
-     "from": 2,
-     "to": 2,
-     "amount": 46500,
-     "label": "3500€ package"
-    },
-    {
-     "from": 3,
-     "to": 3,
-     "amount": 32500,
-     "label": "3500€ package"
-    },
-    {
-     "from": 4,
-     "to": 4,
-     "amount": 23700,
-     "label": "3500€ package"
-    },
-    {
-     "from": 5,
-     "to": 5,
-     "amount": 17500,
-     "label": "3500€ package"
-    },
-    {
-     "from": 6,
-     "to": 6,
-     "amount": 13000,
-     "label": "3500€ package"
-    },
-    {
-     "from": 7,
-     "to": 7,
-     "amount": 9600,
-     "label": "3500€ package"
-    },
-    {
-     "from": 8,
-     "to": 8,
-     "amount": 7025,
-     "label": "3500€ package"
-    },
-    {
-     "from": 9,
-     "to": 9,
-     "amount": 5150,
-     "label": "3500€ package"
-    },
-    {
-     "from": 10,
-     "to": 10,
-     "amount": 3760,
-     "label": "3500€ package"
-    },
-    {
-     "from": 11,
-     "to": 11,
-     "amount": 3760,
-     "label": null
-    },
-    {
-     "from": 12,
-     "to": 15,
-     "amount": 2740,
-     "label": null
-    },
-    {
-     "from": 16,
-     "to": 20,
-     "amount": 1960,
-     "label": null
-    },
-    {
-     "from": 21,
-     "to": 27,
-     "amount": 1380,
-     "label": null
-    },
-    {
-     "from": 28,
-     "to": 35,
-     "amount": 945,
-     "label": null
-    },
-    {
-     "from": 36,
-     "to": 62,
-     "amount": 620,
-     "label": null
-    },
-    {
-     "from": 63,
-     "to": 64,
-     "amount": 405,
-     "label": null
-    }
-   ],
-   "currentLevel": {
-    "start": "2026-12-20T23:48:40.894",
-    "gameEnd": "2026-12-21T00:28:40.894",
-    "levelEnd": "2026-12-21T00:43:40.894",
-    "sb": 40000,
-    "bb": 80000,
-    "number": 24,
-    "limits": null,
-    "gameSeconds": 2400,
-    "breakSeconds": 900,
-    "ante": 80000
-   },
-   "nextLevels": [
-    {
-     "sb": 50000,
-     "bb": 100000,
-     "number": 25,
-     "limits": null,
-     "gameSeconds": 2400,
-     "breakSeconds": 0,
-     "ante": 100000
-    },
-    {
-     "sb": 60000,
-     "bb": 120000,
-     "number": 26,
-     "limits": null,
-     "gameSeconds": 2400,
-     "breakSeconds": 0,
-     "ante": 120000
-    }
-   ],
-   "softPauseEnd": null,
-   "activePause": null,
-   "plannedEnd": null,
-   "winningStructureType": "STANDARD",
-   "levelCount": 28,
-   "reEntryCountLimit": 0,
-   "subName": "All players ITM and Mystery Bounty phase",
-   "availableTickets": {
-    "buyIn": 230,
-    "serviceFee": 0,
-    "addon": null,
-    "rebuy": null,
-    "addOnLimit": null,
-    "reBuyLimit": null
-   },
-   "tournament_id": 13905
-  },
-  {
-   "referenceTime": "2026-12-21T00:00:18.434",
-   "name": "Captain Morgan HR - Day 1",
-   "fullName": "Captain Morgan HR - Day 1",
-   "tournamentName": "Captain Morgan HR",
-   "notes": "played till ITM",
-   "color": "#33691e",
-   "background": "kings_cards_with_chips_2.jpg",
-   "status": "RUNNING",
-   "isPaused": false,
-   "currency": "EUR",
-   "effectivePrizePool": 88638,
-   "guaranteeInEffect": false,
-   "overlay": null,
-   "reEntryMaxCount": 2,
-   "startingStack": 100000,
-   "openRegistration": true,
-   "lateRegistrationUntilLevel": 9,
-   "expectedLastLevel": 13,
-   "start": "2026-12-20T18:00:07",
+   "lateRegistrationUntilLevel": 10,
+   "expectedLastLevel": 45,
+   "start": "2026-12-21T18:00:35",
    "pausedSeconds": 0,
    "pausedMillis": 0,
    "flightGameTimeDelta": 0,
-   "stickerText": "♠♥♦♣ Day 1 we're playing until ITM ♠♥♦♣",
-   "totalEntries": 158,
-   "activePlayers": 70,
-   "totalChipCount": 15800000,
-   "averageStack": 225714,
-   "nextBreakStart": "2026-12-21T00:55:07.417",
+   "stickerText": "♠♥♦♣ 10x KINGS MILLION EUROPEAN POKER PACKAGES (3500€) included in prizepool ♠♥♦♣\n\n15% of players ITM (min. cash 300€) ♠♥♦♣\n\nDay 1 is played down to the last 10% of the field ♠♥♦♣\n\nThe tournament is played as a multi-stack format – if you play multiple flights, only your biggest stack advances to DAY 2 ♠♥♦♣\n\nChipleader of the flight will receive a bonus King's Million European Poker Championship Super Main Event ticket (1.150€) ♦♣♠♥",
+   "totalEntries": 122,
+   "activePlayers": 39,
+   "totalChipCount": 6100000,
+   "averageStack": 156410,
+   "nextBreakStart": "2026-12-22T00:40:35.198",
    "nextBreakSeconds": 900,
-   "entryValue": 660,
+   "entryValue": 150,
    "serviceFee": 0,
    "bountyValue": null,
    "payoutPositions": null,
    "currentLevel": {
-    "start": "2026-12-20T23:35:07.417",
-    "gameEnd": "2026-12-21T00:15:07.417",
-    "levelEnd": "2026-12-21T00:15:07.417",
-    "sb": 2500,
-    "bb": 5000,
-    "number": 8,
-    "limits": null,
-    "gameSeconds": 2400,
+    "start": "2026-12-21T23:40:35.198",
+    "gameEnd": "2026-12-22T00:10:35.198",
+    "levelEnd": "2026-12-22T00:10:35.198",
+    "sb": 2000,
+    "bb": 4000,
+    "number": 11,
+    "gameSeconds": 1800,
     "breakSeconds": 0,
-    "ante": 5000
+    "limits": null,
+    "ante": 4000
    },
    "nextLevels": [
+    {
+     "sb": 2500,
+     "bb": 5000,
+     "number": 12,
+     "gameSeconds": 1800,
+     "breakSeconds": 900,
+     "limits": null,
+     "ante": 5000
+    },
     {
      "sb": 3000,
      "bb": 6000,
-     "number": 9,
+     "number": 13,
+     "gameSeconds": 1800,
+     "breakSeconds": 0,
      "limits": null,
-     "gameSeconds": 2400,
-     "breakSeconds": 900,
      "ante": 6000
-    },
-    {
-     "sb": 4000,
-     "bb": 8000,
-     "number": 10,
-     "limits": null,
-     "gameSeconds": 2400,
-     "breakSeconds": 0,
-     "ante": 8000
     }
    ],
    "softPauseEnd": null,
    "activePause": null,
    "plannedEnd": null,
    "winningStructureType": "STANDARD",
-   "levelCount": 13,
-   "reEntryCountLimit": 2,
-   "subName": "played till ITM",
+   "levelCount": 45,
+   "reEntryCountLimit": null,
+   "subName": "15% ITM min cash 300€ • played till 10%",
    "availableTickets": {
-    "buyIn": 660,
+    "buyIn": 150,
     "serviceFee": 0,
     "addon": null,
     "rebuy": null,
     "addOnLimit": null,
     "reBuyLimit": null
    },
-   "tournament_id": 13921
+   "tournament_id": 13937
   },
   {
-   "referenceTime": "2026-12-21T00:00:01.404",
-   "name": "Pirates Poker Treasure Christmas Mystery Bounty - Final Day",
-   "fullName": "Pirates Poker Treasure Christmas Mystery Bounty - Final Day",
-   "tournamentName": "Pirates Poker Treasure Christmas Mystery Bounty",
-   "notes": "",
-   "color": "#4a148c",
-   "background": "chips_with_cards.jpg",
-   "status": "READY_FOR_PUBLICATION",
-   "isPaused": false,
-   "currency": "EUR",
-   "effectivePrizePool": 1000000,
-   "guaranteeInEffect": true,
-   "overlay": null,
-   "reEntryMaxCount": 0,
-   "startingStack": 50000,
-   "openRegistration": false,
-   "lateRegistrationUntilLevel": null,
-   "expectedLastLevel": null,
-   "start": "2026-12-21T14:00:00",
-   "pausedSeconds": null,
-   "pausedMillis": null,
-   "flightGameTimeDelta": null,
-   "stickerText": "\n♠♥♦♣ 10x KINGS MILLION EUROPEAN POKER PACKAGES (3500€) included in prizepool ♠♥♦♣\n\n15% of players ITM (min. cash 360€) ♠♥♦♣\n\nDay 1 is played down to the last 10% of the field ♠♥♦♣\n\n100€ goes in the Mystery Bounty prizepool ♠♥♦♣\n\nThe tournament is played as a multi-stack format – if you play multiple flights, only your biggest stack advances to DAY 2 ♠♥♦♣\n\nChipleader of the flight will receive a bonus King's Million European Poker Championship Super Main Event ticket (1.150€) ♦♣♠♥",
-   "totalEntries": 0,
-   "activePlayers": 0,
-   "totalChipCount": 0,
-   "averageStack": 0,
-   "nextBreakStart": null,
-   "nextBreakSeconds": null,
-   "entryValue": 230,
-   "serviceFee": 0,
-   "bountyValue": 100,
-   "payoutPositions": [
-    {
-     "from": 1,
-     "to": 1,
-     "amount": 76500,
-     "label": "3500€ package"
-    },
-    {
-     "from": 2,
-     "to": 2,
-     "amount": 46500,
-     "label": "3500€ package"
-    },
-    {
-     "from": 3,
-     "to": 3,
-     "amount": 32500,
-     "label": "3500€ package"
-    },
-    {
-     "from": 4,
-     "to": 4,
-     "amount": 23700,
-     "label": "3500€ package"
-    },
-    {
-     "from": 5,
-     "to": 5,
-     "amount": 17500,
-     "label": "3500€ package"
-    },
-    {
-     "from": 6,
-     "to": 6,
-     "amount": 13000,
-     "label": "3500€ package"
-    },
-    {
-     "from": 7,
-     "to": 7,
-     "amount": 9600,
-     "label": "3500€ package"
-    },
-    {
-     "from": 8,
-     "to": 8,
-     "amount": 7025,
-     "label": "3500€ package"
-    },
-    {
-     "from": 9,
-     "to": 9,
-     "amount": 5150,
-     "label": "3500€ package"
-    },
-    {
-     "from": 10,
-     "to": 10,
-     "amount": 3760,
-     "label": "3500€ package"
-    },
-    {
-     "from": 11,
-     "to": 11,
-     "amount": 3760,
-     "label": null
-    },
-    {
-     "from": 12,
-     "to": 15,
-     "amount": 2740,
-     "label": null
-    },
-    {
-     "from": 16,
-     "to": 20,
-     "amount": 1960,
-     "label": null
-    },
-    {
-     "from": 21,
-     "to": 27,
-     "amount": 1380,
-     "label": null
-    },
-    {
-     "from": 28,
-     "to": 35,
-     "amount": 945,
-     "label": null
-    },
-    {
-     "from": 36,
-     "to": 62,
-     "amount": 620,
-     "label": null
-    },
-    {
-     "from": 63,
-     "to": 64,
-     "amount": 405,
-     "label": null
-    }
-   ],
-   "currentLevel": null,
-   "nextLevels": [
-    {
-     "sb": 100000,
-     "bb": 250000,
-     "number": 29,
-     "limits": null,
-     "gameSeconds": 2400,
-     "breakSeconds": 0,
-     "ante": 250000
-    },
-    {
-     "sb": 150000,
-     "bb": 300000,
-     "number": 30,
-     "limits": null,
-     "gameSeconds": 3600,
-     "breakSeconds": 0,
-     "ante": 300000
-    }
-   ],
-   "softPauseEnd": null,
-   "activePause": null,
-   "plannedEnd": null,
-   "winningStructureType": "STANDARD",
-   "levelCount": null,
-   "reEntryCountLimit": 0,
-   "availableTickets": {
-    "buyIn": 230,
-    "serviceFee": 0,
-    "addon": null,
-    "rebuy": null,
-    "addOnLimit": null,
-    "reBuyLimit": null
-   },
-   "tournament_id": 13906
-  },
-  {
-   "referenceTime": "2026-12-21T00:00:01.566",
-   "name": "Captain Morgan High Roller - Final Day",
-   "fullName": "Captain Morgan High Roller - Final Day",
-   "tournamentName": "Captain Morgan High Roller",
-   "notes": "",
-   "color": "#4a148c",
-   "background": "wsop_dealer.jpg",
-   "status": "READY_FOR_PUBLICATION",
-   "isPaused": false,
-   "currency": "EUR",
-   "effectivePrizePool": 88638,
-   "guaranteeInEffect": false,
-   "overlay": null,
-   "reEntryMaxCount": 0,
-   "startingStack": 100000,
-   "openRegistration": false,
-   "lateRegistrationUntilLevel": null,
-   "expectedLastLevel": null,
-   "start": "2026-12-21T15:00:00",
-   "pausedSeconds": null,
-   "pausedMillis": null,
-   "flightGameTimeDelta": null,
-   "stickerText": null,
-   "totalEntries": 0,
-   "activePlayers": 0,
-   "totalChipCount": 0,
-   "averageStack": 0,
-   "nextBreakStart": null,
-   "nextBreakSeconds": null,
-   "entryValue": 660,
-   "serviceFee": 0,
-   "bountyValue": null,
-   "payoutPositions": null,
-   "currentLevel": null,
-   "nextLevels": [
-    {
-     "sb": 10000,
-     "bb": 20000,
-     "number": 14,
-     "limits": null,
-     "gameSeconds": 2400,
-     "breakSeconds": 0,
-     "ante": 20000
-    },
-    {
-     "sb": 10000,
-     "bb": 25000,
-     "number": 15,
-     "limits": null,
-     "gameSeconds": 2400,
-     "breakSeconds": 0,
-     "ante": 25000
-    }
-   ],
-   "softPauseEnd": null,
-   "activePause": null,
-   "plannedEnd": null,
-   "winningStructureType": "STANDARD",
-   "levelCount": null,
-   "reEntryCountLimit": 0,
-   "availableTickets": {
-    "buyIn": 660,
-    "serviceFee": 0,
-    "addon": null,
-    "rebuy": null,
-    "addOnLimit": null,
-    "reBuyLimit": null
-   },
-   "tournament_id": 13922
-  },
-  {
-   "referenceTime": "2026-12-21T00:00:01.668",
-   "name": "Satellite to Czech Poker Masters - Day 1A",
-   "fullName": "Satellite to Czech Poker Masters - Day 1A",
-   "tournamentName": "Satellite to Czech Poker Masters - Day 1A",
+   "referenceTime": "2026-12-22T00:00:08.435",
+   "name": "Satellite to Czech Poker Masters - Day 1B",
+   "fullName": "Satellite to Czech Poker Masters - Day 1B",
+   "tournamentName": "Satellite to Czech Poker Masters - Day 1B",
    "notes": null,
    "color": "#f57f17",
    "background": null,
@@ -581,7 +150,7 @@
    "openRegistration": true,
    "lateRegistrationUntilLevel": 8,
    "expectedLastLevel": null,
-   "start": "2026-12-21T15:00:00",
+   "start": "2026-12-22T15:00:00",
    "pausedSeconds": null,
    "pausedMillis": null,
    "flightGameTimeDelta": null,
@@ -602,18 +171,18 @@
      "sb": 100,
      "bb": 100,
      "number": 1,
-     "limits": null,
      "gameSeconds": 900,
      "breakSeconds": 0,
+     "limits": null,
      "ante": 100
     },
     {
      "sb": 100,
      "bb": 200,
      "number": 2,
-     "limits": null,
      "gameSeconds": 900,
      "breakSeconds": 0,
+     "limits": null,
      "ante": 200
     }
    ],
@@ -631,7 +200,79 @@
     "addOnLimit": null,
     "reBuyLimit": null
    },
-   "tournament_id": 13923
+   "tournament_id": 13924
+  },
+  {
+   "referenceTime": "2026-12-22T00:00:08.540",
+   "name": "Czech Poker Masters \"Christmas Edition\" - Day 1B",
+   "fullName": "Czech Poker Masters \"Christmas Edition\" - Day 1B",
+   "tournamentName": "Czech Poker Masters \"Christmas Edition\"",
+   "notes": "15% ITM min cash 300€ • played till 10%",
+   "color": "#4a148c",
+   "background": "all_in_kings.jpg",
+   "status": "READY_FOR_PUBLICATION",
+   "isPaused": false,
+   "currency": "EUR",
+   "effectivePrizePool": 400000,
+   "guaranteeInEffect": true,
+   "overlay": null,
+   "reEntryMaxCount": null,
+   "startingStack": 50000,
+   "openRegistration": true,
+   "lateRegistrationUntilLevel": 10,
+   "expectedLastLevel": 45,
+   "start": "2026-12-22T18:00:00",
+   "pausedSeconds": null,
+   "pausedMillis": null,
+   "flightGameTimeDelta": null,
+   "stickerText": "♠♥♦♣ 10x KINGS MILLION EUROPEAN POKER PACKAGES (3500€) included in prizepool ♠♥♦♣\n\n15% of players ITM (min. cash 300€) ♠♥♦♣\n\nDay 1 is played down to the last 10% of the field ♠♥♦♣\n\nThe tournament is played as a multi-stack format – if you play multiple flights, only your biggest stack advances to DAY 2 ♠♥♦♣\n\nChipleader of the flight will receive a bonus King's Million European Poker Championship Super Main Event ticket (1.150€) ♦♣♠♥",
+   "totalEntries": 0,
+   "activePlayers": 0,
+   "totalChipCount": 0,
+   "averageStack": 0,
+   "nextBreakStart": null,
+   "nextBreakSeconds": null,
+   "entryValue": 150,
+   "serviceFee": 0,
+   "bountyValue": null,
+   "payoutPositions": null,
+   "currentLevel": null,
+   "nextLevels": [
+    {
+     "sb": 100,
+     "bb": 300,
+     "number": 1,
+     "gameSeconds": 1800,
+     "breakSeconds": 0,
+     "limits": null,
+     "ante": 300
+    },
+    {
+     "sb": 200,
+     "bb": 400,
+     "number": 2,
+     "gameSeconds": 1800,
+     "breakSeconds": 0,
+     "limits": null,
+     "ante": 400
+    }
+   ],
+   "softPauseEnd": null,
+   "activePause": null,
+   "plannedEnd": null,
+   "winningStructureType": "STANDARD",
+   "levelCount": 45,
+   "reEntryCountLimit": null,
+   "subName": "15% ITM min cash 300€ • played till 10%",
+   "availableTickets": {
+    "buyIn": 150,
+    "serviceFee": 0,
+    "addon": null,
+    "rebuy": null,
+    "addOnLimit": null,
+    "reBuyLimit": null
+   },
+   "tournament_id": 13938
   }
  ]
 }
