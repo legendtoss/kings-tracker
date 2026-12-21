@@ -6,20 +6,20 @@ Checks King's live cash games and tournaments about every 10 minutes and updates
 
 **🎯 Omaha right now:** King's Rozvadov: PLO €2/2, PLO5 €5/5 (15 players)
 
-**Last check:** 2026-12-21 16:30 — ✅ OK (data feed)  
-**Last 24 h:** 139 of 139 checks OK, longest gap 0 h 20 min · **Collecting since:** 2026-10-06 (10435 good checks)
+**Last check:** 2026-12-21 16:40 — ✅ OK (data feed)  
+**Last 24 h:** 139 of 139 checks OK, longest gap 0 h 20 min · **Collecting since:** 2026-10-06 (10436 good checks)
 
-## Tables running at 2026-12-21 16:30
+## Tables running at 2026-12-21 16:40
 
 ```
 NLH   €1/2     8/8 players
 NLH   €2/4     8/8 players
-PLO   €2/2     7/8 players
-PLO5  €5/5     8/8 players
+PLO   €2/2     8/8 players
+PLO5  €5/5     7/8 players
 ```
-**NLH:** 16 players at 2 tables · **PLO:** 7 players at 1 table · **PLO5:** 8 players at 1 table
+**NLH:** 16 players at 2 tables · **PLO:** 8 players at 1 table · **PLO5:** 7 players at 1 table
 
-**Tournaments in play:** Pirates Poker Treasure Christmas Mystery Bounty - Final Day (NLH, €230, €100 bounty, 15 of 3039 left, level 31, blinds 200000/400000/400000) · Captain Morgan High Roller - Final Day (NLH, €660, 18 of 180 left, level 16, blinds 15000/30000/30000) · Satellite to Czech Poker Masters - Day 1A (NLH, €30, 40 of 66 left, late reg open, level 5, blinds 200/500/500)
+**Tournaments in play:** Pirates Poker Treasure Christmas Mystery Bounty - Final Day (NLH, €230, €100 bounty, 13 of 3039 left, level 31, blinds 200000/400000/400000) · Captain Morgan High Roller - Final Day (NLH, €660, 17 of 180 left, level 16, blinds 15000/30000/30000) · Satellite to Czech Poker Masters - Day 1A (NLH, €30, 38 of 70 left, late reg open, level 6, blinds 300/600/600)
 
 ## Festivals and schedule
 
@@ -169,7 +169,7 @@ Seated players at each game's tables. 0 = that game wasn't running.
 | 13:00 | 🟨 71% | 🟥 17% | 🟥 0% | 🟨 36% | 🟥 17% | 🟥 0% | 🟥 0% | 🟥 3% | 338 |
 | 14:00 | 🟩 79% | 🟥 19% | 🟥 2% | 🟨 38% | 🟥 21% | 🟥 0% | 🟥 0% | 🟥 2% | 344 |
 | 15:00 | 🟩 84% | 🟥 24% | 🟥 2% | 🟨 48% | 🟨 30% | 🟥 0% | 🟥 0% | 🟥 1% | 345 |
-| 16:00 | 🟩 89% | 🟨 27% | 🟥 3% | 🟨 51% | 🟨 38% | 🟥 0% | 🟥 2% | 🟥 3% | 347 |
+| 16:00 | 🟩 89% | 🟨 27% | 🟥 3% | 🟨 51% | 🟨 39% | 🟥 0% | 🟥 2% | 🟥 3% | 348 |
 | 17:00 | 🟩 91% | 🟨 29% | 🟥 6% | 🟨 59% | 🟨 48% | 🟥 0% | 🟥 2% | 🟥 3% | 340 |
 | 18:00 | 🟩 98% | 🟨 41% | 🟥 5% | 🟨 60% | 🟨 52% | 🟥 0% | 🟥 2% | 🟥 3% | 344 |
 | 19:00 | 🟩 98% | 🟨 44% | 🟥 4% | 🟨 62% | 🟨 57% | 🟥 0% | 🟥 1% | 🟥 5% | 346 |
@@ -184,9 +184,9 @@ Average seated players per check on each kind of day, in total and for NLH and O
 
 | Days | Dates | Checks | Players | NLH | Omaha | vs normal, same hour |
 |:--|:--|--:|--:|--:|--:|--:|
-| Normal days | 6 Oct – 21 Dec (61 days) | 8182 | 30.7 | 22.1 | 8.6 | +0.0 |
+| Normal days | 6 Oct – 21 Dec (61 days) | 8183 | 30.7 | 22.1 | 8.6 | +0.0 |
 | ↳ with an Omaha tournament on the schedule | 10–23 Oct (3 days) | 428 | 50.5 | 36.7 | 13.8 | +20.2 |
-| ↳ without one | 7 Oct – 21 Dec (57 days) | 7697 | 29.6 | 21.4 | 8.3 | -1.1 |
+| ↳ without one | 7 Oct – 21 Dec (57 days) | 7698 | 29.6 | 21.4 | 8.3 | -1.1 |
 | 🎪 WSOP Super Circuit | 28 Oct – 11 Nov (15 days) | 2150 | 30.4 | 17.6 | 12.7 | +0.1 |
 | 📅 Public holidays | 17 Nov (1 day) | 103 | 13.2 | 13.0 | 0.2 | -23.9 |
 
@@ -198,7 +198,7 @@ Cash players grouped by how many players were still in tournaments at the time. 
 |:--|--:|--:|--:|
 | none | 5077 | 18 | -2 |
 | 1–49 | 2075 | 21 | -21 |
-| 50–149 | 1612 | 43 | +2 |
+| 50–149 | 1613 | 43 | +2 |
 | 150 or more | 1515 | 71 | +32 |
 
 ### Cash games by tournament type
@@ -208,7 +208,7 @@ NLH and PLO cash players depending on which tournament games were running. The g
 | Tournaments in play | Checks | NLH cash players | vs usual | PLO cash players | vs usual |
 |:--|--:|--:|--:|--:|--:|
 | none | 5077 | 12 | -2 | 7 | +0 |
-| only NLH tournaments | 4694 | 29 | +0 | 11 | -1 |
+| only NLH tournaments | 4695 | 29 | +0 | 11 | -1 |
 | a PLO tournament | 372 | 49 | +21 | 17 | +5 |
 | other tournament games | 136 | 40 | +22 | 17 | +9 |
 
@@ -216,14 +216,14 @@ NLH and PLO cash players depending on which tournament games were running. The g
 
 | Game | Running in | Most often | Last seen |
 |:--|--:|:--|:--|
-| NLH €1/2 | 79% of checks | Sun around 02:00 | 2026-12-21 16:30 |
-| NLH €2/4 | 31% of checks | Sat around 18:00 | 2026-12-21 16:30 |
+| NLH €1/2 | 79% of checks | Sun around 02:00 | 2026-12-21 16:40 |
+| NLH €2/4 | 31% of checks | Sat around 18:00 | 2026-12-21 16:40 |
 | NLH €5/5 | 0% of checks | Mon around 06:00 | 2026-12-14 06:50 |
 | NLH €5/10 | 7% of checks | Sat around 23:00 | 2026-12-19 17:30 |
 | NLH €10/25 | 2% of checks | Thu around 01:00 | 2026-11-08 08:30 |
 | NLH €25/50 | 0% of checks | Fri around 05:00 | 2026-11-07 07:50 |
-| PLO €2/2 | 44% of checks | Sun around 02:00 | 2026-12-21 16:30 |
-| PLO5 €5/5 | 43% of checks | Fri around 20:00 | 2026-12-21 16:30 |
+| PLO €2/2 | 44% of checks | Sun around 02:00 | 2026-12-21 16:40 |
+| PLO5 €5/5 | 43% of checks | Fri around 20:00 | 2026-12-21 16:40 |
 | PLO6 €5/5 | 1% of checks | Sun around 01:00 | 2026-12-20 11:00 |
 | PLO5 €5/10 | 1% of checks | Sat around 16:00 | 2026-11-09 06:20 |
 | PLO5 €10/10 | 11% of checks | Fri around 23:00 | 2026-12-18 22:10 |
@@ -241,9 +241,9 @@ The most recent ones. The game is read from the tournament's name.
 
 | Tournament | Game | Buy-in | Entries | Seen |
 |:--|:--|--:|--:|:--|
-| Pirates Poker Treasure Christmas Mystery Bounty - Final Day | NLH | €230 | 3039 | 2026-12-21 14:00 → 12-21 16:30 |
-| Captain Morgan High Roller - Final Day | NLH | €660 | 180 | 2026-12-21 15:00 → 12-21 16:30 |
-| Satellite to Czech Poker Masters - Day 1A | NLH | €30 | 66 | 2026-12-21 15:00 → 12-21 16:30 |
+| Pirates Poker Treasure Christmas Mystery Bounty - Final Day | NLH | €230 | 3039 | 2026-12-21 14:00 → 12-21 16:40 |
+| Captain Morgan High Roller - Final Day | NLH | €660 | 180 | 2026-12-21 15:00 → 12-21 16:40 |
+| Satellite to Czech Poker Masters - Day 1A | NLH | €30 | 70 | 2026-12-21 15:00 → 12-21 16:40 |
 | Captain Morgan HR - Day 1 | NLH | €660 | 180 | 2026-12-20 19:50 → 12-21 04:30 |
 | Pirates mystery ME - DAY 2 | NLH | €230 | 3039 | 2026-12-20 17:20 → 12-21 04:10 |
 | Captain Morgan High Roller - Day 1 | NLH | €660 | 74 | 2026-12-20 18:00 → 12-20 19:40 |
@@ -261,14 +261,14 @@ The most recent ones. The game is read from the tournament's name.
 
 | Room | Last check | OK in the last 24 h | Most common problem |
 |:--|:--|--:|:--|
-| King's Rozvadov | ✅ 12-21 16:30 | 139 of 139 | · |
-| [King's Prague](KINGS_PRAGUE.md) | ✅ 12-21 16:30 | 139 of 139 | · |
-| [Grand Casino Aš](GRAND_CASINO_AS.md) | ✅ 12-21 16:30 | 139 of 139 | · |
-| [Card Casino Šamorín](CARD_CASINO.md) | ✅ 12-21 16:30 | 139 of 139 | · |
-| [Banco Casino Bratislava](BANCO.md) | ✅ 12-21 16:30 | 135 of 139 | HTTPError: HTTP Error 429: Too Many Requests |
-| [Olympic Park Tallinn](OLYMPIC_TALLINN.md) | ⚠️ 12-21 16:30 | 0 of 47 | couldn't confirm the page shows the right club |
-| [Olympic Voodoo Riga](OLYMPIC_RIGA.md) | ⚠️ 12-21 16:30 | 0 of 47 | couldn't confirm the page shows the right club |
-| [Olympic Casino Vilnius](OLYMPIC_VILNIUS.md) | ⚠️ 12-21 16:30 | 0 of 47 | couldn't confirm the page shows the right club |
+| King's Rozvadov | ✅ 12-21 16:40 | 139 of 139 | · |
+| [King's Prague](KINGS_PRAGUE.md) | ✅ 12-21 16:40 | 139 of 139 | · |
+| [Grand Casino Aš](GRAND_CASINO_AS.md) | ✅ 12-21 16:40 | 139 of 139 | · |
+| [Card Casino Šamorín](CARD_CASINO.md) | ✅ 12-21 16:40 | 139 of 139 | · |
+| [Banco Casino Bratislava](BANCO.md) | ✅ 12-21 16:40 | 135 of 139 | HTTPError: HTTP Error 429: Too Many Requests |
+| [Olympic Park Tallinn](OLYMPIC_TALLINN.md) | ⚠️ 12-21 16:30 | 0 of 46 | couldn't confirm the page shows the right club |
+| [Olympic Voodoo Riga](OLYMPIC_RIGA.md) | ⚠️ 12-21 16:30 | 0 of 46 | couldn't confirm the page shows the right club |
+| [Olympic Casino Vilnius](OLYMPIC_VILNIUS.md) | ⚠️ 12-21 16:30 | 0 of 46 | couldn't confirm the page shows the right club |
 
 ---
 Raw data: the `data` folder, one CSV file per month. To open one in Excel, use Data → From Text/CSV (double-clicking puts everything in one column in Polish Excel). The tracker is `tracker.py`; its schedule is in `.github/workflows/track.yml`.  
