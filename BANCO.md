@@ -2,14 +2,14 @@
 
 Checks [its website](https://bancocasino.sk/ba/en) together with King's, about every 10 minutes. All times are **Czech time** (same as Poland and Slovakia). Back to [King's](README.md).
 
-**Last check:** 2026-12-22 23:30 — ✅ OK  
-**Checks so far:** 10045 successful out of 10643 (since 2026-10-10)
+**Last check:** 2026-12-22 23:40 — ✅ OK  
+**Checks so far:** 10046 successful out of 10644 (since 2026-10-10)
 
-## Tables running at 2026-12-22 23:30
+## Tables running at 2026-12-22 23:40
 
 No tables were running.
 
-*The whole list (Banco also shows its Košice casino; the numbers above are Bratislava only):* Košice: Dealer's Choice €1/2 8 players (buy-in €50)  
+*The whole list (Banco also shows its Košice casino; the numbers above are Bratislava only):* Košice: Dealer's Choice €1/2 7 players (buy-in €50)  
 **Tournaments running:** none
 
 **Note:** Since 13 Oct the tracker reads Banco's cash list and its live tournaments straight from where its page gets them; before that, its page's scripts didn't run in the tracker's browser, so those checks show as errors.
@@ -62,7 +62,7 @@ Seated players at each game's tables. 0 = that game wasn't running.
 | 20:00 | 4 | 2 | 4 | 3 | 4 | 5 | 3 | 3 |
 | 21:00 | 5 | 3 | 5 | 3 | 5 | 6 | 5 | 4 |
 | 22:00 | 7 | 4 | 6 | 4 | 5 | 6 | 6 | 5 |
-| 23:00 | 8 | 4 | 6 | 2 | 5 | 8 | 6 | 6 |
+| 23:00 | 8 | 4 | 6 | 2 | 5 | 8 | 6 | 5 |
 
 ### PLO 4/5
 
@@ -122,7 +122,7 @@ Seated players at each game's tables. 0 = that game wasn't running.
 | 20:00 | 🟨 43% | 🟥 0% | 🟨 58% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 2% | 🟥 15% | 277 |
 | 21:00 | 🟨 53% | 🟥 2% | 🟨 59% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 2% | 🟥 17% | 280 |
 | 22:00 | 🟨 57% | 🟥 2% | 🟨 55% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 2% | 🟥 14% | 277 |
-| 23:00 | 🟨 59% | 🟥 2% | 🟨 46% | 🟥 0% | 🟥 1% | 🟥 0% | 🟥 2% | 🟥 13% | 276 |
+| 23:00 | 🟨 59% | 🟥 2% | 🟨 46% | 🟥 0% | 🟥 1% | 🟥 0% | 🟥 2% | 🟥 13% | 277 |
 
 ## Festivals, holidays and normal days
 
@@ -130,7 +130,7 @@ Average seated players per check on each kind of day, in total and for NLH and O
 
 | Days | Dates | Checks | Players | NLH | Omaha | vs normal, same hour |
 |:--|:--|--:|--:|--:|--:|--:|
-| Normal days | 13 Oct – 22 Dec (47 days) | 6637 | 6.0 | 3.0 | 2.5 | +0.0 |
+| Normal days | 13 Oct – 22 Dec (47 days) | 6638 | 6.0 | 3.0 | 2.5 | +0.0 |
 | 🎪 PPC festival | 4–16 Nov (13 days) | 1846 | 16.1 | 12.0 | 4.0 | +10.1 |
 | 🎪 Masters festival | 1–7 Dec (7 days) | 990 | 16.9 | 9.7 | 7.2 | +10.9 |
 | 📅 Public holidays | 23 Oct – 8 Dec (4 days) | 572 | 4.2 | 2.1 | 1.9 | -1.8 |
