@@ -2,10 +2,10 @@
 
 Checks [its website](https://bancocasino.sk/ba/en) together with King's, about every 10 minutes. All times are **Czech time** (same as Poland and Slovakia). Back to [King's](README.md).
 
-**Last check:** 2026-12-23 00:40 — ✅ OK  
-**Checks so far:** 10052 successful out of 10650 (since 2026-10-10)
+**Last check:** 2026-12-23 00:50 — ✅ OK  
+**Checks so far:** 10053 successful out of 10651 (since 2026-10-10)
 
-## Tables running at 2026-12-23 00:40
+## Tables running at 2026-12-23 00:50
 
 No tables were running.
 
@@ -39,7 +39,7 @@ Seated players at each game's tables. 0 = that game wasn't running.
 
 | Hour | Mon | Tue | Wed | Thu | Fri | Sat | Sun | All days |
 |:--|--:|--:|--:|--:|--:|--:|--:|--:|
-| 00:00 | 4 | 6 | 5 | 7 | 4 | 7 | 12 | 6 |
+| 00:00 | 4 | 6 | 4 | 7 | 4 | 7 | 12 | 6 |
 | 01:00 | 5 | 6 | 4 | 9 | 4 | 8 | 11 | 7 |
 | 02:00 | 3 | 5 | 5 | 9 | 2 | 10 | 13 | 7 |
 | 03:00 | 2 | 3 | 5 | 7 | 2 | 10 | 10 | 6 |
@@ -99,7 +99,7 @@ Seated players at each game's tables. 0 = that game wasn't running.
 
 | Hour | NLH €1/3 | NLH €2/5 | PLO 4/5 €2/2 | PLO 4/5 €5/5 | PLO 5/6 €5/5 | PLO €10/25 | PLO €25/50 | Dealer's Choice €2/2 | Checks |
 |:--|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| 00:00 | 🟨 61% | 🟥 4% | 🟨 40% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 2% | 🟥 10% | 278 |
+| 00:00 | 🟨 61% | 🟥 4% | 🟨 40% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 2% | 🟥 10% | 279 |
 | 01:00 | 🟨 64% | 🟥 4% | 🟨 37% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 2% | 🟥 8% | 275 |
 | 02:00 | 🟨 61% | 🟥 3% | 🟨 36% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 2% | 🟥 8% | 278 |
 | 03:00 | 🟨 55% | 🟥 3% | 🟨 43% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 2% | 🟥 6% | 276 |
@@ -130,7 +130,7 @@ Average seated players per check on each kind of day, in total and for NLH and O
 
 | Days | Dates | Checks | Players | NLH | Omaha | vs normal, same hour |
 |:--|:--|--:|--:|--:|--:|--:|
-| Normal days | 13 Oct – 23 Dec (48 days) | 6644 | 6.0 | 3.0 | 2.5 | +0.0 |
+| Normal days | 13 Oct – 23 Dec (48 days) | 6645 | 6.0 | 3.0 | 2.5 | +0.0 |
 | 🎪 PPC festival | 4–16 Nov (13 days) | 1846 | 16.1 | 12.0 | 4.0 | +10.1 |
 | 🎪 Masters festival | 1–7 Dec (7 days) | 990 | 16.9 | 9.7 | 7.2 | +10.9 |
 | 📅 Public holidays | 23 Oct – 8 Dec (4 days) | 572 | 4.2 | 2.1 | 1.9 | -1.8 |
