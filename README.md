@@ -2,14 +2,14 @@
 
 Checks King's live cash games and tournaments about every 10 minutes and updates this page by itself. All times are **Czech time** (same as Poland). Also tracking: [King's Prague](KINGS_PRAGUE.md) · [Card Casino Šamorín](CARD_CASINO.md) · [Grand Casino Aš](GRAND_CASINO_AS.md) · [Banco Casino Bratislava](BANCO.md) · [Olympic Park Tallinn](OLYMPIC_TALLINN.md) · [Olympic Voodoo Riga](OLYMPIC_RIGA.md) · [Olympic Casino Vilnius](OLYMPIC_VILNIUS.md).
 
-**Right now:** King's: 0 tables, 0 players · [King's Prague](KINGS_PRAGUE.md): 0 tables, 0 players · [Card Casino Šamorín](CARD_CASINO.md): 0 tables, 0 players · [Grand Casino Aš](GRAND_CASINO_AS.md): 0 tables running · [Olympic Park Tallinn](OLYMPIC_TALLINN.md): blocked at 12:30 · [Olympic Voodoo Riga](OLYMPIC_RIGA.md): couldn't be read at 12:30 · [Olympic Vilnius](OLYMPIC_VILNIUS.md): couldn't be read at 12:30 · [Banco](BANCO.md): 0 tables, 0 players
+**Right now:** King's: 0 tables, 0 players · [King's Prague](KINGS_PRAGUE.md): 0 tables, 0 players · [Card Casino Šamorín](CARD_CASINO.md): 0 tables, 0 players · [Grand Casino Aš](GRAND_CASINO_AS.md): 0 tables running · [Olympic Park Tallinn](OLYMPIC_TALLINN.md): couldn't be read at 13:00 · [Olympic Voodoo Riga](OLYMPIC_RIGA.md): couldn't be read at 13:00 · [Olympic Vilnius](OLYMPIC_VILNIUS.md): blocked at 13:00 · [Banco](BANCO.md): 0 tables, 0 players
 
 **🎯 Omaha right now:** no Omaha tables running at any room
 
-**Last check:** 2026-12-22 12:50 — ✅ OK (data feed)  
-**Last 24 h:** 145 of 145 checks OK, longest gap 0 h 10 min · **Collecting since:** 2026-10-06 (10557 good checks)
+**Last check:** 2026-12-22 13:00 — ✅ OK (page table, via browser)  
+**Last 24 h:** 145 of 145 checks OK, longest gap 0 h 10 min · **Collecting since:** 2026-10-06 (10558 good checks)
 
-## Tables running at 2026-12-22 12:50
+## Tables running at 2026-12-22 13:00
 
 No tables were running.
 
@@ -160,7 +160,7 @@ Seated players at each game's tables. 0 = that game wasn't running.
 | 10:00 | 🟨 44% | 🟥 8% | 🟥 0% | 🟥 16% | 🟥 8% | 🟥 2% | 🟥 0% | 🟥 5% | 322 |
 | 11:00 | 🟨 48% | 🟥 9% | 🟥 0% | 🟥 18% | 🟥 8% | 🟥 0% | 🟥 0% | 🟥 5% | 328 |
 | 12:00 | 🟨 60% | 🟥 13% | 🟥 0% | 🟨 25% | 🟥 12% | 🟥 0% | 🟥 0% | 🟥 3% | 334 |
-| 13:00 | 🟨 71% | 🟥 17% | 🟥 0% | 🟨 36% | 🟥 17% | 🟥 0% | 🟥 0% | 🟥 3% | 338 |
+| 13:00 | 🟨 71% | 🟥 17% | 🟥 0% | 🟨 36% | 🟥 17% | 🟥 0% | 🟥 0% | 🟥 3% | 339 |
 | 14:00 | 🟩 79% | 🟥 19% | 🟥 2% | 🟨 38% | 🟥 21% | 🟥 0% | 🟥 0% | 🟥 2% | 344 |
 | 15:00 | 🟩 84% | 🟥 24% | 🟥 2% | 🟨 48% | 🟨 30% | 🟥 0% | 🟥 0% | 🟥 1% | 345 |
 | 16:00 | 🟩 89% | 🟨 27% | 🟥 3% | 🟨 51% | 🟨 39% | 🟥 0% | 🟥 2% | 🟥 3% | 349 |
@@ -178,9 +178,9 @@ Average seated players per check on each kind of day, in total and for NLH and O
 
 | Days | Dates | Checks | Players | NLH | Omaha | vs normal, same hour |
 |:--|:--|--:|--:|--:|--:|--:|
-| Normal days | 6 Oct – 22 Dec (62 days) | 8304 | 30.5 | 22.0 | 8.5 | +0.0 |
+| Normal days | 6 Oct – 22 Dec (62 days) | 8305 | 30.5 | 22.0 | 8.5 | +0.0 |
 | ↳ with an Omaha tournament on the schedule | 10–23 Oct (3 days) | 428 | 50.5 | 36.7 | 13.8 | +20.3 |
-| ↳ without one | 7 Oct – 22 Dec (58 days) | 7819 | 29.5 | 21.3 | 8.2 | -1.1 |
+| ↳ without one | 7 Oct – 22 Dec (58 days) | 7820 | 29.5 | 21.3 | 8.2 | -1.1 |
 | 🎪 WSOP Super Circuit | 28 Oct – 11 Nov (15 days) | 2150 | 30.4 | 17.6 | 12.7 | +0.2 |
 | 📅 Public holidays | 17 Nov (1 day) | 103 | 13.2 | 13.0 | 0.2 | -23.8 |
 
@@ -190,7 +190,7 @@ Cash players grouped by how many players were still in tournaments at the time. 
 
 | Tournament players in action | Checks | Avg cash players | vs usual for that hour |
 |:--|--:|--:|--:|
-| none | 5141 | 18 | -2 |
+| none | 5142 | 18 | -2 |
 | 1–49 | 2091 | 21 | -20 |
 | 50–149 | 1654 | 43 | +2 |
 | 150 or more | 1515 | 71 | +32 |
@@ -201,7 +201,7 @@ NLH and PLO cash players depending on which tournament games were running. The g
 
 | Tournaments in play | Checks | NLH cash players | vs usual | PLO cash players | vs usual |
 |:--|--:|--:|--:|--:|--:|
-| none | 5141 | 12 | -2 | 7 | +0 |
+| none | 5142 | 12 | -2 | 7 | +0 |
 | only NLH tournaments | 4752 | 29 | +0 | 11 | -1 |
 | a PLO tournament | 372 | 49 | +21 | 17 | +5 |
 | other tournament games | 136 | 40 | +22 | 17 | +9 |
@@ -255,14 +255,14 @@ The most recent ones. The game is read from the tournament's name.
 
 | Room | Last check | OK in the last 24 h | Most common problem |
 |:--|:--|--:|:--|
-| King's Rozvadov | ✅ 12-22 12:50 | 145 of 145 | · |
-| [King's Prague](KINGS_PRAGUE.md) | ✅ 12-22 12:50 | 145 of 145 | · |
-| [Grand Casino Aš](GRAND_CASINO_AS.md) | ✅ 12-22 12:50 | 145 of 145 | · |
-| [Card Casino Šamorín](CARD_CASINO.md) | ✅ 12-22 12:50 | 145 of 145 | · |
-| [Banco Casino Bratislava](BANCO.md) | ✅ 12-22 12:50 | 143 of 145 | HTTPError: HTTP Error 429: Too Many Requests |
-| [Olympic Park Tallinn](OLYMPIC_TALLINN.md) | ⚠️ 12-22 12:30 | 0 of 48 | couldn't confirm the page shows the right club |
-| [Olympic Voodoo Riga](OLYMPIC_RIGA.md) | ⚠️ 12-22 12:30 | 0 of 48 | couldn't confirm the page shows the right club |
-| [Olympic Casino Vilnius](OLYMPIC_VILNIUS.md) | ⚠️ 12-22 12:30 | 0 of 48 | couldn't confirm the page shows the right club |
+| King's Rozvadov | ✅ 12-22 13:00 | 145 of 145 | · |
+| [King's Prague](KINGS_PRAGUE.md) | ✅ 12-22 13:00 | 145 of 145 | · |
+| [Grand Casino Aš](GRAND_CASINO_AS.md) | ✅ 12-22 13:00 | 145 of 145 | · |
+| [Card Casino Šamorín](CARD_CASINO.md) | ✅ 12-22 13:00 | 145 of 145 | · |
+| [Banco Casino Bratislava](BANCO.md) | ✅ 12-22 13:00 | 143 of 145 | HTTPError: HTTP Error 429: Too Many Requests |
+| [Olympic Park Tallinn](OLYMPIC_TALLINN.md) | ⚠️ 12-22 13:00 | 0 of 49 | couldn't confirm the page shows the right club |
+| [Olympic Voodoo Riga](OLYMPIC_RIGA.md) | ⚠️ 12-22 13:00 | 0 of 49 | couldn't confirm the page shows the right club |
+| [Olympic Casino Vilnius](OLYMPIC_VILNIUS.md) | ⚠️ 12-22 13:00 | 0 of 49 | couldn't confirm the page shows the right club |
 
 ---
 Raw data: the `data` folder, one CSV file per month. To open one in Excel, use Data → From Text/CSV (double-clicking puts everything in one column in Polish Excel). The tracker is `tracker.py`; its schedule is in `.github/workflows/track.yml`.  
