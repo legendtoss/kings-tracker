@@ -2,14 +2,14 @@
 
 Checks King's live cash games and tournaments about every 10 minutes and updates this page by itself. All times are **Czech time** (same as Poland). Also tracking: [King's Prague](KINGS_PRAGUE.md) · [Card Casino Šamorín](CARD_CASINO.md) · [Grand Casino Aš](GRAND_CASINO_AS.md) · [Banco Casino Bratislava](BANCO.md) · [Olympic Park Tallinn](OLYMPIC_TALLINN.md) · [Olympic Voodoo Riga](OLYMPIC_RIGA.md) · [Olympic Casino Vilnius](OLYMPIC_VILNIUS.md).
 
-**Right now:** King's: 4 tables, 32 players · [King's Prague](KINGS_PRAGUE.md): 0 tables, 0 players · [Card Casino Šamorín](CARD_CASINO.md): 0 tables, 0 players · [Grand Casino Aš](GRAND_CASINO_AS.md): 0 tables running · [Olympic Park Tallinn](OLYMPIC_TALLINN.md): blocked at 19:00 · [Olympic Voodoo Riga](OLYMPIC_RIGA.md): blocked at 19:00 · [Olympic Vilnius](OLYMPIC_VILNIUS.md): couldn't be read at 19:00 · [Banco](BANCO.md): 0 tables, 0 players
+**Right now:** King's: 4 tables, 32 players · [King's Prague](KINGS_PRAGUE.md): 0 tables, 0 players · [Card Casino Šamorín](CARD_CASINO.md): 0 tables, 0 players · [Grand Casino Aš](GRAND_CASINO_AS.md): 0 tables running · [Olympic Park Tallinn](OLYMPIC_TALLINN.md): couldn't be read at 19:30 · [Olympic Voodoo Riga](OLYMPIC_RIGA.md): couldn't be read at 19:30 · [Olympic Vilnius](OLYMPIC_VILNIUS.md): blocked at 19:30 · [Banco](BANCO.md): 0 tables, 0 players
 
 **🎯 Omaha right now:** King's Rozvadov: PLO5 €5/5 (8 players)
 
-**Last check:** 2026-12-22 19:20 — ✅ OK (data feed, via browser)  
-**Last 24 h:** 145 of 145 checks OK, longest gap 0 h 10 min · **Collecting since:** 2026-10-06 (10596 good checks)
+**Last check:** 2026-12-22 19:30 — ✅ OK (data feed)  
+**Last 24 h:** 145 of 145 checks OK, longest gap 0 h 10 min · **Collecting since:** 2026-10-06 (10597 good checks)
 
-## Tables running at 2026-12-22 19:20
+## Tables running at 2026-12-22 19:30
 
 ```
 NLH   €1/2     8/8 players
@@ -19,7 +19,7 @@ PLO5  €5/5     8/8 players
 ```
 **NLH:** 24 players at 3 tables · **PLO5:** 8 players at 1 table
 
-**Tournaments in play:** CPM Christmas Edition - 1B (NLH, €150, 62 of 72 left, late reg open, level 3, blinds 200/500/500)
+**Tournaments in play:** CPM Christmas Edition - 1B (NLH, €150, 60 of 75 left, late reg open, level 3, blinds 200/500/500)
 
 ## Festivals and schedule
 
@@ -83,7 +83,7 @@ Seated players at each game's tables. 0 = that game wasn't running.
 | 16:00 | 12 | 7 | 6 | 14 | 29 | 47 | 42 | 23 |
 | 17:00 | 12 | 8 | 7 | 18 | 36 | 55 | 43 | 27 |
 | 18:00 | 12 | 10 | 10 | 21 | 43 | 59 | 43 | 29 |
-| 19:00 | 14 | 10 | 12 | 28 | 50 | 66 | 43 | 33 |
+| 19:00 | 14 | 11 | 12 | 28 | 50 | 66 | 43 | 33 |
 | 20:00 | 17 | 11 | 14 | 36 | 61 | 76 | 44 | 38 |
 | 21:00 | 17 | 13 | 16 | 37 | 63 | 78 | 44 | 39 |
 | 22:00 | 17 | 13 | 22 | 35 | 67 | 82 | 44 | 41 |
@@ -112,7 +112,7 @@ Seated players at each game's tables. 0 = that game wasn't running.
 | 16:00 | 4 | 2 | 0 | 3 | 5 | 11 | 12 | 6 |
 | 17:00 | 3 | 2 | 0 | 5 | 9 | 13 | 12 | 7 |
 | 18:00 | 2 | 3 | 2 | 5 | 10 | 14 | 10 | 7 |
-| 19:00 | 1 | 2 | 2 | 6 | 13 | 16 | 11 | 8 |
+| 19:00 | 1 | 2 | 2 | 6 | 13 | 16 | 11 | 7 |
 | 20:00 | 1 | 3 | 2 | 7 | 13 | 16 | 11 | 8 |
 | 21:00 | 2 | 3 | 2 | 8 | 11 | 13 | 12 | 7 |
 | 22:00 | 3 | 3 | 2 | 9 | 12 | 14 | 13 | 8 |
@@ -141,7 +141,7 @@ Seated players at each game's tables. 0 = that game wasn't running.
 | 16:00 | 1 | 1 | 1 | 1 | 4 | 9 | 5 | 3 |
 | 17:00 | 2 | 1 | 1 | 2 | 6 | 10 | 5 | 4 |
 | 18:00 | 2 | 2 | 1 | 2 | 8 | 10 | 5 | 4 |
-| 19:00 | 2 | 2 | 1 | 4 | 10 | 12 | 6 | 6 |
+| 19:00 | 2 | 3 | 1 | 4 | 10 | 12 | 6 | 6 |
 | 20:00 | 3 | 1 | 1 | 5 | 11 | 14 | 5 | 6 |
 | 21:00 | 2 | 1 | 1 | 6 | 11 | 14 | 5 | 6 |
 | 22:00 | 1 | 3 | 2 | 6 | 11 | 15 | 5 | 6 |
@@ -172,7 +172,7 @@ Seated players at each game's tables. 0 = that game wasn't running.
 | 16:00 | 🟩 90% | 🟨 26% | 🟥 3% | 🟨 52% | 🟨 39% | 🟥 0% | 🟥 2% | 🟥 3% | 355 |
 | 17:00 | 🟩 92% | 🟨 30% | 🟥 6% | 🟨 60% | 🟨 48% | 🟥 0% | 🟥 2% | 🟥 3% | 352 |
 | 18:00 | 🟩 98% | 🟨 41% | 🟥 4% | 🟨 61% | 🟨 52% | 🟥 0% | 🟥 2% | 🟥 3% | 356 |
-| 19:00 | 🟩 98% | 🟨 45% | 🟥 4% | 🟨 60% | 🟨 58% | 🟥 0% | 🟥 1% | 🟥 5% | 355 |
+| 19:00 | 🟩 98% | 🟨 44% | 🟥 4% | 🟨 60% | 🟨 58% | 🟥 0% | 🟥 1% | 🟥 4% | 356 |
 | 20:00 | 🟩 99% | 🟨 48% | 🟥 4% | 🟨 64% | 🟨 59% | 🟥 0% | 🟥 2% | 🟥 5% | 350 |
 | 21:00 | 🟩 99% | 🟨 47% | 🟥 7% | 🟨 64% | 🟨 54% | 🟥 0% | 🟥 2% | 🟥 8% | 353 |
 | 22:00 | 🟩 99% | 🟨 45% | 🟥 10% | 🟨 70% | 🟨 58% | 🟥 0% | 🟥 1% | 🟥 10% | 351 |
@@ -184,9 +184,9 @@ Average seated players per check on each kind of day, in total and for NLH and O
 
 | Days | Dates | Checks | Players | NLH | Omaha | vs normal, same hour |
 |:--|:--|--:|--:|--:|--:|--:|
-| Normal days | 6 Oct – 22 Dec (62 days) | 8343 | 30.5 | 22.0 | 8.5 | +0.0 |
+| Normal days | 6 Oct – 22 Dec (62 days) | 8344 | 30.5 | 22.0 | 8.5 | +0.0 |
 | ↳ with an Omaha tournament on the schedule | 10–23 Oct (3 days) | 428 | 50.5 | 36.7 | 13.8 | +20.4 |
-| ↳ without one | 7 Oct – 22 Dec (58 days) | 7858 | 29.4 | 21.2 | 8.2 | -1.1 |
+| ↳ without one | 7 Oct – 22 Dec (58 days) | 7859 | 29.4 | 21.2 | 8.2 | -1.1 |
 | 🎪 WSOP Super Circuit | 28 Oct – 11 Nov (15 days) | 2150 | 30.4 | 17.6 | 12.7 | +0.3 |
 | 📅 Public holidays | 17 Nov (1 day) | 103 | 13.2 | 13.0 | 0.2 | -23.7 |
 
@@ -198,7 +198,7 @@ Cash players grouped by how many players were still in tournaments at the time. 
 |:--|--:|--:|--:|
 | none | 5153 | 18 | -2 |
 | 1–49 | 2113 | 21 | -20 |
-| 50–149 | 1659 | 43 | +2 |
+| 50–149 | 1660 | 43 | +2 |
 | 150 or more | 1515 | 71 | +33 |
 
 ### Cash games by tournament type
@@ -208,7 +208,7 @@ NLH and PLO cash players depending on which tournament games were running. The g
 | Tournaments in play | Checks | NLH cash players | vs usual | PLO cash players | vs usual |
 |:--|--:|--:|--:|--:|--:|
 | none | 5153 | 12 | -2 | 7 | +0 |
-| only NLH tournaments | 4779 | 29 | +0 | 11 | -1 |
+| only NLH tournaments | 4780 | 29 | +0 | 11 | -1 |
 | a PLO tournament | 372 | 49 | +22 | 17 | +5 |
 | other tournament games | 136 | 40 | +22 | 17 | +9 |
 
@@ -216,14 +216,14 @@ NLH and PLO cash players depending on which tournament games were running. The g
 
 | Game | Running in | Most often | Last seen |
 |:--|--:|:--|:--|
-| NLH €1/2 | 79% of checks | Sun around 02:00 | 2026-12-22 19:20 |
+| NLH €1/2 | 79% of checks | Sun around 02:00 | 2026-12-22 19:30 |
 | NLH €2/4 | 31% of checks | Sat around 18:00 | 2026-12-22 02:50 |
 | NLH €5/5 | 0% of checks | Mon around 06:00 | 2026-12-14 06:50 |
 | NLH €5/10 | 7% of checks | Sat around 23:00 | 2026-12-19 17:30 |
 | NLH €10/25 | 2% of checks | Thu around 01:00 | 2026-11-08 08:30 |
 | NLH €25/50 | 0% of checks | Fri around 05:00 | 2026-11-07 07:50 |
 | PLO €2/2 | 43% of checks | Sun around 02:00 | 2026-12-22 18:50 |
-| PLO5 €5/5 | 43% of checks | Fri around 20:00 | 2026-12-22 19:20 |
+| PLO5 €5/5 | 43% of checks | Fri around 20:00 | 2026-12-22 19:30 |
 | PLO6 €5/5 | 1% of checks | Sun around 01:00 | 2026-12-20 11:00 |
 | PLO5 €5/10 | 1% of checks | Sat around 16:00 | 2026-11-09 06:20 |
 | PLO5 €10/10 | 11% of checks | Fri around 23:00 | 2026-12-18 22:10 |
@@ -241,7 +241,7 @@ The most recent ones. The game is read from the tournament's name.
 
 | Tournament | Game | Buy-in | Entries | Seen |
 |:--|:--|--:|--:|:--|
-| CPM Christmas Edition - 1B | NLH | €150 | 72 | 2026-12-22 18:00 → 12-22 19:20 |
+| CPM Christmas Edition - 1B | NLH | €150 | 75 | 2026-12-22 18:00 → 12-22 19:30 |
 | Satellite to Czech Poker Masters - Day 1B | NLH | €30 | 88 | 2026-12-22 15:00 → 12-22 18:50 |
 | CPM Christmas Edit. - Day 1A | NLH | €150 | 122 | 2026-12-21 23:40 → 12-22 02:10 |
 | Czech Poker Masters Christmas Edition - Day 1A | NLH | €150 | 116 | 2026-12-21 18:00 → 12-21 23:30 |
@@ -261,14 +261,14 @@ The most recent ones. The game is read from the tournament's name.
 
 | Room | Last check | OK in the last 24 h | Most common problem |
 |:--|:--|--:|:--|
-| King's Rozvadov | ✅ 12-22 19:20 | 145 of 145 | · |
-| [King's Prague](KINGS_PRAGUE.md) | ✅ 12-22 19:20 | 145 of 145 | · |
-| [Grand Casino Aš](GRAND_CASINO_AS.md) | ✅ 12-22 19:20 | 145 of 145 | · |
-| [Card Casino Šamorín](CARD_CASINO.md) | ✅ 12-22 19:20 | 145 of 145 | · |
-| [Banco Casino Bratislava](BANCO.md) | ✅ 12-22 19:20 | 144 of 145 | HTTPError: HTTP Error 429: Too Many Requests |
-| [Olympic Park Tallinn](OLYMPIC_TALLINN.md) | ⚠️ 12-22 19:00 | 0 of 48 | couldn't confirm the page shows the right club |
-| [Olympic Voodoo Riga](OLYMPIC_RIGA.md) | ⚠️ 12-22 19:00 | 0 of 48 | couldn't confirm the page shows the right club |
-| [Olympic Casino Vilnius](OLYMPIC_VILNIUS.md) | ⚠️ 12-22 19:00 | 0 of 48 | couldn't confirm the page shows the right club |
+| King's Rozvadov | ✅ 12-22 19:30 | 145 of 145 | · |
+| [King's Prague](KINGS_PRAGUE.md) | ✅ 12-22 19:30 | 145 of 145 | · |
+| [Grand Casino Aš](GRAND_CASINO_AS.md) | ✅ 12-22 19:30 | 145 of 145 | · |
+| [Card Casino Šamorín](CARD_CASINO.md) | ✅ 12-22 19:30 | 145 of 145 | · |
+| [Banco Casino Bratislava](BANCO.md) | ✅ 12-22 19:30 | 144 of 145 | HTTPError: HTTP Error 429: Too Many Requests |
+| [Olympic Park Tallinn](OLYMPIC_TALLINN.md) | ⚠️ 12-22 19:30 | 0 of 49 | couldn't confirm the page shows the right club |
+| [Olympic Voodoo Riga](OLYMPIC_RIGA.md) | ⚠️ 12-22 19:30 | 0 of 49 | couldn't confirm the page shows the right club |
+| [Olympic Casino Vilnius](OLYMPIC_VILNIUS.md) | ⚠️ 12-22 19:30 | 0 of 49 | couldn't confirm the page shows the right club |
 
 ---
 Raw data: the `data` folder, one CSV file per month. To open one in Excel, use Data → From Text/CSV (double-clicking puts everything in one column in Polish Excel). The tracker is `tracker.py`; its schedule is in `.github/workflows/track.yml`.  
