@@ -2,14 +2,14 @@
 
 Prague's tables come in the same King's data feed as Rozvadov's, so they're read at every check (about every 10 minutes) without any extra visits, together with Prague's tournament clocks. All times are **Czech time** (same as Poland). Back to [King's Rozvadov](README.md).
 
-**Last check:** 2026-12-23 22:30 — ✅ OK  
-**Last 24 h:** 145 of 145 checks OK, longest gap 0 h 10 min · **Collecting since:** 2026-10-17 (9422 good checks)
+**Last check:** 2026-12-23 22:40 — ✅ OK  
+**Last 24 h:** 145 of 145 checks OK, longest gap 0 h 10 min · **Collecting since:** 2026-10-17 (9423 good checks)
 
-## Tables running at 2026-12-23 22:30
+## Tables running at 2026-12-23 22:40
 
 No tables were running.
 
-**Tournaments in play:** King's Prague Christmas Mystery Bounty (NLH, €100, €50 bounty, 38 of 64 left, late reg open, level 6, blinds 400/800/800)
+**Tournaments in play:** King's Prague Christmas Mystery Bounty (NLH, €100, €50 bounty, 36 of 65 left, late reg open, level 7, blinds 500/1000/1000)
 
 ## Festivals and schedule
 
@@ -88,7 +88,7 @@ Seated players at each game's tables. 0 = that game wasn't running.
 | 19:00 | 🟥 10% | 🟥 0% | 🟥 1% | 🟥 0% | 318 |
 | 20:00 | 🟥 18% | 🟥 0% | 🟥 0% | 🟥 0% | 322 |
 | 21:00 | 🟨 32% | 🟥 0% | 🟥 1% | 🟥 0% | 320 |
-| 22:00 | 🟨 47% | 🟥 0% | 🟥 1% | 🟥 2% | 319 |
+| 22:00 | 🟨 47% | 🟥 0% | 🟥 1% | 🟥 2% | 320 |
 | 23:00 | 🟨 49% | 🟥 0% | 🟥 3% | 🟥 2% | 316 |
 
 ## Festivals, holidays and normal days
@@ -97,7 +97,7 @@ Average seated players per check on each kind of day, in total and for NLH and O
 
 | Days | Dates | Checks | Players | NLH | Omaha | vs normal, same hour |
 |:--|:--|--:|--:|--:|--:|--:|
-| Normal days | 17 Oct – 23 Dec (54 days) | 7449 | 0.8 | 0.7 | 0.1 | -0.0 |
+| Normal days | 17 Oct – 23 Dec (54 days) | 7450 | 0.8 | 0.7 | 0.1 | +0.0 |
 | 🎪 EPT Prague | 2–13 Dec (12 days) | 1726 | 68.5 | 31.4 | 37.2 | +67.8 |
 | 📅 Public holidays | 28 Oct – 17 Nov (2 days) | 247 | 0.0 | 0.0 | 0.0 | -0.9 |
 
@@ -140,7 +140,7 @@ The most recent ones. The game is read from the tournament's name.
 
 | Tournament | Game | Buy-in | Entries | Seen |
 |:--|:--|--:|--:|:--|
-| King's Prague Christmas Mystery Bounty | NLH | €100 | 64 | 2026-12-23 19:20 → 12-23 22:30 |
+| King's Prague Christmas Mystery Bounty | NLH | €100 | 65 | 2026-12-23 19:20 → 12-23 22:40 |
 | Satellite to King's Prague Mystery Christmas | NLH | €30 | 68 | 2026-12-23 16:10 → 12-23 19:10 |
 | King's Prague Beginner's Mystery Bounty | NLH | €30 | 77 | 2026-10-20 18:20 → 12-23 02:20 |
 | King's Prague Beginner's Monday | NLH | €60 | 134 | 2026-10-19 18:00 → 12-22 03:10 |
