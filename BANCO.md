@@ -2,10 +2,10 @@
 
 Checks [its website](https://bancocasino.sk/ba/en) together with King's, about every 10 minutes. All times are **Czech time** (same as Poland and Slovakia). Back to [King's](README.md).
 
-**Last check:** 2026-12-23 13:50 — ✅ OK  
-**Checks so far:** 10131 successful out of 10729 (since 2026-10-10)
+**Last check:** 2026-12-23 14:00 — ✅ OK  
+**Checks so far:** 10132 successful out of 10730 (since 2026-10-10)
 
-## Tables running at 2026-12-23 13:50
+## Tables running at 2026-12-23 14:00
 
 No tables were running.
 
@@ -53,7 +53,7 @@ Seated players at each game's tables. 0 = that game wasn't running.
 | 11:00 | 0 | 0 | 0 | 0 | 0 | 1 | 1 | 0 |
 | 12:00 | 0 | 2 | 0 | 0 | 0 | 1 | 2 | 1 |
 | 13:00 | 0 | 3 | 0 | 0 | 0 | 1 | 2 | 1 |
-| 14:00 | 1 | 3 | 2 | 0 | 1 | 1 | 2 | 2 |
+| 14:00 | 1 | 3 | 2 | 0 | 1 | 1 | 2 | 1 |
 | 15:00 | 1 | 2 | 2 | 1 | 1 | 1 | 2 | 1 |
 | 16:00 | 1 | 2 | 1 | 1 | 2 | 2 | 1 | 1 |
 | 17:00 | 2 | 1 | 3 | 2 | 3 | 1 | 2 | 2 |
@@ -113,7 +113,7 @@ Seated players at each game's tables. 0 = that game wasn't running.
 | 11:00 | 🟥 5% | 🟥 0% | 🟥 1% | 🟥 0% | 🟥 0% | 🟥 2% | 🟥 0% | 🟥 0% | 279 |
 | 12:00 | 🟥 7% | 🟥 0% | 🟥 5% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 288 |
 | 13:00 | 🟥 7% | 🟥 0% | 🟥 9% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 287 |
-| 14:00 | 🟥 20% | 🟥 0% | 🟨 34% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 5% | 280 |
+| 14:00 | 🟥 20% | 🟥 0% | 🟨 34% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 5% | 281 |
 | 15:00 | 🟥 22% | 🟥 0% | 🟨 35% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 11% | 279 |
 | 16:00 | 🟨 25% | 🟥 0% | 🟨 49% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 14% | 279 |
 | 17:00 | 🟨 30% | 🟥 0% | 🟨 56% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 16% | 275 |
@@ -130,7 +130,7 @@ Average seated players per check on each kind of day, in total and for NLH and O
 
 | Days | Dates | Checks | Players | NLH | Omaha | vs normal, same hour |
 |:--|:--|--:|--:|--:|--:|--:|
-| Normal days | 13 Oct – 23 Dec (48 days) | 6723 | 5.9 | 2.9 | 2.5 | +0.0 |
+| Normal days | 13 Oct – 23 Dec (48 days) | 6724 | 5.9 | 2.9 | 2.5 | +0.0 |
 | 🎪 PPC festival | 4–16 Nov (13 days) | 1846 | 16.1 | 12.0 | 4.0 | +10.2 |
 | 🎪 Masters festival | 1–7 Dec (7 days) | 990 | 16.9 | 9.7 | 7.2 | +10.9 |
 | 📅 Public holidays | 23 Oct – 8 Dec (4 days) | 572 | 4.2 | 2.1 | 1.9 | -1.7 |
