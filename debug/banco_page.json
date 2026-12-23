@@ -1,9 +1,9 @@
 {
- "saved_at": "2026-12-22T22:50:23+01:00",
+ "saved_at": "2026-12-23T22:50:25+01:00",
  "status": "ok",
  "url": "https://bancocasino.sk/ba/en",
  "source": "direct",
- "now_playing_html": "        <div class='title'>Košice</div>            <div class=\"game-info\">\n                <div class=\"game-type info-item\">DCH 1/2&euro;</div><!--\n                                --><div class=\"buy-in info-item\">50&euro;</div>\n                <div class=\"players info-item\">\n                    7                    <i class=\"fa fa-users\"></i>\n                </div>\n                <a href=\"tel:+421918100100\" class=\"phone info-item\">\n                    <i class=\"fa fa-phone\"></i>\n                </a>\n            </div>\n                        <div class=\"title\">&nbsp;</div>\n                <div class=\"game-info\"></div>\n            <div class=\"game-info\"></div>\n        <div class=\"updated\">\n        <span>Aktualizované: </span>\n        22.12.2026 22:51            </div>\n",
+ "now_playing_html": "        <div class='title'>Košice</div>            <div class=\"game-info\">\n                <div class=\"game-type info-item\">NLHE 1/2&euro;</div><!--\n                                --><div class=\"buy-in info-item\">50&euro;</div>\n                <div class=\"players info-item\">\n                    6                    <i class=\"fa fa-users\"></i>\n                </div>\n                <a href=\"tel:+421918100100\" class=\"phone info-item\">\n                    <i class=\"fa fa-phone\"></i>\n                </a>\n            </div>\n                        <div class=\"title\">&nbsp;</div>\n                <div class=\"game-info\"></div>\n            <div class=\"game-info\"></div>\n        <div class=\"updated\">\n        <span>Aktualizované: </span>\n        23.12.2026 22:51            </div>\n",
  "tournaments": {
   "running": 0,
   "first": ""
