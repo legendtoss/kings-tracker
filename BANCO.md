@@ -2,10 +2,10 @@
 
 Checks [its website](https://bancocasino.sk/ba/en) together with King's, about every 10 minutes. All times are **Czech time** (same as Poland and Slovakia). Back to [King's](README.md).
 
-**Last check:** 2026-12-23 12:00 — ✅ OK  
-**Checks so far:** 10120 successful out of 10718 (since 2026-10-10)
+**Last check:** 2026-12-23 12:10 — ✅ OK  
+**Checks so far:** 10121 successful out of 10719 (since 2026-10-10)
 
-## Tables running at 2026-12-23 12:00
+## Tables running at 2026-12-23 12:10
 
 No tables were running.
 
@@ -111,7 +111,7 @@ Seated players at each game's tables. 0 = that game wasn't running.
 | 09:00 | 🟥 9% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 2% | 🟥 0% | 🟥 0% | 280 |
 | 10:00 | 🟥 4% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 2% | 🟥 0% | 🟥 0% | 280 |
 | 11:00 | 🟥 5% | 🟥 0% | 🟥 1% | 🟥 0% | 🟥 0% | 🟥 2% | 🟥 0% | 🟥 0% | 279 |
-| 12:00 | 🟥 7% | 🟥 0% | 🟥 5% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 283 |
+| 12:00 | 🟥 7% | 🟥 0% | 🟥 5% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 284 |
 | 13:00 | 🟥 7% | 🟥 0% | 🟥 9% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 281 |
 | 14:00 | 🟥 20% | 🟥 0% | 🟨 34% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 5% | 280 |
 | 15:00 | 🟥 22% | 🟥 0% | 🟨 35% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 11% | 279 |
@@ -130,7 +130,7 @@ Average seated players per check on each kind of day, in total and for NLH and O
 
 | Days | Dates | Checks | Players | NLH | Omaha | vs normal, same hour |
 |:--|:--|--:|--:|--:|--:|--:|
-| Normal days | 13 Oct – 23 Dec (48 days) | 6712 | 5.9 | 2.9 | 2.5 | +0.0 |
+| Normal days | 13 Oct – 23 Dec (48 days) | 6713 | 5.9 | 2.9 | 2.5 | +0.0 |
 | 🎪 PPC festival | 4–16 Nov (13 days) | 1846 | 16.1 | 12.0 | 4.0 | +10.2 |
 | 🎪 Masters festival | 1–7 Dec (7 days) | 990 | 16.9 | 9.7 | 7.2 | +10.9 |
 | 📅 Public holidays | 23 Oct – 8 Dec (4 days) | 572 | 4.2 | 2.1 | 1.9 | -1.7 |
