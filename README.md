@@ -6,10 +6,10 @@ Checks King's live cash games and tournaments about every 10 minutes and updates
 
 **🎯 Omaha right now:** no Omaha tables running at any room
 
-**Last check:** 2026-12-23 17:40 — ✅ OK (data feed)  
-**Last 24 h:** 145 of 145 checks OK, longest gap 0 h 10 min · **Collecting since:** 2026-10-06 (10730 good checks)
+**Last check:** 2026-12-23 17:50 — ✅ OK (data feed)  
+**Last 24 h:** 145 of 145 checks OK, longest gap 0 h 10 min · **Collecting since:** 2026-10-06 (10731 good checks)
 
-## Tables running at 2026-12-23 17:40
+## Tables running at 2026-12-23 17:50
 
 ```
 NLH  €1/2     8/8 players
@@ -17,7 +17,7 @@ NLH  €1/2     8/8 players
 ```
 **NLH:** 16 players at 2 tables
 
-**Tournaments in play:** Satellite to Czech Poker Masters - Day 1C (NLH, €30, 32 of 89 left, level 10, blinds 600/1200/1200)
+**Tournaments in play:** Satellite to Czech Poker Masters - Day 1C (NLH, €30, 31 of 89 left, level 10, blinds 600/1200/1200)
 
 ## Festivals and schedule
 
@@ -168,7 +168,7 @@ Seated players at each game's tables. 0 = that game wasn't running.
 | 14:00 | 🟩 80% | 🟥 18% | 🟥 2% | 🟨 37% | 🟥 20% | 🟥 0% | 🟥 0% | 🟥 4% | 356 |
 | 15:00 | 🟩 85% | 🟥 24% | 🟥 2% | 🟨 46% | 🟨 30% | 🟥 0% | 🟥 0% | 🟥 3% | 357 |
 | 16:00 | 🟩 90% | 🟨 26% | 🟥 3% | 🟨 51% | 🟨 38% | 🟥 0% | 🟥 2% | 🟥 4% | 361 |
-| 17:00 | 🟩 92% | 🟨 30% | 🟥 6% | 🟨 59% | 🟨 47% | 🟥 0% | 🟥 2% | 🟥 3% | 357 |
+| 17:00 | 🟩 92% | 🟨 30% | 🟥 6% | 🟨 59% | 🟨 47% | 🟥 0% | 🟥 2% | 🟥 3% | 358 |
 | 18:00 | 🟩 98% | 🟨 41% | 🟥 4% | 🟨 61% | 🟨 52% | 🟥 0% | 🟥 2% | 🟥 3% | 356 |
 | 19:00 | 🟩 98% | 🟨 44% | 🟥 4% | 🟨 60% | 🟨 59% | 🟥 0% | 🟥 1% | 🟥 4% | 358 |
 | 20:00 | 🟩 99% | 🟨 47% | 🟥 4% | 🟨 63% | 🟨 60% | 🟥 0% | 🟥 2% | 🟥 5% | 356 |
@@ -182,9 +182,9 @@ Average seated players per check on each kind of day, in total and for NLH and O
 
 | Days | Dates | Checks | Players | NLH | Omaha | vs normal, same hour |
 |:--|:--|--:|--:|--:|--:|--:|
-| Normal days | 6 Oct – 23 Dec (63 days) | 8477 | 30.2 | 21.8 | 8.5 | -0.0 |
+| Normal days | 6 Oct – 23 Dec (63 days) | 8478 | 30.2 | 21.8 | 8.5 | -0.0 |
 | ↳ with an Omaha tournament on the schedule | 10–23 Oct (3 days) | 428 | 50.5 | 36.7 | 13.8 | +20.6 |
-| ↳ without one | 7 Oct – 23 Dec (59 days) | 7992 | 29.2 | 21.0 | 8.1 | -1.1 |
+| ↳ without one | 7 Oct – 23 Dec (59 days) | 7993 | 29.2 | 21.0 | 8.1 | -1.1 |
 | 🎪 WSOP Super Circuit | 28 Oct – 11 Nov (15 days) | 2150 | 30.4 | 17.6 | 12.7 | +0.5 |
 | 📅 Public holidays | 17 Nov (1 day) | 103 | 13.2 | 13.0 | 0.2 | -23.4 |
 
@@ -195,7 +195,7 @@ Cash players grouped by how many players were still in tournaments at the time. 
 | Tournament players in action | Checks | Avg cash players | vs usual for that hour |
 |:--|--:|--:|--:|
 | none | 5222 | 18 | -2 |
-| 1–49 | 2156 | 21 | -20 |
+| 1–49 | 2157 | 21 | -20 |
 | 50–149 | 1681 | 43 | +2 |
 | 150 or more | 1515 | 71 | +33 |
 
@@ -206,7 +206,7 @@ NLH and PLO cash players depending on which tournament games were running. The g
 | Tournaments in play | Checks | NLH cash players | vs usual | PLO cash players | vs usual |
 |:--|--:|--:|--:|--:|--:|
 | none | 5222 | 11 | -2 | 7 | +0 |
-| only NLH tournaments | 4844 | 29 | +0 | 11 | -1 |
+| only NLH tournaments | 4845 | 29 | +0 | 11 | -1 |
 | a PLO tournament | 372 | 49 | +22 | 17 | +5 |
 | other tournament games | 136 | 40 | +22 | 17 | +9 |
 
@@ -214,7 +214,7 @@ NLH and PLO cash players depending on which tournament games were running. The g
 
 | Game | Running in | Most often | Last seen |
 |:--|--:|:--|:--|
-| NLH €1/2 | 79% of checks | Sun around 02:00 | 2026-12-23 17:40 |
+| NLH €1/2 | 79% of checks | Sun around 02:00 | 2026-12-23 17:50 |
 | NLH €2/4 | 31% of checks | Sat around 18:00 | 2026-12-22 02:50 |
 | NLH €5/5 | 0% of checks | Mon around 06:00 | 2026-12-14 06:50 |
 | NLH €5/10 | 7% of checks | Sat around 23:00 | 2026-12-19 17:30 |
@@ -239,7 +239,7 @@ The most recent ones. The game is read from the tournament's name.
 
 | Tournament | Game | Buy-in | Entries | Seen |
 |:--|:--|--:|--:|:--|
-| Satellite to Czech Poker Masters - Day 1C | NLH | €30 | 90 | 2026-12-23 15:00 → 12-23 17:40 |
+| Satellite to Czech Poker Masters - Day 1C | NLH | €30 | 90 | 2026-12-23 15:00 → 12-23 17:50 |
 | CPM Christmas Edition - 1B | NLH | €150 | 141 | 2026-12-22 18:00 → 12-23 03:20 |
 | Satellite to Czech Poker Masters - Day 1B | NLH | €30 | 88 | 2026-12-22 15:00 → 12-22 18:50 |
 | CPM Christmas Edit. - Day 1A | NLH | €150 | 122 | 2026-12-21 23:40 → 12-22 02:10 |
@@ -259,11 +259,11 @@ The most recent ones. The game is read from the tournament's name.
 
 | Room | Last check | OK in the last 24 h | Most common problem |
 |:--|:--|--:|:--|
-| King's Rozvadov | ✅ 12-23 17:40 | 145 of 145 | · |
-| [King's Prague](KINGS_PRAGUE.md) | ✅ 12-23 17:40 | 145 of 145 | · |
-| [Grand Casino Aš](GRAND_CASINO_AS.md) | ✅ 12-23 17:40 | 145 of 145 | · |
-| [Card Casino Šamorín](CARD_CASINO.md) | ✅ 12-23 17:40 | 145 of 145 | · |
-| [Banco Casino Bratislava](BANCO.md) | ✅ 12-23 17:40 | 144 of 145 | HTTPError: HTTP Error 429: Too Many Requests |
+| King's Rozvadov | ✅ 12-23 17:50 | 145 of 145 | · |
+| [King's Prague](KINGS_PRAGUE.md) | ✅ 12-23 17:50 | 145 of 145 | · |
+| [Grand Casino Aš](GRAND_CASINO_AS.md) | ✅ 12-23 17:50 | 145 of 145 | · |
+| [Card Casino Šamorín](CARD_CASINO.md) | ✅ 12-23 17:50 | 145 of 145 | · |
+| [Banco Casino Bratislava](BANCO.md) | ✅ 12-23 17:50 | 144 of 145 | HTTPError: HTTP Error 429: Too Many Requests |
 | [Olympic Park Tallinn](OLYMPIC_TALLINN.md) | ⚠️ 12-23 17:30 | 0 of 48 | couldn't confirm the page shows the right club |
 | [Olympic Voodoo Riga](OLYMPIC_RIGA.md) | ⚠️ 12-23 17:30 | 0 of 48 | couldn't confirm the page shows the right club |
 | [Olympic Casino Vilnius](OLYMPIC_VILNIUS.md) | ⚠️ 12-23 17:30 | 0 of 48 | couldn't confirm the page shows the right club |
