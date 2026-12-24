@@ -2,10 +2,10 @@
 
 Prague's tables come in the same King's data feed as Rozvadov's, so they're read at every check (about every 10 minutes) without any extra visits, together with Prague's tournament clocks. All times are **Czech time** (same as Poland). Back to [King's Rozvadov](README.md).
 
-**Last check:** 2026-12-24 23:50 — ✅ OK  
-**Last 24 h:** 145 of 145 checks OK, longest gap 0 h 10 min · **Collecting since:** 2026-10-17 (9574 good checks)
+**Last check:** 2026-12-25 00:00 — ✅ OK  
+**Last 24 h:** 145 of 145 checks OK, longest gap 0 h 10 min · **Collecting since:** 2026-10-17 (9575 good checks)
 
-## Tables running at 2026-12-24 23:50
+## Tables running at 2026-12-25 00:00
 
 No tables were running.
 
@@ -17,11 +17,11 @@ No tables were running.
 
 No Omaha tournaments on the schedule in the next 14 days.
 
-**Public holidays in the next 30 days** where most players come from (Czechia, Germany): Thu 24 Dec: Christmas Eve (Czechia) · Fri 25 Dec: Christmas Day (Czechia, Germany) · Sat 26 Dec: Second Day of Christmas (Czechia, Germany) · Fri 1 Jan: Independent Czech State Restoration Day (Czechia); New Year's Day (Czechia, Germany).
+**Public holidays in the next 30 days** where most players come from (Czechia, Germany): Fri 25 Dec: Christmas Day (Czechia, Germany) · Sat 26 Dec: Second Day of Christmas (Czechia, Germany) · Fri 1 Jan: Independent Czech State Restoration Day (Czechia); New Year's Day (Czechia, Germany).
 
 ## Busiest times so far
 
-*Normal days only: 2117 checks during festivals, cash-game events or public holidays are compared separately in “Festivals, holidays and normal days” below.*
+*Normal days only: 2118 checks during festivals, cash-game events or public holidays are compared separately in “Festivals, holidays and normal days” below.*
 
 Day, hour and average seated players (only day-hour slots seen on at least 2 different dates).
 
@@ -99,7 +99,7 @@ Average seated players per check on each kind of day, in total and for NLH and O
 |:--|:--|--:|--:|--:|--:|--:|
 | Normal days | 17 Oct – 23 Dec (54 days) | 7457 | 0.8 | 0.7 | 0.1 | -0.0 |
 | 🎪 EPT Prague | 2–13 Dec (12 days) | 1726 | 68.5 | 31.4 | 37.2 | +67.8 |
-| 📅 Public holidays | 28 Oct – 24 Dec (3 days) | 391 | 0.0 | 0.0 | 0.0 | -0.8 |
+| 📅 Public holidays | 28 Oct – 25 Dec (4 days) | 392 | 0.0 | 0.0 | 0.0 | -0.8 |
 
 ## All games seen
 

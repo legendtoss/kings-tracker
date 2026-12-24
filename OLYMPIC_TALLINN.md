@@ -2,7 +2,7 @@
 
 Reads [OlyBet's live cash games page](https://olybetpoker.com/ee/en/cash-games/) every 30 minutes (their site has bot protection, so the tracker checks gently and simply records it when a check is refused). All times are **Czech time** (Tallinn is one hour ahead). Back to [King's](README.md).
 
-**Last check:** 2026-12-24 23:30 — ⚠️ error: couldn't confirm the page shows the right club — details in `debug/olympic-tallinn_page.json`  
+**Last check:** 2026-12-25 00:00 — ⚠️ error: blocked by the site's bot protection — details in `debug/olympic-tallinn_page.json`  
 **Last 24 h:** 0 of 49 checks OK, longest gap 0 h 30 min · **Collecting since:** 2026-10-10 (273 good checks)
 
 **Club:** Olympic Park Casino
@@ -21,7 +21,7 @@ No tables were running.
 
 No Omaha tournaments on the schedule in the next 14 days.
 
-**Public holidays in the next 30 days** where most players come from (Estonia, Finland): Thu 24 Dec: Christmas Eve (Estonia, Finland) · Fri 25 Dec: Christmas Day (Estonia, Finland) · Sat 26 Dec: Second Day of Christmas (Estonia, Finland) · Fri 1 Jan: New Year's Day (Estonia, Finland) · Wed 6 Jan: Epiphany (Finland).
+**Public holidays in the next 30 days** where most players come from (Estonia, Finland): Fri 25 Dec: Christmas Day (Estonia, Finland) · Sat 26 Dec: Second Day of Christmas (Estonia, Finland) · Fri 1 Jan: New Year's Day (Estonia, Finland) · Wed 6 Jan: Epiphany (Finland).
 
 ## Busiest times so far
 
