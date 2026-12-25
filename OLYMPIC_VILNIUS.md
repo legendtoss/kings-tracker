@@ -2,7 +2,7 @@
 
 Reads [OlyBet's live cash games page](https://olybetpoker.com/lt/en/cash-games/) every 30 minutes (their site has bot protection, so the tracker checks gently and simply records it when a check is refused). All times are **Czech time** (Vilnius is one hour ahead). Back to [King's](README.md).
 
-**Last check:** 2026-12-25 23:30 — ⚠️ error: couldn't confirm the page shows the right club — details in `debug/olympic-vilnius_page.json`  
+**Last check:** 2026-12-26 00:00 — ⚠️ error: couldn't confirm the page shows the right club — details in `debug/olympic-vilnius_page.json`  
 **Last 24 h:** 0 of 49 checks OK, longest gap 0 h 30 min · **Collecting since:** 2026-10-10 (326 good checks)
 
 **Club:** Olympic Casino Vilnius, Lietuva
@@ -21,7 +21,7 @@ No tables were running.
 
 No Omaha tournaments on the schedule in the next 14 days.
 
-**Public holidays in the next 30 days** where most players come from (Lithuania, Latvia, Poland): Fri 25 Dec: Christmas Day (Lithuania, Latvia, Poland) · Sat 26 Dec: Second Day of Christmas (Lithuania, Latvia, Poland) · Thu 31 Dec: New Year's Eve (Latvia) · Fri 1 Jan: New Year's Day (Lithuania, Latvia, Poland) · Wed 6 Jan: Epiphany (Poland).
+**Public holidays in the next 30 days** where most players come from (Lithuania, Latvia, Poland): Sat 26 Dec: Second Day of Christmas (Lithuania, Latvia, Poland) · Thu 31 Dec: New Year's Eve (Latvia) · Fri 1 Jan: New Year's Day (Lithuania, Latvia, Poland) · Wed 6 Jan: Epiphany (Poland).
 
 ## Busiest times so far
 
