@@ -2,14 +2,14 @@
 
 Prague's tables come in the same King's data feed as Rozvadov's, so they're read at every check (about every 10 minutes) without any extra visits, together with Prague's tournament clocks. All times are **Czech time** (same as Poland). Back to [King's Rozvadov](README.md).
 
-**Last check:** 2026-12-25 20:20 — ✅ OK  
-**Last 24 h:** 145 of 145 checks OK, longest gap 0 h 10 min · **Collecting since:** 2026-10-17 (9697 good checks)
+**Last check:** 2026-12-25 20:30 — ✅ OK  
+**Last 24 h:** 145 of 145 checks OK, longest gap 0 h 10 min · **Collecting since:** 2026-10-17 (9698 good checks)
 
-## Tables running at 2026-12-25 20:20
+## Tables running at 2026-12-25 20:30
 
 No tables were running.
 
-**Tournaments in play:** Czech Poker Masters Christmas Edition - Day 1 PRAGUE (NLH, €150, 60 of 70 left, late reg open, level 3, blinds 200/500/500)
+**Tournaments in play:** Czech Poker Masters Christmas Edition - Day 1 PRAGUE (NLH, €150, 61 of 76 left, late reg open, level 3, blinds 200/500/500)
 
 ## Festivals and schedule
 
@@ -21,7 +21,7 @@ No Omaha tournaments on the schedule in the next 14 days.
 
 ## Busiest times so far
 
-*Normal days only: 2240 checks during festivals, cash-game events or public holidays are compared separately in “Festivals, holidays and normal days” below.*
+*Normal days only: 2241 checks during festivals, cash-game events or public holidays are compared separately in “Festivals, holidays and normal days” below.*
 
 Day, hour and average seated players (only day-hour slots seen on at least 2 different dates).
 
@@ -99,7 +99,7 @@ Average seated players per check on each kind of day, in total and for NLH and O
 |:--|:--|--:|--:|--:|--:|--:|
 | Normal days | 17 Oct – 23 Dec (54 days) | 7457 | 0.8 | 0.7 | 0.1 | -0.0 |
 | 🎪 EPT Prague | 2–13 Dec (12 days) | 1726 | 68.5 | 31.4 | 37.2 | +67.8 |
-| 📅 Public holidays | 28 Oct – 25 Dec (4 days) | 514 | 0.0 | 0.0 | 0.0 | -0.7 |
+| 📅 Public holidays | 28 Oct – 25 Dec (4 days) | 515 | 0.0 | 0.0 | 0.0 | -0.7 |
 
 ## All games seen
 
@@ -140,7 +140,7 @@ The most recent ones. The game is read from the tournament's name.
 
 | Tournament | Game | Buy-in | Entries | Seen |
 |:--|:--|--:|--:|:--|
-| Czech Poker Masters Christmas Edition - Day 1 PRAGUE | NLH | €150 | 70 | 2026-12-25 19:00 → 12-25 20:20 |
+| Czech Poker Masters Christmas Edition - Day 1 PRAGUE | NLH | €150 | 76 | 2026-12-25 19:00 → 12-25 20:30 |
 | Satellite to Czech Poker Masters - Day 1 PRAGUE | NLH | €30 | 91 | 2026-12-25 16:00 → 12-25 19:40 |
 | King's Prague Christmas Mystery Bounty | NLH | €100 | 82 | 2026-12-23 19:20 → 12-24 05:00 |
 | Satellite to King's Prague Mystery Christmas | NLH | €30 | 68 | 2026-12-23 16:10 → 12-23 19:10 |
