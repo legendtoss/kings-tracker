@@ -3713,3 +3713,4 @@
 2026-12-26 20:00,Sat,20,ok,1,1,NLH €1/2 [RUNNING]; PLO/NLH [WAITING],1,99,"[{""name"":""Christmas Deepstack"",""game"":""NLH"",""status"":""RUNNING"",""left"":99,""entries"":137,""buyin"":150,""prizepool"":20000,""currency"":""EUR"",""level"":8,""blinds"":""600/1200/1200"",""avg_stack"":55354,""start_stack"":40000,""late_reg_open"":true,""start"":""26.12. 17:00""}]",
 2026-12-26 20:10,Sat,20,ok,1,1,NLH €1/2 [RUNNING]; PLO/NLH [WAITING],,,,
 2026-12-26 20:20,Sat,20,ok,1,1,NLH €1/2 [RUNNING]; PLO/NLH [WAITING],,,,
+2026-12-26 20:30,Sat,20,ok,1,1,NLH €1/2 [RUNNING]; PLO/NLH [WAITING],1,98,"[{""name"":""Christmas Deepstack"",""game"":""NLH"",""status"":""BREAK"",""left"":98,""entries"":155,""buyin"":150,""prizepool"":20150,""currency"":""EUR"",""avg_stack"":63265,""start_stack"":40000,""late_reg_open"":true,""start"":""26.12. 17:00""}]",
