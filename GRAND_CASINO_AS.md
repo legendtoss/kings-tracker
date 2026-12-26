@@ -2,14 +2,14 @@
 
 Reads [Grand Casino Aš's live cash games](https://www.grandcasinoas.eu/en/poker/poker-live) every 10 minutes and its [current tournaments](https://www.grandcasinoas.eu/en/poker) every 30 minutes. All times are **Czech time** (same as Poland). Back to [King's](README.md).
 
-**Last check:** 2026-12-26 17:20 — ✅ OK  
-**Last 24 h:** 145 of 145 checks OK, longest gap 0 h 10 min · **Collecting since:** 2026-10-10 (11169 good checks)
+**Last check:** 2026-12-26 17:30 — ✅ OK  
+**Last 24 h:** 145 of 145 checks OK, longest gap 0 h 10 min · **Collecting since:** 2026-10-10 (11170 good checks)
 
-## Cash games at 2026-12-26 17:20
+## Cash games at 2026-12-26 17:30
 
 No cash games listed.
 
-**Tournaments in play at 2026-12-26 17:00:** Christmas Deepstack (NLH, €150, 37 of 37 left, on a break, late reg open)
+**Tournaments in play at 2026-12-26 17:30:** Christmas Deepstack (NLH, €150, 71 of 71 left, late reg open, level 2, blinds 100/200)
 
 ## Festivals and schedule
 
@@ -21,7 +21,7 @@ No Omaha tournaments on the schedule in the next 14 days.
 
 ## Running cash tables by hour
 
-*Normal days only: 3407 checks during festivals, cash-game events or public holidays are compared separately in “Festivals, holidays and normal days” below.*
+*Normal days only: 3408 checks during festivals, cash-game events or public holidays are compared separately in “Festivals, holidays and normal days” below.*
 
 Average number of running tables (Grand Casino Aš shows which games run, not how many players).
 
@@ -94,7 +94,7 @@ Average running tables per check on each kind of day, in total and for NLH and O
 | ↳ without one | 10 Oct – 23 Dec (51 days) | 7330 | 0.3 | 0.2 | 0.0 | -0.0 |
 | 🎪 PLO festival | 15–18 Oct (4 days) | 578 | 0.5 | 0.3 | 0.1 | +0.2 |
 | 🎪 GRND festival | 4–15 Nov (12 days) | 1718 | 1.2 | 1.0 | 0.2 | +0.9 |
-| 📅 Public holidays | 28 Oct – 26 Dec (8 days) | 1111 | 0.4 | 0.3 | 0.0 | +0.1 |
+| 📅 Public holidays | 28 Oct – 26 Dec (8 days) | 1112 | 0.4 | 0.3 | 0.0 | +0.1 |
 
 ## Tournaments seen
 
@@ -102,7 +102,7 @@ The most recent ones. The game is read from the tournament's name.
 
 | Tournament | Game | Buy-in | Entries | Seen |
 |:--|:--|--:|--:|:--|
-| Christmas Deepstack | NLH | €150 | 37 | 2026-12-26 17:00 |
+| Christmas Deepstack | NLH | €150 | 71 | 2026-12-26 17:00 |
 | Christmas Special | NLH | €100 | 126 | 2026-12-25 17:00 → 12-26 02:00 |
 | Classic Deepstack | NLH | €80 | 143 | 2026-10-17 18:00 → 12-20 03:00 |
 | Noon Turbo | NLH | €50 | 57 | 2026-10-17 13:00 → 12-19 17:00 |
