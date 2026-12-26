@@ -1,5 +1,5 @@
 {
- "saved_on": "2026-12-22",
+ "saved_on": "2026-12-26",
  "records": 1,
  "fields": [
   "gameProfile",
@@ -15,7 +15,7 @@
  "sample": [
   {
    "status": "STARTED",
-   "startTime": "2026-12-22T02:19:01",
+   "startTime": "2026-12-26T19:15:22",
    "startPlayingTime": null,
    "seatCount": 8,
    "playerCount": 1,
