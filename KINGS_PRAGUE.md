@@ -2,14 +2,14 @@
 
 Prague's tables come in the same King's data feed as Rozvadov's, so they're read at every check (about every 10 minutes) without any extra visits, together with Prague's tournament clocks. All times are **Czech time** (same as Poland). Back to [King's Rozvadov](README.md).
 
-**Last check:** 2026-12-27 22:40 — ✅ OK  
-**Last 24 h:** 142 of 145 checks OK, longest gap 0 h 10 min · **Collecting since:** 2026-10-17 (9996 good checks)
+**Last check:** 2026-12-27 22:50 — ✅ OK  
+**Last 24 h:** 142 of 145 checks OK, longest gap 0 h 10 min · **Collecting since:** 2026-10-17 (9997 good checks)
 
-## Tables running at 2026-12-27 22:40
+## Tables running at 2026-12-27 22:50
 
 No tables were running.
 
-**Tournaments in play:** King's Prague Sunday Knockout (Bounty 25 ) (NLH, €55, €25 bounty, 14 of 93 left, level 15, blinds 4000/8000/8000)
+**Tournaments in play:** King's Prague Sunday Knockout (Bounty 25 ) (NLH, €55, €25 bounty, 13 of 93 left, level 16, blinds 5000/10000/10000)
 
 ## Festivals and schedule
 
@@ -88,7 +88,7 @@ Seated players at each game's tables. 0 = that game wasn't running.
 | 19:00 | 🟥 10% | 🟥 0% | 🟥 1% | 🟥 0% | 324 |
 | 20:00 | 🟥 18% | 🟥 0% | 🟥 0% | 🟥 0% | 328 |
 | 21:00 | 🟨 32% | 🟥 0% | 🟥 1% | 🟥 0% | 326 |
-| 22:00 | 🟨 47% | 🟥 0% | 🟥 1% | 🟥 2% | 323 |
+| 22:00 | 🟨 47% | 🟥 0% | 🟥 1% | 🟥 2% | 324 |
 | 23:00 | 🟨 48% | 🟥 0% | 🟥 2% | 🟥 2% | 322 |
 
 ## Festivals, holidays and normal days
@@ -97,7 +97,7 @@ Average seated players per check on each kind of day, in total and for NLH and O
 
 | Days | Dates | Checks | Players | NLH | Omaha | vs normal, same hour |
 |:--|:--|--:|--:|--:|--:|--:|
-| Normal days | 17 Oct – 27 Dec (55 days) | 7591 | 0.8 | 0.7 | 0.1 | +0.0 |
+| Normal days | 17 Oct – 27 Dec (55 days) | 7592 | 0.8 | 0.7 | 0.1 | -0.0 |
 | 🎪 EPT Prague | 2–13 Dec (12 days) | 1726 | 68.5 | 31.4 | 37.2 | +67.8 |
 | 📅 Public holidays | 28 Oct – 26 Dec (5 days) | 679 | 0.1 | 0.1 | 0.0 | -0.7 |
 
@@ -140,7 +140,7 @@ The most recent ones. The game is read from the tournament's name.
 
 | Tournament | Game | Buy-in | Entries | Seen |
 |:--|:--|--:|--:|:--|
-| King's Prague Sunday Knockout (Bounty 25 ) | NLH | €55 | 93 | 2026-10-18 17:10 → 12-27 22:40 |
+| King's Prague Sunday Knockout (Bounty 25 ) | NLH | €55 | 93 | 2026-10-18 17:10 → 12-27 22:50 |
 | King's Prague Saturday Monsterstack | NLH | €100 | 90 | 2026-10-17 20:40 → 12-27 01:40 |
 | Czech Poker Masters Christmas Edition - Day 1 PRAGUE | NLH | €150 | 120 | 2026-12-25 19:00 → 12-26 03:50 |
 | Satellite to Czech Poker Masters - Day 1 PRAGUE | NLH | €30 | 91 | 2026-12-25 16:00 → 12-25 19:40 |
