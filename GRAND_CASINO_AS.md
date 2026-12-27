@@ -2,10 +2,10 @@
 
 Reads [Grand Casino Aš's live cash games](https://www.grandcasinoas.eu/en/poker/poker-live) every 10 minutes and its [current tournaments](https://www.grandcasinoas.eu/en/poker) every 30 minutes. All times are **Czech time** (same as Poland). Back to [King's](README.md).
 
-**Last check:** 2026-12-27 05:20 — ✅ OK  
-**Last 24 h:** 145 of 145 checks OK, longest gap 0 h 10 min · **Collecting since:** 2026-10-10 (11241 good checks)
+**Last check:** 2026-12-27 05:30 — ✅ OK  
+**Last 24 h:** 145 of 145 checks OK, longest gap 0 h 10 min · **Collecting since:** 2026-10-10 (11242 good checks)
 
-## Cash games at 2026-12-27 05:20
+## Cash games at 2026-12-27 05:30
 
 ```
 NLH      €1/2     running
@@ -37,7 +37,7 @@ Average number of running tables (Grand Casino Aš shows which games run, not ho
 | 02:00 | 0.0 | 0.0 | 0.0 | 0.0 | 0.8 | 2.6 | 3.2 | 0.9 |
 | 03:00 | 0.0 | 0.0 | 0.0 | 0.0 | 0.6 | 1.3 | 2.8 | 0.6 |
 | 04:00 | 0.0 | 0.0 | 0.0 | 0.0 | 0.5 | 1.1 | 1.8 | 0.5 |
-| 05:00 | 0.0 | 0.0 | 0.0 | 0.0 | 0.3 | 0.7 | 0.9 | 0.2 |
+| 05:00 | 0.0 | 0.0 | 0.0 | 0.0 | 0.3 | 0.7 | 1.0 | 0.3 |
 | 06:00 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.2 | 0.1 | 0.0 |
 | 07:00 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 |
 | 08:00 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 |
@@ -68,7 +68,7 @@ Average number of running tables (Grand Casino Aš shows which games run, not ho
 | 02:00 | 🟨 31% | 🟥 0% | 🟥 6% | 🟥 0% | 🟥 2% | 🟥 4% | 🟥 2% | 330 |
 | 03:00 | 🟨 27% | 🟥 0% | 🟥 7% | 🟥 1% | 🟥 2% | 🟥 3% | 🟥 1% | 326 |
 | 04:00 | 🟨 26% | 🟥 0% | 🟥 6% | 🟥 1% | 🟥 1% | 🟥 1% | 🟥 0% | 331 |
-| 05:00 | 🟥 19% | 🟥 0% | 🟥 3% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 327 |
+| 05:00 | 🟥 19% | 🟥 0% | 🟥 3% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 328 |
 | 06:00 | 🟥 5% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 325 |
 | 07:00 | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 325 |
 | 08:00 | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 324 |
@@ -94,9 +94,9 @@ Average running tables per check on each kind of day, in total and for NLH and O
 
 | Days | Dates | Checks | Tables | NLH | Omaha | vs normal, same hour |
 |:--|:--|--:|--:|--:|--:|--:|
-| Normal days | 10 Oct – 27 Dec (55 days) | 7795 | 0.3 | 0.3 | 0.0 | +0.0 |
+| Normal days | 10 Oct – 27 Dec (55 days) | 7796 | 0.3 | 0.3 | 0.0 | +0.0 |
 | ↳ with an Omaha tournament on the schedule | 30 Oct – 27 Nov (3 days) | 432 | 0.7 | 0.6 | 0.0 | +0.4 |
-| ↳ without one | 10 Oct – 27 Dec (52 days) | 7363 | 0.3 | 0.2 | 0.0 | -0.0 |
+| ↳ without one | 10 Oct – 27 Dec (52 days) | 7364 | 0.3 | 0.2 | 0.0 | -0.0 |
 | 🎪 PLO festival | 15–18 Oct (4 days) | 578 | 0.5 | 0.3 | 0.1 | +0.2 |
 | 🎪 GRND festival | 4–15 Nov (12 days) | 1718 | 1.2 | 1.0 | 0.2 | +0.9 |
 | 📅 Public holidays | 28 Oct – 26 Dec (8 days) | 1150 | 0.4 | 0.4 | 0.0 | +0.1 |
