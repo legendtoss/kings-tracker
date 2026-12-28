@@ -2,10 +2,10 @@
 
 Prague's tables come in the same King's data feed as Rozvadov's, so they're read at every check (about every 10 minutes) without any extra visits, together with Prague's tournament clocks. All times are **Czech time** (same as Poland). Back to [King's Rozvadov](README.md).
 
-**Last check:** 2026-12-28 05:10 — ✅ OK  
-**Last 24 h:** 137 of 145 checks OK, longest gap 0 h 10 min · **Collecting since:** 2026-10-17 (10030 good checks)
+**Last check:** 2026-12-28 05:20 — ✅ OK  
+**Last 24 h:** 137 of 145 checks OK, longest gap 0 h 10 min · **Collecting since:** 2026-10-17 (10031 good checks)
 
-## Tables running at 2026-12-28 05:10
+## Tables running at 2026-12-28 05:20
 
 No tables were running.
 
@@ -71,7 +71,7 @@ Seated players at each game's tables. 0 = that game wasn't running.
 | 02:00 | 🟥 21% | 🟥 1% | 🟥 0% | 🟥 3% | 334 |
 | 03:00 | 🟥 6% | 🟥 0% | 🟥 0% | 🟥 1% | 326 |
 | 04:00 | 🟥 2% | 🟥 0% | 🟥 0% | 🟥 0% | 327 |
-| 05:00 | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 322 |
+| 05:00 | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 323 |
 | 06:00 | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 312 |
 | 07:00 | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 309 |
 | 08:00 | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 309 |
@@ -97,7 +97,7 @@ Average seated players per check on each kind of day, in total and for NLH and O
 
 | Days | Dates | Checks | Players | NLH | Omaha | vs normal, same hour |
 |:--|:--|--:|--:|--:|--:|--:|
-| Normal days | 17 Oct – 28 Dec (56 days) | 7625 | 0.8 | 0.7 | 0.1 | -0.0 |
+| Normal days | 17 Oct – 28 Dec (56 days) | 7626 | 0.8 | 0.7 | 0.1 | -0.0 |
 | 🎪 EPT Prague | 2–13 Dec (12 days) | 1726 | 68.5 | 31.4 | 37.2 | +67.8 |
 | 📅 Public holidays | 28 Oct – 26 Dec (5 days) | 679 | 0.1 | 0.1 | 0.0 | -0.6 |
 
