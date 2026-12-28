@@ -1,6 +1,6 @@
 {
- "saved_on": "2026-12-28",
- "records": 4,
+ "saved_on": "2026-12-29",
+ "records": 3,
  "fields": [
   "activePause",
   "activePlayers",
@@ -40,7 +40,6 @@
   "startingStack",
   "status",
   "stickerText",
-  "subName",
   "totalChipCount",
   "totalEntries",
   "tournamentName",
@@ -49,13 +48,13 @@
  ],
  "sample": [
   {
-   "referenceTime": "2026-12-28T00:00:21.494",
-   "name": "CZPM Christmas - Day 2",
-   "fullName": "CZPM Christmas - Day 2",
-   "tournamentName": "CZPM Christmas",
-   "notes": "All players ITM",
-   "color": "#880e4f",
-   "background": "world_series_poker.jpg",
+   "referenceTime": "2026-12-28T23:59:50.688",
+   "name": "Czech Poker Masters \"Christmas Edition\" - Final Day",
+   "fullName": "Czech Poker Masters \"Christmas Edition\" - Final Day",
+   "tournamentName": "Czech Poker Masters \"Christmas Edition\"",
+   "notes": "",
+   "color": "#1a237e",
+   "background": "chips_kings_cards.jpg",
    "status": "RUNNING",
    "isPaused": false,
    "currency": "EUR",
@@ -66,17 +65,17 @@
    "startingStack": 50000,
    "openRegistration": false,
    "lateRegistrationUntilLevel": null,
-   "expectedLastLevel": 28,
-   "start": "2026-12-27T16:47:08",
-   "pausedSeconds": 0,
-   "pausedMillis": 0,
-   "flightGameTimeDelta": 0,
-   "stickerText": "♠♥♦♣ 10x KINGS MILLION EUROPEAN POKER PACKAGES (3500€) included in prizepool ♠♥♦♣ All players in Day 2 already recieved 300 € to their casino wallet  ♠♥♦♣ We are playing down to 24 players or untill the end of level 28 ♠♥♦♣",
+   "expectedLastLevel": null,
+   "start": "2026-12-28T14:00:55",
+   "pausedSeconds": 5465,
+   "pausedMillis": 5465223,
+   "flightGameTimeDelta": -5465223,
+   "stickerText": "♠♥♦♣ 10x KINGS MILLION EUROPEAN POKER PACKAGES (3500€) included in prizepool ♠♥♦♣ Redraw at last 24/16/9 players",
    "totalEntries": 3370,
-   "activePlayers": 71,
+   "activePlayers": 2,
    "totalChipCount": 168500000,
-   "averageStack": 2373240,
-   "nextBreakStart": "2026-12-28T01:37:08.274",
+   "averageStack": 84250000,
+   "nextBreakStart": "2026-12-29T00:58:26.706",
    "nextBreakSeconds": 900,
    "entryValue": 150,
    "serviceFee": 0,
@@ -93,476 +92,38 @@
      "to": 2,
      "amount": 30000,
      "label": "3500€ KMEPC package"
-    },
-    {
-     "from": 3,
-     "to": 3,
-     "amount": 21200,
-     "label": "3500€ KMEPC package"
-    },
-    {
-     "from": 4,
-     "to": 4,
-     "amount": 15500,
-     "label": "3500€ KMEPC package"
-    },
-    {
-     "from": 5,
-     "to": 5,
-     "amount": 11600,
-     "label": "3500€ KMEPC package"
-    },
-    {
-     "from": 6,
-     "to": 6,
-     "amount": 8700,
-     "label": "3500€ KMEPC package"
-    },
-    {
-     "from": 7,
-     "to": 7,
-     "amount": 6425,
-     "label": "3500€ KMEPC package"
-    },
-    {
-     "from": 8,
-     "to": 8,
-     "amount": 4775,
-     "label": "3500€ KMEPC package"
-    },
-    {
-     "from": 9,
-     "to": 9,
-     "amount": 3500,
-     "label": "3500€ KMEPC package"
-    },
-    {
-     "from": 10,
-     "to": 10,
-     "amount": 2580,
-     "label": "3500€ KMEPC package"
-    },
-    {
-     "from": 11,
-     "to": 11,
-     "amount": 2580,
-     "label": null
-    },
-    {
-     "from": 12,
-     "to": 15,
-     "amount": 1885,
-     "label": null
-    },
-    {
-     "from": 16,
-     "to": 20,
-     "amount": 1370,
-     "label": null
-    },
-    {
-     "from": 21,
-     "to": 27,
-     "amount": 975,
-     "label": null
-    },
-    {
-     "from": 28,
-     "to": 44,
-     "amount": 675,
-     "label": null
-    },
-    {
-     "from": 45,
-     "to": 62,
-     "amount": 445,
-     "label": null
-    },
-    {
-     "from": 63,
-     "to": 71,
-     "amount": 290,
-     "label": null
     }
    ],
    "currentLevel": {
-    "start": "2026-12-27T23:37:08.274",
-    "gameEnd": "2026-12-28T00:17:08.274",
-    "levelEnd": "2026-12-28T00:17:08.274",
-    "sb": 40000,
-    "bb": 80000,
-    "number": 24,
-    "gameSeconds": 2400,
+    "start": "2026-12-28T23:18:26.706",
+    "gameEnd": "2026-12-29T00:08:26.706",
+    "levelEnd": "2026-12-29T00:08:26.706",
+    "sb": 1000000,
+    "bb": 2000000,
+    "number": 38,
+    "gameSeconds": 3000,
     "breakSeconds": 0,
     "limits": null,
-    "ante": 80000
+    "ante": 2000000
    },
    "nextLevels": [
     {
-     "sb": 50000,
-     "bb": 100000,
-     "number": 25,
-     "gameSeconds": 2400,
-     "breakSeconds": 0,
-     "limits": null,
-     "ante": 100000
-    },
-    {
-     "sb": 60000,
-     "bb": 120000,
-     "number": 26,
-     "gameSeconds": 2400,
+     "sb": 1000000,
+     "bb": 2500000,
+     "number": 39,
+     "gameSeconds": 3000,
      "breakSeconds": 900,
      "limits": null,
-     "ante": 120000
-    }
-   ],
-   "softPauseEnd": null,
-   "activePause": null,
-   "plannedEnd": null,
-   "winningStructureType": "STANDARD",
-   "levelCount": 28,
-   "reEntryCountLimit": 0,
-   "subName": "All players ITM",
-   "availableTickets": {
-    "buyIn": 150,
-    "serviceFee": 0,
-    "addon": null,
-    "rebuy": null,
-    "addOnLimit": null,
-    "reBuyLimit": null
-   },
-   "tournament_id": 13949
-  },
-  {
-   "referenceTime": "2026-12-28T00:00:24.421",
-   "name": "Czech Poker Masters High Roller",
-   "fullName": "Czech Poker Masters High Roller",
-   "tournamentName": "Czech Poker Masters High Roller",
-   "notes": null,
-   "color": "#bf360c",
-   "background": null,
-   "status": "RUNNING",
-   "isPaused": false,
-   "currency": "EUR",
-   "effectivePrizePool": 97020,
-   "guaranteeInEffect": false,
-   "overlay": null,
-   "reEntryMaxCount": null,
-   "startingStack": 100000,
-   "openRegistration": false,
-   "lateRegistrationUntilLevel": 8,
-   "expectedLastLevel": null,
-   "start": "2026-12-27T18:00:18",
-   "pausedSeconds": 35,
-   "pausedMillis": 35769,
-   "flightGameTimeDelta": -35769,
-   "stickerText": "♠♥♦♣ Redraw last 27, 18 players and Final table ♠♥♦♣",
-   "totalEntries": 385,
-   "activePlayers": 73,
-   "totalChipCount": 38500000,
-   "averageStack": 527397,
-   "nextBreakStart": "2026-12-28T10:15:54.251",
-   "nextBreakSeconds": null,
-   "entryValue": 300,
-   "serviceFee": 0,
-   "bountyValue": null,
-   "payoutPositions": [
-    {
-     "from": 1,
-     "to": 1,
-     "amount": 20628,
-     "label": null
+     "ante": 2500000
     },
     {
-     "from": 2,
-     "to": 2,
-     "amount": 13648,
-     "label": null
-    },
-    {
-     "from": 3,
-     "to": 3,
-     "amount": 9234,
-     "label": null
-    },
-    {
-     "from": 4,
-     "to": 4,
-     "amount": 6391,
-     "label": null
-    },
-    {
-     "from": 5,
-     "to": 5,
-     "amount": 4526,
-     "label": null
-    },
-    {
-     "from": 6,
-     "to": 6,
-     "amount": 3283,
-     "label": null
-    },
-    {
-     "from": 7,
-     "to": 7,
-     "amount": 2440,
-     "label": null
-    },
-    {
-     "from": 8,
-     "to": 8,
-     "amount": 1859,
-     "label": null
-    },
-    {
-     "from": 9,
-     "to": 9,
-     "amount": 1453,
-     "label": null
-    },
-    {
-     "from": 10,
-     "to": 11,
-     "amount": 1165,
-     "label": null
-    },
-    {
-     "from": 12,
-     "to": 13,
-     "amount": 960,
-     "label": null
-    },
-    {
-     "from": 14,
-     "to": 17,
-     "amount": 814,
-     "label": null
-    },
-    {
-     "from": 18,
-     "to": 26,
-     "amount": 709,
-     "label": null
-    },
-    {
-     "from": 27,
-     "to": 35,
-     "amount": 637,
-     "label": null
-    },
-    {
-     "from": 36,
-     "to": 58,
-     "amount": 606,
-     "label": null
-    }
-   ],
-   "currentLevel": {
-    "start": "2026-12-27T23:50:54.251",
-    "gameEnd": "2026-12-28T00:15:54.251",
-    "levelEnd": "2026-12-28T00:15:54.251",
-    "sb": 10000,
-    "bb": 20000,
-    "number": 13,
-    "gameSeconds": 1500,
-    "breakSeconds": 0,
-    "limits": null,
-    "ante": 20000
-   },
-   "nextLevels": [
-    {
-     "sb": 15000,
-     "bb": 30000,
-     "number": 14,
-     "gameSeconds": 1500,
-     "breakSeconds": 0,
-     "limits": null,
-     "ante": 30000
-    },
-    {
-     "sb": 20000,
-     "bb": 40000,
-     "number": 15,
-     "gameSeconds": 1500,
-     "breakSeconds": 0,
-     "limits": null,
-     "ante": 40000
-    }
-   ],
-   "softPauseEnd": null,
-   "activePause": null,
-   "plannedEnd": null,
-   "winningStructureType": "STANDARD",
-   "levelCount": null,
-   "reEntryCountLimit": null,
-   "availableTickets": {
-    "buyIn": 300,
-    "serviceFee": 0,
-    "addon": null,
-    "rebuy": null,
-    "addOnLimit": null,
-    "reBuyLimit": null
-   },
-   "tournament_id": 13933
-  },
-  {
-   "referenceTime": "2026-12-28T00:00:00.640",
-   "name": "Czech Poker Masters \"Christmas Edition\" - Final Day",
-   "fullName": "Czech Poker Masters \"Christmas Edition\" - Final Day",
-   "tournamentName": "Czech Poker Masters \"Christmas Edition\"",
-   "notes": "",
-   "color": "#1a237e",
-   "background": "chips_kings_cards.jpg",
-   "status": "READY_FOR_PUBLICATION",
-   "isPaused": false,
-   "currency": "EUR",
-   "effectivePrizePool": 424620,
-   "guaranteeInEffect": false,
-   "overlay": null,
-   "reEntryMaxCount": 0,
-   "startingStack": 50000,
-   "openRegistration": false,
-   "lateRegistrationUntilLevel": null,
-   "expectedLastLevel": null,
-   "start": "2026-12-28T14:00:00",
-   "pausedSeconds": null,
-   "pausedMillis": null,
-   "flightGameTimeDelta": null,
-   "stickerText": "♠♥♦♣ 10x KINGS MILLION EUROPEAN POKER PACKAGES (3500€) included in prizepool ♠♥♦♣",
-   "totalEntries": 0,
-   "activePlayers": 0,
-   "totalChipCount": 0,
-   "averageStack": 0,
-   "nextBreakStart": null,
-   "nextBreakSeconds": null,
-   "entryValue": 150,
-   "serviceFee": 0,
-   "bountyValue": null,
-   "payoutPositions": [
-    {
-     "from": 1,
-     "to": 1,
-     "amount": 48500,
-     "label": "3500€ KMEPC package"
-    },
-    {
-     "from": 2,
-     "to": 2,
-     "amount": 30000,
-     "label": "3500€ KMEPC package"
-    },
-    {
-     "from": 3,
-     "to": 3,
-     "amount": 21200,
-     "label": "3500€ KMEPC package"
-    },
-    {
-     "from": 4,
-     "to": 4,
-     "amount": 15500,
-     "label": "3500€ KMEPC package"
-    },
-    {
-     "from": 5,
-     "to": 5,
-     "amount": 11600,
-     "label": "3500€ KMEPC package"
-    },
-    {
-     "from": 6,
-     "to": 6,
-     "amount": 8700,
-     "label": "3500€ KMEPC package"
-    },
-    {
-     "from": 7,
-     "to": 7,
-     "amount": 6425,
-     "label": "3500€ KMEPC package"
-    },
-    {
-     "from": 8,
-     "to": 8,
-     "amount": 4775,
-     "label": "3500€ KMEPC package"
-    },
-    {
-     "from": 9,
-     "to": 9,
-     "amount": 3500,
-     "label": "3500€ KMEPC package"
-    },
-    {
-     "from": 10,
-     "to": 10,
-     "amount": 2580,
-     "label": "3500€ KMEPC package"
-    },
-    {
-     "from": 11,
-     "to": 11,
-     "amount": 2580,
-     "label": null
-    },
-    {
-     "from": 12,
-     "to": 15,
-     "amount": 1885,
-     "label": null
-    },
-    {
-     "from": 16,
-     "to": 20,
-     "amount": 1370,
-     "label": null
-    },
-    {
-     "from": 21,
-     "to": 27,
-     "amount": 975,
-     "label": null
-    },
-    {
-     "from": 28,
-     "to": 44,
-     "amount": 675,
-     "label": null
-    },
-    {
-     "from": 45,
-     "to": 62,
-     "amount": 445,
-     "label": null
-    },
-    {
-     "from": 63,
-     "to": 71,
-     "amount": 290,
-     "label": null
-    }
-   ],
-   "currentLevel": null,
-   "nextLevels": [
-    {
-     "sb": 100000,
-     "bb": 250000,
-     "number": 29,
+     "sb": 1500000,
+     "bb": 3000000,
+     "number": 40,
      "gameSeconds": 3000,
      "breakSeconds": 0,
      "limits": null,
-     "ante": 250000
-    },
-    {
-     "sb": 150000,
-     "bb": 300000,
-     "number": 30,
-     "gameSeconds": 3000,
-     "breakSeconds": 0,
-     "limits": null,
-     "ante": 300000
+     "ante": 3000000
     }
    ],
    "softPauseEnd": null,
@@ -582,17 +143,184 @@
    "tournament_id": 13950
   },
   {
-   "referenceTime": "2026-12-28T00:00:00.728",
+   "referenceTime": "2026-12-28T23:59:50.777",
    "name": "CPM Closer",
    "fullName": "CPM Closer",
    "tournamentName": "CPM Closer",
    "notes": null,
    "color": "#1a237e",
    "background": null,
+   "status": "RUNNING",
+   "isPaused": false,
+   "currency": "EUR",
+   "effectivePrizePool": 26292,
+   "guaranteeInEffect": false,
+   "overlay": null,
+   "reEntryMaxCount": null,
+   "startingStack": 20000,
+   "openRegistration": false,
+   "lateRegistrationUntilLevel": 8,
+   "expectedLastLevel": null,
+   "start": "2026-12-28T18:00:18",
+   "pausedSeconds": 178,
+   "pausedMillis": 178270,
+   "flightGameTimeDelta": -178270,
+   "stickerText": null,
+   "totalEntries": 313,
+   "activePlayers": 46,
+   "totalChipCount": 6260000,
+   "averageStack": 136087,
+   "nextBreakStart": "2026-12-29T01:38:16.454",
+   "nextBreakSeconds": 900,
+   "entryValue": 100,
+   "serviceFee": 0,
+   "bountyValue": null,
+   "payoutPositions": [
+    {
+     "from": 1,
+     "to": 1,
+     "amount": 5900,
+     "label": null
+    },
+    {
+     "from": 2,
+     "to": 2,
+     "amount": 3861,
+     "label": null
+    },
+    {
+     "from": 3,
+     "to": 3,
+     "amount": 2589,
+     "label": null
+    },
+    {
+     "from": 4,
+     "to": 4,
+     "amount": 1780,
+     "label": null
+    },
+    {
+     "from": 5,
+     "to": 5,
+     "amount": 1256,
+     "label": null
+    },
+    {
+     "from": 6,
+     "to": 6,
+     "amount": 910,
+     "label": null
+    },
+    {
+     "from": 7,
+     "to": 7,
+     "amount": 678,
+     "label": null
+    },
+    {
+     "from": 8,
+     "to": 8,
+     "amount": 519,
+     "label": null
+    },
+    {
+     "from": 9,
+     "to": 9,
+     "amount": 409,
+     "label": null
+    },
+    {
+     "from": 10,
+     "to": 11,
+     "amount": 332,
+     "label": null
+    },
+    {
+     "from": 12,
+     "to": 13,
+     "amount": 278,
+     "label": null
+    },
+    {
+     "from": 14,
+     "to": 17,
+     "amount": 240,
+     "label": null
+    },
+    {
+     "from": 18,
+     "to": 26,
+     "amount": 214,
+     "label": null
+    },
+    {
+     "from": 27,
+     "to": 46,
+     "amount": 204,
+     "label": null
+    }
+   ],
+   "currentLevel": {
+    "start": "2026-12-28T23:58:16.454",
+    "gameEnd": "2026-12-29T00:18:16.454",
+    "levelEnd": "2026-12-29T00:18:16.454",
+    "sb": 4000,
+    "bb": 8000,
+    "number": 16,
+    "gameSeconds": 1200,
+    "breakSeconds": 0,
+    "limits": "",
+    "ante": 8000
+   },
+   "nextLevels": [
+    {
+     "sb": 5000,
+     "bb": 10000,
+     "number": 17,
+     "gameSeconds": 1200,
+     "breakSeconds": 0,
+     "limits": "",
+     "ante": 10000
+    },
+    {
+     "sb": 6000,
+     "bb": 12000,
+     "number": 18,
+     "gameSeconds": 1200,
+     "breakSeconds": 0,
+     "limits": "",
+     "ante": 12000
+    }
+   ],
+   "softPauseEnd": null,
+   "activePause": null,
+   "plannedEnd": null,
+   "winningStructureType": "STANDARD",
+   "levelCount": null,
+   "reEntryCountLimit": null,
+   "availableTickets": {
+    "buyIn": 100,
+    "serviceFee": 0,
+    "addon": null,
+    "rebuy": null,
+    "addOnLimit": null,
+    "reBuyLimit": null
+   },
+   "tournament_id": 13934
+  },
+  {
+   "referenceTime": "2026-12-29T00:00:17.676",
+   "name": "King's 2026 Farewell Tuesday",
+   "fullName": "King's 2026 Farewell Tuesday",
+   "tournamentName": "King's 2026 Farewell Tuesday",
+   "notes": null,
+   "color": "#1a237e",
+   "background": null,
    "status": "READY_FOR_PUBLICATION",
    "isPaused": false,
    "currency": "EUR",
-   "effectivePrizePool": 10000,
+   "effectivePrizePool": 15000,
    "guaranteeInEffect": true,
    "overlay": null,
    "reEntryMaxCount": null,
@@ -600,7 +328,7 @@
    "openRegistration": true,
    "lateRegistrationUntilLevel": 8,
    "expectedLastLevel": null,
-   "start": "2026-12-28T18:00:00",
+   "start": "2026-12-29T16:00:00",
    "pausedSeconds": null,
    "pausedMillis": null,
    "flightGameTimeDelta": null,
@@ -650,7 +378,7 @@
     "addOnLimit": null,
     "reBuyLimit": null
    },
-   "tournament_id": 13934
+   "tournament_id": 13935
   }
  ]
 }
