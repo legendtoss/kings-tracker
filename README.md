@@ -2,12 +2,12 @@
 
 Checks King's live cash games and tournaments about every 10 minutes and updates this page by itself. All times are **Czech time** (same as Poland). Also tracking: [King's Prague](KINGS_PRAGUE.md) · [Card Casino Šamorín](CARD_CASINO.md) · [Grand Casino Aš](GRAND_CASINO_AS.md) · [Banco Casino Bratislava](BANCO.md) · [Olympic Park Tallinn](OLYMPIC_TALLINN.md) · [Olympic Voodoo Riga](OLYMPIC_RIGA.md) · [Olympic Casino Vilnius](OLYMPIC_VILNIUS.md).
 
-**Right now:** King's: 3 tables, 25 players · [King's Prague](KINGS_PRAGUE.md): 0 tables, 0 players · [Card Casino Šamorín](CARD_CASINO.md): 0 tables, 0 players · [Grand Casino Aš](GRAND_CASINO_AS.md): 0 tables running · [Olympic Park Tallinn](OLYMPIC_TALLINN.md): couldn't be read at 06:00 · [Olympic Voodoo Riga](OLYMPIC_RIGA.md): couldn't be read at 06:00 · [Olympic Vilnius](OLYMPIC_VILNIUS.md): couldn't be read at 06:00 · [Banco](BANCO.md): 0 tables, 0 players
+**Right now:** King's: couldn't be read · [King's Prague](KINGS_PRAGUE.md): couldn't be read · [Card Casino Šamorín](CARD_CASINO.md): couldn't be read · [Olympic Park Tallinn](OLYMPIC_TALLINN.md): couldn't be read at 06:00 · [Olympic Voodoo Riga](OLYMPIC_RIGA.md): couldn't be read at 06:00 · [Olympic Vilnius](OLYMPIC_VILNIUS.md): couldn't be read at 06:00
 
 **🎯 Omaha right now:** King's Rozvadov: PLO €2/2 (9 players)
 
-**Last check:** 2026-12-28 06:10 — ✅ OK (data feed)  
-**Last 24 h:** 137 of 145 checks OK, longest gap 0 h 10 min · **Collecting since:** 2026-10-06 (11373 good checks)
+**Last check:** 2026-12-28 06:20 — ⚠️ error: couldn't read the tables on the page — details in `debug/last_problem.json`  
+**Last 24 h:** 136 of 145 checks OK, longest gap 0 h 10 min · **Collecting since:** 2026-10-06 (11373 good checks)
 
 ## Tables running at 2026-12-28 06:10
 
@@ -261,11 +261,11 @@ The most recent ones. The game is read from the tournament's name.
 
 | Room | Last check | OK in the last 24 h | Most common problem |
 |:--|:--|--:|:--|
-| King's Rozvadov | ✅ 12-28 06:10 | 137 of 145 | couldn't read the tables on the page |
-| [King's Prague](KINGS_PRAGUE.md) | ✅ 12-28 06:10 | 137 of 145 | King's feed couldn't be read |
-| [Grand Casino Aš](GRAND_CASINO_AS.md) | ✅ 12-28 06:10 | 139 of 139 | · |
-| [Card Casino Šamorín](CARD_CASINO.md) | ✅ 12-28 06:10 | 139 of 145 | the feed failed and there was no time left for the browser backup |
-| [Banco Casino Bratislava](BANCO.md) | ✅ 12-28 06:10 | 138 of 139 | HTTPError: HTTP Error 429: Too Many Requests |
+| King's Rozvadov | ⚠️ 12-28 06:20 | 136 of 145 | couldn't read the tables on the page |
+| [King's Prague](KINGS_PRAGUE.md) | ⚠️ 12-28 06:20 | 136 of 145 | King's feed couldn't be read |
+| [Grand Casino Aš](GRAND_CASINO_AS.md) | ✅ 12-28 06:10 | 138 of 138 | · |
+| [Card Casino Šamorín](CARD_CASINO.md) | ⚠️ 12-28 06:20 | 138 of 145 | the feed failed and there was no time left for the browser backup |
+| [Banco Casino Bratislava](BANCO.md) | ✅ 12-28 06:10 | 137 of 138 | HTTPError: HTTP Error 429: Too Many Requests |
 | [Olympic Park Tallinn](OLYMPIC_TALLINN.md) | ⚠️ 12-28 06:00 | 0 of 45 | couldn't confirm the page shows the right club |
 | [Olympic Voodoo Riga](OLYMPIC_RIGA.md) | ⚠️ 12-28 06:00 | 0 of 45 | blocked by the site's bot protection |
 | [Olympic Casino Vilnius](OLYMPIC_VILNIUS.md) | ⚠️ 12-28 06:00 | 0 of 45 | blocked by the site's bot protection |
