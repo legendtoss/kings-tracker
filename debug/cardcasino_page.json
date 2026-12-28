@@ -1,25 +1,6 @@
 {
- "saved_at": "2026-12-28T06:40:20+01:00",
- "status": "ok",
+ "saved_at": "2026-12-28T07:30:30+01:00",
+ "status": "error: the feed failed and there was no time left for the browser backup",
  "url": "https://www.cardcasino.sk/ajax/cashgames.php?lang=EN",
- "feed": "HTTPError: HTTP Error 403: Forbidden",
- "page_text_start": "CASHGAME\nCASH GAME 5€/5€\nCASH GAME 5€/5€\nCASH GAME 5€/5€\nPOKER\nCASINO\nPROMOTIONS\nACCOMMODATION\nBANK TRANSFER\nCONTACT\nHOTEL BOOKING\nCASH GAME\nCASH GAMES\nGame limits\n\nRAKE 5%, CAP €25, HIGHER STAKES TO BE DISCUSSED\n\nNO GAMES CURRENTLY\nCURRENT TOURNAMENTS\nMAKE A FLUSH IN ALL FOUR SUITS IN A CASH GAME AND WIN REWARDS WORTH HUNDREDS OF EUROS!\n\nCash game players, attention! Every Tuesday and Thursday, we have an exciting promotion prepared for you, giving you the chance to boost your stack by hundreds of euros. How does it work?\n\nMORE INFORMATION\nCARD INTRODUCES A NEW CASH GAME JACKPOT\n\nPoker action at the largest casino in Slovakia brings not only prestigious tournaments and major festivals, but also attractive promotions for cash game players. With the arrival of autumn, Card Casino Šamorín presents a new feature that brings several bonuses together under one clear and transparent system – the Cash Game Jackpot.\n\nMORE INFORMATION\nCASH GAME PLO 5/5 EVERY MONDAY NIGHT AT CARD CASINO ŠAMORÍN!\n\nEvery Monday at Card Casino Šamorín is all about pure poker action! The regular Cash Game PLO 5/5 is here for all fans of Pot Limit Omaha who are looking for excitement, strategy, and big pots.\n\nMORE INFORMATION\nPOKER\nCASINO\nPROMOTIONS\nACCOMMODATION\nBANK TRANSFER\nCONTACT\nHOTEL BOOKING\n\nKRAJINSKÁ CESTA 21\nŠAMORÍN 931 01\nSLOVAKIA\n\nNAVIGATE\n\nDO YOU NEED TO\nCONTACT US?\n\nCONTACT\nProtection of personal data\nResponsible gaming",
- "data_requests": [
-  {
-   "url": "https://www.cardcasino.sk/images/icons/signature-a.svg",
-   "status": 200,
-   "body": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"34.319\" height=\"35.966\" viewBox=\"0 0 34.319 35.966\">\n  <g id=\"Group_808\" data-name=\"Group 808\" transform=\"translate(-228.114 -1334.145)\" opacity=\"0.06\">\n    <path id=\"Path_258\" data-name=\"Path 258\" d=\"M241.766,11.5,230.217,39.4h-3.851L241.074,3.534h3.416l16.2,35.868c-2.2.145-4.218.1-6.295.046-2.116-4.7-4.2-9.334-6.289-13.964-2.079-4.6-4.168-9.2-6.336-13.987\" transform=\"translate(1.748 1330.611)\" fill=\"#18151d\"/>\n    <path id=\"Path_259\" data-name=\"Path 259\" d=\"M292.766,124.257a10.093,10.093,0,0,0,2.209,4.283,10.744,10.744,0,0,0-5.551.12,11.077,11.077,0,0,0,2.509-4.578c-.388.219-.619.35-.852.479a2.808,2.808,0,0,1-4.066-3.452,5.424,5.424,0,0,1,1.324-2.218c.859-.893,1.744-1.76,2.577-2.678.475-.524.869-1.126,1.327-1.729.542.686,1.023,1.364,1.574,1.976.713.792,1.487,1.526,2.225,2.3a6.137,6.137,0,0,1,1.462,2.338,2.989,2.989,0,0,1-.749,3.206,2.851,2.851,0,0,1-3.269.366c-.243-.129-.48-.271-.72-.407\" transform=\"translate(-48.414 1239.159)\" fill=\"#18151d\"/>\n  </g>\n</svg>\n"
-  },
-  {
-   "url": "https://pokerlist.eu/card/clock/clock.json?v=1798436458471",
-   "status": 200,
-   "body": "[\n    {\n        \"id\": \"80807897-d200-4af0-98dc-2d7c172931dc\",\n        \"name\": \"STEVENS NLH \",\n        \"date\": \"2026-12-26\",\n        \"time\": \"18:00\",\n        \"buyin\": \"75\",\n        \"fee\": \"0\",\n        \"gtd\": \"15000\",\n        \"stack\": \"75000\",\n        \"level_minutes\": \"25\",\n        \"late_reg\": \"00:00\",\n        \"bounty\": \"\",\n        \"tags\": \"GTD-15000-12750\"\n    },\n    {\n        \"id\": \"ad05531c-b9b7-4356-a2ed-d3f2101dd588\",\n        \"name\": \"DEEPSTACK HYPER\",\n        \"date\": \"2026-12-27\",\n        \"time\": \"18:00\",\n        \"buyin\": \"40\",\n        \"fee\": \"0\",\n        \"gtd\": \"3500\",\n        \"stack\": \"200000\",\n        \"level_minutes\": \"15\",\n        \"late_reg\": \"21:45\",\n        \"bounty\": \"\",\n        \"tags\": \"GTD-3500-2975\"\n    },\n    {\n        \"id\": \"4bea964d-895f-4ea6-9d8d-e9960f18bb41\",\n        \"name\": \"WEDNESDAY NIGHT\",\n        \"date\": \"2026-12-30\",\n        \"time\": \"18:00\",\n        \"buyin\": \"60\",\n        \"fee\": \"0\",\n        \"gtd\": \"5000\",\n        \"stack\": \"50000\",\n        \"level_minutes\": \"20\",\n        \"late_reg\": \"22:45\",\n        \"bounty\": \"\",\n        \"tags\": \"GTD-5000-4250\"\n    },\n    {\n        \"id\": \"31c441fd-8e87-4124-b55c-f0becc0497fa\",\n        \"name\": \"HAPPY NEW YEAR HIGH HAND SPECIAL\",\n        \"date\": \"2027-01-01\",\n        \"time\": \"18:00\",\n        \"buyin\": \"80\",\n        \"fee\": \"0\",\n        \"gtd\": \"15000\",\n        \"stack\": \"50000\",\n        \"level_minutes\": \"25\",\n        \"late_reg\": \"22:55\",\n        \"bounty\": \"\",\n        \"tags\": \"GTD-15000-12750\"\n    }\n]"
-  },
-  {
-   "url": "https://cardcasino.eu/cashgames_v3.php",
-   "status": 200,
-   "body": "[]"
-  }
- ],
- "cash_section_html": "<div class=\"description-container\"><h2>Cash games</h2><a id=\"show-description\" href=\"#\" title=\"Game limits\" class=\"show-description\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 9.293 6.061\" width=\"8\"><path fill=\"none\" stroke=\"#d1d1d1\" stroke-width=\"2\" d=\"M8.586.707 4.647 4.646.707.707\" data-name=\"Path 66\"></path></svg> Game limits</a></div>"
+ "feed": "HTTPError: HTTP Error 403: Forbidden"
 }
