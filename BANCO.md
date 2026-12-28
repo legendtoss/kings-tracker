@@ -2,10 +2,10 @@
 
 Checks [its website](https://bancocasino.sk/ba/en) together with King's, about every 10 minutes. All times are **Czech time** (same as Poland and Slovakia). Back to [King's](README.md).
 
-**Last check:** 2026-12-28 22:20 — ✅ OK  
-**Checks so far:** 10889 successful out of 11491 (since 2026-10-10)
+**Last check:** 2026-12-28 22:30 — ✅ OK  
+**Checks so far:** 10890 successful out of 11492 (since 2026-10-10)
 
-## Tables running at 2026-12-28 22:20
+## Tables running at 2026-12-28 22:30
 
 No tables were running.
 
@@ -61,7 +61,7 @@ Seated players at each game's tables. 0 = that game wasn't running.
 | 19:00 | 3 | 1 | 3 | 3 | 4 | 2 | 2 | 3 |
 | 20:00 | 4 | 2 | 3 | 3 | 4 | 5 | 3 | 3 |
 | 21:00 | 4 | 3 | 4 | 3 | 5 | 6 | 5 | 4 |
-| 22:00 | 7 | 4 | 5 | 4 | 5 | 6 | 5 | 5 |
+| 22:00 | 6 | 4 | 5 | 4 | 5 | 6 | 5 | 5 |
 | 23:00 | 8 | 4 | 5 | 2 | 5 | 8 | 5 | 5 |
 
 ### PLO 4/5
@@ -121,7 +121,7 @@ Seated players at each game's tables. 0 = that game wasn't running.
 | 19:00 | 🟨 35% | 🟥 0% | 🟨 55% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 14% | 296 |
 | 20:00 | 🟨 41% | 🟥 0% | 🟨 54% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 2% | 🟥 14% | 295 |
 | 21:00 | 🟨 50% | 🟥 2% | 🟨 55% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 2% | 🟥 16% | 298 |
-| 22:00 | 🟨 55% | 🟥 2% | 🟨 53% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 2% | 🟥 13% | 289 |
+| 22:00 | 🟨 55% | 🟥 2% | 🟨 53% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 2% | 🟥 13% | 290 |
 | 23:00 | 🟨 57% | 🟥 2% | 🟨 44% | 🟥 0% | 🟥 1% | 🟥 0% | 🟥 2% | 🟥 12% | 288 |
 
 ## Festivals, holidays and normal days
@@ -130,7 +130,7 @@ Average seated players per check on each kind of day, in total and for NLH and O
 
 | Days | Dates | Checks | Players | NLH | Omaha | vs normal, same hour |
 |:--|:--|--:|--:|--:|--:|--:|
-| Normal days | 13 Oct – 28 Dec (50 days) | 7051 | 5.6 | 2.8 | 2.4 | -0.0 |
+| Normal days | 13 Oct – 28 Dec (50 days) | 7052 | 5.6 | 2.8 | 2.4 | -0.0 |
 | 🎪 PPC festival | 4–16 Nov (13 days) | 1846 | 16.1 | 12.0 | 4.0 | +10.4 |
 | 🎪 Masters festival | 1–7 Dec (7 days) | 990 | 16.9 | 9.7 | 7.2 | +11.2 |
 | 📅 Public holidays | 23 Oct – 26 Dec (7 days) | 1002 | 2.4 | 1.2 | 1.1 | -3.2 |
