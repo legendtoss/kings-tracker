@@ -2,20 +2,20 @@
 
 Checks King's live cash games and tournaments about every 10 minutes and updates this page by itself. All times are **Czech time** (same as Poland). Also tracking: [King's Prague](KINGS_PRAGUE.md) · [Card Casino Šamorín](CARD_CASINO.md) · [Grand Casino Aš](GRAND_CASINO_AS.md) · [Banco Casino Bratislava](BANCO.md) · [Olympic Park Tallinn](OLYMPIC_TALLINN.md) · [Olympic Voodoo Riga](OLYMPIC_RIGA.md) · [Olympic Casino Vilnius](OLYMPIC_VILNIUS.md).
 
-**Right now:** King's: 2 tables, 12 players · [King's Prague](KINGS_PRAGUE.md): 0 tables, 0 players · [Card Casino Šamorín](CARD_CASINO.md): 0 tables, 0 players · [Grand Casino Aš](GRAND_CASINO_AS.md): couldn't be read · [Olympic Park Tallinn](OLYMPIC_TALLINN.md): couldn't be read at 12:30 · [Olympic Voodoo Riga](OLYMPIC_RIGA.md): couldn't be read at 12:30 · [Olympic Vilnius](OLYMPIC_VILNIUS.md): couldn't be read at 12:30 · [Banco](BANCO.md): 0 tables, 0 players
+**Right now:** King's: 2 tables, 13 players · [King's Prague](KINGS_PRAGUE.md): 0 tables, 0 players · [Card Casino Šamorín](CARD_CASINO.md): 0 tables, 0 players · [Grand Casino Aš](GRAND_CASINO_AS.md): couldn't be read · [Olympic Park Tallinn](OLYMPIC_TALLINN.md): couldn't be read at 12:30 · [Olympic Voodoo Riga](OLYMPIC_RIGA.md): couldn't be read at 12:30 · [Olympic Vilnius](OLYMPIC_VILNIUS.md): couldn't be read at 12:30 · [Banco](BANCO.md): 0 tables, 0 players
 
 **🎯 Omaha right now:** no Omaha tables running at any room
 
-**Last check:** 2026-12-29 12:40 — ✅ OK (data feed)  
-**Last 24 h:** 145 of 145 checks OK, longest gap 0 h 11 min · **Collecting since:** 2026-10-06 (11553 good checks)
+**Last check:** 2026-12-29 12:50 — ✅ OK (data feed)  
+**Last 24 h:** 145 of 145 checks OK, longest gap 0 h 11 min · **Collecting since:** 2026-10-06 (11554 good checks)
 
-## Tables running at 2026-12-29 12:40
+## Tables running at 2026-12-29 12:50
 
 ```
+NLH  €1/2     6/8 players
 NLH  €1/2     7/8 players
-NLH  €1/2     5/8 players
 ```
-**NLH:** 12 players at 2 tables
+**NLH:** 13 players at 2 tables
 
 **Tournaments in play:** none
 
@@ -74,7 +74,7 @@ Seated players at each game's tables. 0 = that game wasn't running.
 | 09:00 | 3 | 1 | 0 | 1 | 2 | 8 | 10 | 4 |
 | 10:00 | 3 | 1 | 0 | 1 | 3 | 10 | 11 | 5 |
 | 11:00 | 4 | 1 | 0 | 2 | 5 | 11 | 11 | 5 |
-| 12:00 | 6 | 2 | 2 | 1 | 9 | 16 | 18 | 8 |
+| 12:00 | 6 | 3 | 2 | 1 | 9 | 16 | 18 | 8 |
 | 13:00 | 8 | 3 | 5 | 2 | 14 | 23 | 27 | 12 |
 | 14:00 | 11 | 6 | 5 | 4 | 20 | 32 | 37 | 17 |
 | 15:00 | 15 | 6 | 6 | 9 | 23 | 40 | 45 | 21 |
@@ -163,7 +163,7 @@ Seated players at each game's tables. 0 = that game wasn't running.
 | 09:00 | 🟨 43% | 🟥 9% | 🟥 1% | 🟥 17% | 🟥 9% | 🟥 2% | 🟥 0% | 🟥 5% | 352 |
 | 10:00 | 🟨 46% | 🟥 8% | 🟥 0% | 🟥 18% | 🟥 8% | 🟥 2% | 🟥 0% | 🟥 6% | 346 |
 | 11:00 | 🟨 50% | 🟥 8% | 🟥 0% | 🟥 20% | 🟥 7% | 🟥 0% | 🟥 0% | 🟥 6% | 352 |
-| 12:00 | 🟨 62% | 🟥 12% | 🟥 0% | 🟨 27% | 🟥 11% | 🟥 0% | 🟥 0% | 🟥 4% | 357 |
+| 12:00 | 🟨 62% | 🟥 12% | 🟥 0% | 🟨 27% | 🟥 11% | 🟥 0% | 🟥 0% | 🟥 4% | 358 |
 | 13:00 | 🟨 72% | 🟥 17% | 🟥 0% | 🟨 37% | 🟥 16% | 🟥 0% | 🟥 0% | 🟥 4% | 362 |
 | 14:00 | 🟩 80% | 🟥 21% | 🟥 2% | 🟨 39% | 🟥 22% | 🟥 0% | 🟥 0% | 🟥 4% | 368 |
 | 15:00 | 🟩 85% | 🟨 26% | 🟥 2% | 🟨 48% | 🟨 32% | 🟥 0% | 🟥 0% | 🟥 3% | 369 |
@@ -182,9 +182,9 @@ Average seated players per check on each kind of day, in total and for NLH and O
 
 | Days | Dates | Checks | Players | NLH | Omaha | vs normal, same hour |
 |:--|:--|--:|--:|--:|--:|--:|
-| Normal days | 6 Oct – 29 Dec (66 days) | 8868 | 31.1 | 22.5 | 8.7 | -0.0 |
+| Normal days | 6 Oct – 29 Dec (66 days) | 8869 | 31.1 | 22.5 | 8.7 | -0.0 |
 | ↳ with an Omaha tournament on the schedule | 10–23 Oct (3 days) | 428 | 50.5 | 36.7 | 13.8 | +19.7 |
-| ↳ without one | 7 Oct – 29 Dec (62 days) | 8383 | 30.2 | 21.8 | 8.4 | -1.0 |
+| ↳ without one | 7 Oct – 29 Dec (62 days) | 8384 | 30.2 | 21.8 | 8.4 | -1.0 |
 | 🎪 WSOP Super Circuit | 28 Oct – 11 Nov (15 days) | 2150 | 30.4 | 17.6 | 12.7 | -0.4 |
 | 📅 Public holidays | 17 Nov – 26 Dec (4 days) | 535 | 32.3 | 23.2 | 9.0 | +0.1 |
 
@@ -194,7 +194,7 @@ Cash players grouped by how many players were still in tournaments at the time. 
 
 | Tournament players in action | Checks | Avg cash players | vs usual for that hour |
 |:--|--:|--:|--:|
-| none | 5476 | 18 | -2 |
+| none | 5477 | 18 | -2 |
 | 1–49 | 2298 | 23 | -20 |
 | 50–149 | 1905 | 43 | +2 |
 | 150 or more | 1716 | 71 | +32 |
@@ -205,7 +205,7 @@ NLH and PLO cash players depending on which tournament games were running. The g
 
 | Tournaments in play | Checks | NLH cash players | vs usual | PLO cash players | vs usual |
 |:--|--:|--:|--:|--:|--:|
-| none | 5476 | 11 | -2 | 7 | +0 |
+| none | 5477 | 11 | -2 | 7 | +0 |
 | only NLH tournaments | 5359 | 30 | +0 | 12 | -1 |
 | a PLO tournament | 408 | 50 | +22 | 17 | +5 |
 | other tournament games | 152 | 42 | +24 | 17 | +9 |
@@ -214,7 +214,7 @@ NLH and PLO cash players depending on which tournament games were running. The g
 
 | Game | Running in | Most often | Last seen |
 |:--|--:|:--|:--|
-| NLH €1/2 | 79% of checks | Sun around 02:00 | 2026-12-29 12:40 |
+| NLH €1/2 | 79% of checks | Sun around 02:00 | 2026-12-29 12:50 |
 | NLH €2/4 | 32% of checks | Sat around 18:00 | 2026-12-29 04:00 |
 | NLH €5/5 | 0% of checks | Mon around 06:00 | 2026-12-14 06:50 |
 | NLH €5/10 | 7% of checks | Sat around 23:00 | 2026-12-28 04:10 |
@@ -260,11 +260,11 @@ The most recent ones. The game is read from the tournament's name.
 
 | Room | Last check | OK in the last 24 h | Most common problem |
 |:--|:--|--:|:--|
-| King's Rozvadov | ✅ 12-29 12:40 | 145 of 145 | · |
-| [King's Prague](KINGS_PRAGUE.md) | ✅ 12-29 12:40 | 145 of 145 | · |
-| [Grand Casino Aš](GRAND_CASINO_AS.md) | ⚠️ 12-29 12:40 | 136 of 145 | the 'Current cash game' table wasn't found |
-| [Card Casino Šamorín](CARD_CASINO.md) | ✅ 12-29 12:40 | 145 of 145 | · |
-| [Banco Casino Bratislava](BANCO.md) | ✅ 12-29 12:40 | 144 of 145 | HTTPError: HTTP Error 429: Too Many Requests |
+| King's Rozvadov | ✅ 12-29 12:50 | 145 of 145 | · |
+| [King's Prague](KINGS_PRAGUE.md) | ✅ 12-29 12:50 | 145 of 145 | · |
+| [Grand Casino Aš](GRAND_CASINO_AS.md) | ⚠️ 12-29 12:50 | 135 of 145 | the 'Current cash game' table wasn't found |
+| [Card Casino Šamorín](CARD_CASINO.md) | ✅ 12-29 12:50 | 145 of 145 | · |
+| [Banco Casino Bratislava](BANCO.md) | ✅ 12-29 12:50 | 144 of 145 | HTTPError: HTTP Error 429: Too Many Requests |
 | [Olympic Park Tallinn](OLYMPIC_TALLINN.md) | ⚠️ 12-29 12:30 | 0 of 48 | blocked by the site's bot protection |
 | [Olympic Voodoo Riga](OLYMPIC_RIGA.md) | ⚠️ 12-29 12:30 | 0 of 48 | blocked by the site's bot protection |
 | [Olympic Casino Vilnius](OLYMPIC_VILNIUS.md) | ⚠️ 12-29 12:30 | 0 of 48 | blocked by the site's bot protection |
