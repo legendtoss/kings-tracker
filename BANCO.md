@@ -2,10 +2,10 @@
 
 Checks [its website](https://bancocasino.sk/ba/en) together with King's, about every 10 minutes. All times are **Czech time** (same as Poland and Slovakia). Back to [King's](README.md).
 
-**Last check:** 2026-12-30 00:20 — ✅ OK  
-**Checks so far:** 11044 successful out of 11647 (since 2026-10-10)
+**Last check:** 2026-12-30 00:30 — ✅ OK  
+**Checks so far:** 11045 successful out of 11648 (since 2026-10-10)
 
-## Tables running at 2026-12-30 00:20
+## Tables running at 2026-12-30 00:30
 
 No tables were running.
 
@@ -99,7 +99,7 @@ Seated players at each game's tables. 0 = that game wasn't running.
 
 | Hour | NLH €1/3 | NLH €2/5 | PLO 4/5 €2/2 | PLO 4/5 €5/5 | PLO 5/6 €5/5 | PLO €10/25 | PLO €25/50 | Dealer's Choice €2/2 | Checks |
 |:--|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| 00:00 | 🟨 57% | 🟥 4% | 🟨 37% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 2% | 🟥 10% | 300 |
+| 00:00 | 🟨 56% | 🟥 4% | 🟨 37% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 2% | 🟥 10% | 301 |
 | 01:00 | 🟨 59% | 🟥 4% | 🟨 34% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 2% | 🟥 8% | 299 |
 | 02:00 | 🟨 57% | 🟥 2% | 🟨 33% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 2% | 🟥 7% | 300 |
 | 03:00 | 🟨 51% | 🟥 3% | 🟨 40% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 2% | 🟥 5% | 300 |
@@ -130,7 +130,7 @@ Average seated players per check on each kind of day, in total and for NLH and O
 
 | Days | Dates | Checks | Players | NLH | Omaha | vs normal, same hour |
 |:--|:--|--:|--:|--:|--:|--:|
-| Normal days | 13 Oct – 30 Dec (52 days) | 7206 | 5.5 | 2.7 | 2.3 | +0.0 |
+| Normal days | 13 Oct – 30 Dec (52 days) | 7207 | 5.5 | 2.7 | 2.3 | -0.0 |
 | 🎪 PPC festival | 4–16 Nov (13 days) | 1846 | 16.1 | 12.0 | 4.0 | +10.6 |
 | 🎪 Masters festival | 1–7 Dec (7 days) | 990 | 16.9 | 9.7 | 7.2 | +11.3 |
 | 📅 Public holidays | 23 Oct – 26 Dec (7 days) | 1002 | 2.4 | 1.2 | 1.1 | -3.1 |
@@ -142,7 +142,7 @@ Average seated players per check on each kind of day, in total and for NLH and O
 | NLH €1/3 | 42% of checks | Sat around 02:00 | 2026-12-21 04:10 |
 | NLH €2/5 | 3% of checks | Sat around 07:00 | 2026-11-11 18:10 |
 | PLO €2/2 | 0% of checks | Thu around 02:00 | 2026-11-05 03:30 |
-| PLO 4/5 €2/2 | 34% of checks | Wed around 19:00 | 2026-12-21 05:50 |
+| PLO 4/5 €2/2 | 33% of checks | Wed around 19:00 | 2026-12-21 05:50 |
 | PLO €2/5 | 0% of checks | Sun around 23:00 | 2026-11-09 03:30 |
 | PLO 4/5 €5/5 | 2% of checks | Mon around 07:00 | 2026-12-20 07:30 |
 | PLO 5/6 €5/5 | 2% of checks | Tue around 00:00 | 2026-12-06 14:30 |
