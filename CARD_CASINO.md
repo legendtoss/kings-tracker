@@ -2,15 +2,12 @@
 
 Reads [Card Casino's live cash-game list](https://www.cardcasino.sk/en/cashgames/) together with King's, about every 10 minutes. All times are **Czech time** (same as Poland and Slovakia). Back to [King's](README.md).
 
-**Last check:** 2026-12-29 06:00 — ✅ OK (page, via browser)  
-**Last 24 h:** 142 of 145 checks OK, longest gap 0 h 11 min · **Collecting since:** 2026-10-10 (10316 good checks)
+**Last check:** 2026-12-29 06:10 — ✅ OK (page, via browser)  
+**Last 24 h:** 142 of 145 checks OK, longest gap 0 h 11 min · **Collecting since:** 2026-10-10 (10317 good checks)
 
-## Tables running at 2026-12-29 06:00
+## Tables running at 2026-12-29 06:10
 
-```
-PLO  €10/10   3/8 players
-```
-**PLO:** 3 players at 1 table
+No tables were running.
 
 ## Festivals and schedule
 
@@ -103,7 +100,7 @@ Seated players at each game's tables. 0 = that game wasn't running.
 | 03:00 | 🟨 34% | 🟥 18% | 🟥 11% | 🟥 12% | 🟥 11% | 🟥 2% | 🟥 5% | 🟥 2% | 325 |
 | 04:00 | 🟨 25% | 🟥 14% | 🟥 10% | 🟥 9% | 🟥 9% | 🟥 2% | 🟥 5% | 🟥 2% | 317 |
 | 05:00 | 🟥 17% | 🟥 12% | 🟥 4% | 🟥 5% | 🟥 6% | 🟥 2% | 🟥 3% | 🟥 1% | 330 |
-| 06:00 | 🟥 8% | 🟥 11% | 🟥 4% | 🟥 2% | 🟥 5% | 🟥 2% | 🟥 2% | 🟥 2% | 316 |
+| 06:00 | 🟥 8% | 🟥 11% | 🟥 4% | 🟥 2% | 🟥 5% | 🟥 2% | 🟥 2% | 🟥 2% | 317 |
 | 07:00 | 🟥 4% | 🟥 8% | 🟥 4% | 🟥 2% | 🟥 5% | 🟥 2% | 🟥 2% | 🟥 2% | 312 |
 | 08:00 | 🟥 2% | 🟥 6% | 🟥 3% | 🟥 2% | 🟥 6% | 🟥 2% | 🟥 2% | 🟥 2% | 320 |
 | 09:00 | 🟥 1% | 🟥 3% | 🟥 4% | 🟥 2% | 🟥 4% | 🟥 0% | 🟥 2% | 🟥 2% | 333 |
@@ -128,7 +125,7 @@ Average seated players per check on each kind of day, in total and for NLH and O
 
 | Days | Dates | Checks | Players | NLH | Omaha | vs normal, same hour |
 |:--|:--|--:|--:|--:|--:|--:|
-| Normal days | 12 Oct – 29 Dec (61 days) | 7745 | 5.7 | 4.4 | 1.2 | -0.0 |
+| Normal days | 12 Oct – 29 Dec (61 days) | 7746 | 5.7 | 4.4 | 1.2 | -0.0 |
 | 💵 Cash game days: NLH/PLO/PLO5 from €10/20 | 10–11 Oct (2 days) | 240 | 11.9 | 6.2 | 5.7 | +6.7 |
 | 🎪 Main Event week | 20–25 Oct (6 days) | 771 | 8.5 | 7.0 | 1.4 | +2.7 |
 | 💵 Cash game days: NLH/PLO €5/5 | 26 Nov – 1 Dec (6 days) | 750 | 7.5 | 5.8 | 1.4 | +1.8 |
