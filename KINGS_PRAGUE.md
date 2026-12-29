@@ -2,14 +2,14 @@
 
 Prague's tables come in the same King's data feed as Rozvadov's, so they're read at every check (about every 10 minutes) without any extra visits, together with Prague's tournament clocks. All times are **Czech time** (same as Poland). Back to [King's Rozvadov](README.md).
 
-**Last check:** 2026-12-29 03:00 — ✅ OK  
-**Last 24 h:** 142 of 145 checks OK, longest gap 0 h 11 min · **Collecting since:** 2026-10-17 (10159 good checks)
+**Last check:** 2026-12-29 03:10 — ✅ OK  
+**Last 24 h:** 142 of 145 checks OK, longest gap 0 h 11 min · **Collecting since:** 2026-10-17 (10160 good checks)
 
-## Tables running at 2026-12-29 03:00
+## Tables running at 2026-12-29 03:10
 
 No tables were running.
 
-**Tournaments in play:** King's Prague Beginner's Monday (NLH, €60, 5 of 122 left, level 24, blinds 30000/60000/60000)
+**Tournaments in play:** King's Prague Beginner's Monday (NLH, €60, 3 of 122 left, level 24, blinds 30000/60000/60000)
 
 ## Festivals and schedule
 
@@ -69,7 +69,7 @@ Seated players at each game's tables. 0 = that game wasn't running.
 | 00:00 | 🟨 44% | 🟥 1% | 🟥 3% | 🟥 2% | 334 |
 | 01:00 | 🟨 35% | 🟥 0% | 🟥 3% | 🟥 2% | 336 |
 | 02:00 | 🟥 20% | 🟥 1% | 🟥 0% | 🟥 3% | 340 |
-| 03:00 | 🟥 6% | 🟥 0% | 🟥 0% | 🟥 1% | 327 |
+| 03:00 | 🟥 6% | 🟥 0% | 🟥 0% | 🟥 1% | 328 |
 | 04:00 | 🟥 2% | 🟥 0% | 🟥 0% | 🟥 0% | 327 |
 | 05:00 | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 326 |
 | 06:00 | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 316 |
@@ -97,7 +97,7 @@ Average seated players per check on each kind of day, in total and for NLH and O
 
 | Days | Dates | Checks | Players | NLH | Omaha | vs normal, same hour |
 |:--|:--|--:|--:|--:|--:|--:|
-| Normal days | 17 Oct – 29 Dec (57 days) | 7754 | 0.7 | 0.7 | 0.1 | +0.0 |
+| Normal days | 17 Oct – 29 Dec (57 days) | 7755 | 0.7 | 0.7 | 0.1 | +0.0 |
 | 🎪 EPT Prague | 2–13 Dec (12 days) | 1726 | 68.5 | 31.4 | 37.2 | +67.8 |
 | 📅 Public holidays | 28 Oct – 26 Dec (5 days) | 679 | 0.1 | 0.1 | 0.0 | -0.6 |
 
@@ -125,7 +125,7 @@ Average seated players per check on each kind of day, in total and for NLH and O
 | PLO €25/25 | 0% of checks | Fri around 04:00 | 2026-12-11 04:20 |
 | PLO5 €25/25 | 7% of checks | Fri around 18:00 | 2026-12-13 10:20 |
 | PLO5 €25/50 | 2% of checks | Sat around 21:00 | 2026-12-13 16:10 |
-| PLO €50/50 | 3% of checks | Wed around 15:00 | 2026-12-11 01:10 |
+| PLO €50/50 | 2% of checks | Wed around 15:00 | 2026-12-11 01:10 |
 | PLO CARDS €50/50 | 0% of checks | Sun around 18:00 | 2026-12-10 06:10 |
 | PLO5 €50/50 | 7% of checks | Wed around 19:00 | 2026-12-11 22:00 |
 | PLO €50/100 | 1% of checks | Sun around 01:00 | 2026-12-11 00:10 |
@@ -140,7 +140,7 @@ The most recent ones. The game is read from the tournament's name.
 
 | Tournament | Game | Buy-in | Entries | Seen |
 |:--|:--|--:|--:|:--|
-| King's Prague Beginner's Monday | NLH | €60 | 134 | 2026-10-19 18:00 → 12-29 03:00 |
+| King's Prague Beginner's Monday | NLH | €60 | 134 | 2026-10-19 18:00 → 12-29 03:10 |
 | King's Prague Sunday Knockout (Bounty 25 ) | NLH | €55 | 93 | 2026-10-18 17:10 → 12-28 01:00 |
 | King's Prague Saturday Monsterstack | NLH | €100 | 90 | 2026-10-17 20:40 → 12-27 01:40 |
 | Czech Poker Masters Christmas Edition - Day 1 PRAGUE | NLH | €150 | 120 | 2026-12-25 19:00 → 12-26 03:50 |
