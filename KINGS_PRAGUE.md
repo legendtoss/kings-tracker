@@ -2,17 +2,17 @@
 
 Prague's tables come in the same King's data feed as Rozvadov's, so they're read at every check (about every 10 minutes) without any extra visits, together with Prague's tournament clocks. All times are **Czech time** (same as Poland). Back to [King's Rozvadov](README.md).
 
-**Last check:** 2026-12-29 23:10 — ✅ OK  
-**Last 24 h:** 145 of 145 checks OK, longest gap 0 h 11 min · **Collecting since:** 2026-10-17 (10280 good checks)
+**Last check:** 2026-12-29 23:20 — ✅ OK  
+**Last 24 h:** 145 of 145 checks OK, longest gap 0 h 11 min · **Collecting since:** 2026-10-17 (10281 good checks)
 
-## Tables running at 2026-12-29 23:10
+## Tables running at 2026-12-29 23:20
 
 ```
-NLH  €2/4     3/8 players
+NLH  €2/4     7/8 players
 ```
-**NLH:** 3 players at 1 table
+**NLH:** 7 players at 1 table
 
-**Tournaments in play:** King's Prague Beginner's Mystery Bounty (NLH, €30, €20 bounty, 17 of 75 left, level 14, blinds 2500/5000/5000)
+**Tournaments in play:** King's Prague Beginner's Mystery Bounty (NLH, €30, €20 bounty, 15 of 75 left, level 14, blinds 2500/5000/5000)
 
 ## Festivals and schedule
 
@@ -92,7 +92,7 @@ Seated players at each game's tables. 0 = that game wasn't running.
 | 20:00 | 🟥 17% | 🟥 0% | 🟥 0% | 🟥 0% | 340 |
 | 21:00 | 🟨 30% | 🟥 0% | 🟥 1% | 🟥 0% | 338 |
 | 22:00 | 🟨 46% | 🟥 0% | 🟥 1% | 🟥 2% | 336 |
-| 23:00 | 🟨 47% | 🟥 0% | 🟥 2% | 🟥 1% | 334 |
+| 23:00 | 🟨 47% | 🟥 0% | 🟥 2% | 🟥 1% | 335 |
 
 ## Festivals, holidays and normal days
 
@@ -100,7 +100,7 @@ Average seated players per check on each kind of day, in total and for NLH and O
 
 | Days | Dates | Checks | Players | NLH | Omaha | vs normal, same hour |
 |:--|:--|--:|--:|--:|--:|--:|
-| Normal days | 17 Oct – 29 Dec (57 days) | 7875 | 0.7 | 0.7 | 0.1 | +0.0 |
+| Normal days | 17 Oct – 29 Dec (57 days) | 7876 | 0.7 | 0.7 | 0.1 | +0.0 |
 | 🎪 EPT Prague | 2–13 Dec (12 days) | 1726 | 68.5 | 31.4 | 37.2 | +67.8 |
 | 📅 Public holidays | 28 Oct – 26 Dec (5 days) | 679 | 0.1 | 0.1 | 0.0 | -0.6 |
 
@@ -109,7 +109,7 @@ Average seated players per check on each kind of day, in total and for NLH and O
 | Game | Running in | Most often | Last seen |
 |:--|--:|:--|:--|
 | NLH €1/2 | 0% of checks | Wed around 23:00 | 2026-12-09 23:40 |
-| NLH €2/4 | 9% of checks | Sat around 22:00 | 2026-12-29 23:10 |
+| NLH €2/4 | 9% of checks | Sat around 22:00 | 2026-12-29 23:20 |
 | NLH €2/5 | 12% of checks | Wed around 15:00 | 2026-12-13 06:10 |
 | NLH €5/10 | 9% of checks | Sat around 02:00 | 2026-12-14 00:10 |
 | NLH €10/25 | 3% of checks | Thu around 06:00 | 2026-12-11 23:10 |
@@ -143,7 +143,7 @@ The most recent ones. The game is read from the tournament's name.
 
 | Tournament | Game | Buy-in | Entries | Seen |
 |:--|:--|--:|--:|:--|
-| King's Prague Beginner's Mystery Bounty | NLH | €30 | 77 | 2026-10-20 18:20 → 12-29 23:10 |
+| King's Prague Beginner's Mystery Bounty | NLH | €30 | 77 | 2026-10-20 18:20 → 12-29 23:20 |
 | King's Prague Beginner's Monday | NLH | €60 | 134 | 2026-10-19 18:00 → 12-29 04:00 |
 | King's Prague Sunday Knockout (Bounty 25 ) | NLH | €55 | 93 | 2026-10-18 17:10 → 12-28 01:00 |
 | King's Prague Saturday Monsterstack | NLH | €100 | 90 | 2026-10-17 20:40 → 12-27 01:40 |
