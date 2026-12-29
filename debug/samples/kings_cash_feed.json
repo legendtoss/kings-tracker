@@ -1,6 +1,6 @@
 {
- "saved_on": "2026-12-29",
- "records": 10,
+ "saved_on": "2026-12-30",
+ "records": 7,
  "fields": [
   "gameProfile",
   "gameType",
@@ -15,10 +15,10 @@
  "sample": [
   {
    "status": "PLAYING",
-   "startTime": "2026-12-28T20:37:16",
-   "startPlayingTime": "2026-12-28T20:47:24",
+   "startTime": "2026-12-29T20:21:33",
+   "startPlayingTime": "2026-12-29T20:35:02",
    "seatCount": 8,
-   "playerCount": 8,
+   "playerCount": 5,
    "gameType": {
     "id": 9,
     "name": "Omaha Poker"
@@ -47,8 +47,8 @@
   },
   {
    "status": "PLAYING",
-   "startTime": "2026-12-28T13:29:10",
-   "startPlayingTime": "2026-12-28T13:45:43",
+   "startTime": "2026-12-29T07:11:46",
+   "startPlayingTime": "2026-12-29T07:11:49",
    "seatCount": 8,
    "playerCount": 8,
    "gameType": {
@@ -56,19 +56,19 @@
     "name": "No Limit Holdem"
    },
    "gameProfile": {
-    "id": 142,
-    "name": "NLH 2-4",
+    "id": 147,
+    "name": "NLH 1-2",
     "params": {
-     "smallBlind": 2,
-     "bigBlind": 4,
+     "smallBlind": 1,
+     "bigBlind": 2,
      "buyInMin": null,
      "buyInMax": null
     },
-    "blindsFormatted": "€ 2/4"
+    "blindsFormatted": "€ 1/2"
    },
    "table": {
-    "id": 32,
-    "name": "PK46",
+    "id": 40,
+    "name": "PK54",
     "type": "CASH_GAME",
     "zone": {
      "id": 8,
@@ -79,8 +79,8 @@
   },
   {
    "status": "PLAYING",
-   "startTime": "2026-12-28T07:43:54",
-   "startPlayingTime": "2026-12-28T07:46:55",
+   "startTime": "2026-12-29T12:25:13",
+   "startPlayingTime": "2026-12-29T12:30:15",
    "seatCount": 8,
    "playerCount": 8,
    "gameType": {
@@ -111,10 +111,10 @@
   },
   {
    "status": "PLAYING",
-   "startTime": "2026-12-28T08:18:41",
-   "startPlayingTime": "2026-12-28T08:27:33",
+   "startTime": "2026-12-29T18:19:11",
+   "startPlayingTime": "2026-12-29T18:31:04",
    "seatCount": 8,
-   "playerCount": 8,
+   "playerCount": 6,
    "gameType": {
     "id": 9,
     "name": "Omaha Poker"
@@ -131,8 +131,8 @@
     "blindsFormatted": "€ 2/2"
    },
    "table": {
-    "id": 40,
-    "name": "PK54",
+    "id": 36,
+    "name": "PK50",
     "type": "CASH_GAME",
     "zone": {
      "id": 8,
@@ -143,8 +143,8 @@
   },
   {
    "status": "PLAYING",
-   "startTime": "2026-12-28T14:22:18",
-   "startPlayingTime": "2026-12-28T14:22:24",
+   "startTime": "2026-12-29T19:29:18",
+   "startPlayingTime": "2026-12-29T19:36:20",
    "seatCount": 8,
    "playerCount": 8,
    "gameType": {
@@ -163,8 +163,8 @@
     "blindsFormatted": "€ 1/2"
    },
    "table": {
-    "id": 36,
-    "name": "PK50",
+    "id": 34,
+    "name": "PK48",
     "type": "CASH_GAME",
     "zone": {
      "id": 8,
