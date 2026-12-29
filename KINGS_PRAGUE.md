@@ -2,10 +2,10 @@
 
 Prague's tables come in the same King's data feed as Rozvadov's, so they're read at every check (about every 10 minutes) without any extra visits, together with Prague's tournament clocks. All times are **Czech time** (same as Poland). Back to [King's Rozvadov](README.md).
 
-**Last check:** 2026-12-29 09:40 — ✅ OK  
-**Last 24 h:** 145 of 145 checks OK, longest gap 0 h 11 min · **Collecting since:** 2026-10-17 (10199 good checks)
+**Last check:** 2026-12-29 09:50 — ✅ OK  
+**Last 24 h:** 145 of 145 checks OK, longest gap 0 h 11 min · **Collecting since:** 2026-10-17 (10200 good checks)
 
-## Tables running at 2026-12-29 09:40
+## Tables running at 2026-12-29 09:50
 
 No tables were running.
 
@@ -75,7 +75,7 @@ Seated players at each game's tables. 0 = that game wasn't running.
 | 06:00 | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 322 |
 | 07:00 | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 321 |
 | 08:00 | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 321 |
-| 09:00 | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 309 |
+| 09:00 | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 310 |
 | 10:00 | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 297 |
 | 11:00 | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 304 |
 | 12:00 | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 307 |
@@ -97,7 +97,7 @@ Average seated players per check on each kind of day, in total and for NLH and O
 
 | Days | Dates | Checks | Players | NLH | Omaha | vs normal, same hour |
 |:--|:--|--:|--:|--:|--:|--:|
-| Normal days | 17 Oct – 29 Dec (57 days) | 7794 | 0.7 | 0.7 | 0.1 | +0.0 |
+| Normal days | 17 Oct – 29 Dec (57 days) | 7795 | 0.7 | 0.7 | 0.1 | +0.0 |
 | 🎪 EPT Prague | 2–13 Dec (12 days) | 1726 | 68.5 | 31.4 | 37.2 | +67.8 |
 | 📅 Public holidays | 28 Oct – 26 Dec (5 days) | 679 | 0.1 | 0.1 | 0.0 | -0.6 |
 
@@ -131,7 +131,7 @@ Average seated players per check on each kind of day, in total and for NLH and O
 | PLO €50/100 | 1% of checks | Sun around 01:00 | 2026-12-11 00:10 |
 | PLO cards €50/100 | 0% of checks | Wed around 06:00 | 2026-12-09 07:10 |
 | PLO5 €50/100 | 1% of checks | Sat around 01:00 | 2026-12-11 03:10 |
-| PLO5 €100/100 | 1% of checks | Sat around 19:00 | 2026-12-12 00:40 |
+| PLO5 €100/100 | 0% of checks | Sat around 19:00 | 2026-12-12 00:40 |
 | PLO5 €100/200 | 0% of checks | Sat around 07:00 | 2026-12-05 09:20 |
 
 ## Tournaments seen
