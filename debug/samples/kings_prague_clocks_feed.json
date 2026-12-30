@@ -1,6 +1,6 @@
 {
- "saved_on": "2026-12-30",
- "records": 3,
+ "saved_on": "2026-12-31",
+ "records": 1,
  "fields": [
   "activePause",
   "activePlayers",
@@ -49,229 +49,14 @@
  ],
  "sample": [
   {
-   "referenceTime": "2026-12-30T00:00:22.803",
-   "name": "King's Prague Beginner's Mystery Bounty",
-   "fullName": "King's Prague Beginner's Mystery Bounty",
-   "tournamentName": "King's Prague Beginner's Mystery Bounty",
-   "notes": "(1x KOK Highroller tkt incl.)",
-   "color": "#4a148c",
-   "background": "kings_all_in.jpg",
-   "status": "RUNNING",
-   "isPaused": false,
-   "currency": "EUR",
-   "effectivePrizePool": 5000,
-   "guaranteeInEffect": true,
-   "overlay": null,
-   "reEntryMaxCount": null,
-   "startingStack": 40000,
-   "openRegistration": false,
-   "lateRegistrationUntilLevel": 10,
-   "expectedLastLevel": null,
-   "start": "2026-12-29T18:00:01",
-   "pausedSeconds": 0,
-   "pausedMillis": 0,
-   "flightGameTimeDelta": 0,
-   "stickerText": " ♣♠️♦♥️ 1x KoK Prague Highroller ticket incl. 500€ - 9.1.2027 - 50.000€ GTD ♣♠️♦♥️ 🍀GOOD LUCK🍀♣♠️♦♥️ 🍀 HODNĚ ŠTĚSTÍ 🍀♣♠️♦",
-   "totalEntries": 75,
-   "activePlayers": 13,
-   "totalChipCount": 3000000,
-   "averageStack": 230769,
-   "nextBreakStart": "2026-12-30T01:15:01.387",
-   "nextBreakSeconds": 600,
-   "entryValue": 30,
-   "serviceFee": 0,
-   "bountyValue": 20,
-   "payoutPositions": [
-    {
-     "from": 1,
-     "to": 1,
-     "amount": 603,
-     "label": "ticket"
-    },
-    {
-     "from": 2,
-     "to": 2,
-     "amount": 430,
-     "label": null
-    },
-    {
-     "from": 3,
-     "to": 3,
-     "amount": 282,
-     "label": null
-    },
-    {
-     "from": 4,
-     "to": 4,
-     "amount": 217,
-     "label": null
-    },
-    {
-     "from": 5,
-     "to": 5,
-     "amount": 172,
-     "label": null
-    },
-    {
-     "from": 6,
-     "to": 6,
-     "amount": 134,
-     "label": null
-    },
-    {
-     "from": 7,
-     "to": 7,
-     "amount": 106,
-     "label": null
-    },
-    {
-     "from": 8,
-     "to": 8,
-     "amount": 83,
-     "label": null
-    },
-    {
-     "from": 9,
-     "to": 9,
-     "amount": 63,
-     "label": null
-    },
-    {
-     "from": 10,
-     "to": 11,
-     "amount": 55,
-     "label": null
-    }
-   ],
-   "currentLevel": {
-    "start": "2026-12-29T23:55:01.387",
-    "gameEnd": "2026-12-30T00:15:01.387",
-    "levelEnd": "2026-12-30T00:15:01.387",
-    "sb": 4000,
-    "bb": 8000,
-    "number": 16,
-    "gameSeconds": 1200,
-    "breakSeconds": 0,
-    "limits": "",
-    "ante": 8000
-   },
-   "nextLevels": [
-    {
-     "sb": 5000,
-     "bb": 10000,
-     "number": 17,
-     "gameSeconds": 1200,
-     "breakSeconds": 0,
-     "limits": "",
-     "ante": 10000
-    },
-    {
-     "sb": 6000,
-     "bb": 12000,
-     "number": 18,
-     "gameSeconds": 1200,
-     "breakSeconds": 0,
-     "limits": "",
-     "ante": 12000
-    }
-   ],
-   "softPauseEnd": null,
-   "activePause": null,
-   "plannedEnd": null,
-   "winningStructureType": "STANDARD",
-   "levelCount": null,
-   "reEntryCountLimit": null,
-   "subName": "(1x KOK Highroller tkt incl.)",
-   "availableTickets": {
-    "buyIn": 30,
-    "serviceFee": 0,
-    "addon": null,
-    "rebuy": null,
-    "addOnLimit": null,
-    "reBuyLimit": null
-   },
-   "tournament_id": 14275
-  },
-  {
-   "referenceTime": "2026-12-30T00:00:27.144",
-   "name": "Satellite to King's Prague Mystery Bounty",
-   "fullName": "Satellite to King's Prague Mystery Bounty",
-   "tournamentName": "Satellite to King's Prague Mystery Bounty",
-   "notes": null,
-   "color": "#f57f17",
-   "background": null,
-   "status": "READY_FOR_PUBLICATION",
-   "isPaused": false,
-   "currency": "EUR",
-   "effectivePrizePool": 2250,
-   "guaranteeInEffect": true,
-   "overlay": null,
-   "reEntryMaxCount": null,
-   "startingStack": 10000,
-   "openRegistration": true,
-   "lateRegistrationUntilLevel": 8,
-   "expectedLastLevel": null,
-   "start": "2026-12-30T15:00:00",
-   "pausedSeconds": null,
-   "pausedMillis": null,
-   "flightGameTimeDelta": null,
-   "stickerText": null,
-   "totalEntries": 0,
-   "activePlayers": 0,
-   "totalChipCount": 0,
-   "averageStack": 0,
-   "nextBreakStart": null,
-   "nextBreakSeconds": null,
-   "entryValue": 30,
-   "serviceFee": 0,
-   "bountyValue": null,
-   "payoutPositions": null,
-   "currentLevel": null,
-   "nextLevels": [
-    {
-     "sb": 100,
-     "bb": 100,
-     "number": 1,
-     "gameSeconds": 900,
-     "breakSeconds": 0,
-     "limits": "",
-     "ante": 100
-    },
-    {
-     "sb": 100,
-     "bb": 200,
-     "number": 2,
-     "gameSeconds": 900,
-     "breakSeconds": 0,
-     "limits": "",
-     "ante": 200
-    }
-   ],
-   "softPauseEnd": null,
-   "activePause": null,
-   "plannedEnd": null,
-   "winningStructureType": "SATELLITE",
-   "levelCount": null,
-   "reEntryCountLimit": null,
-   "availableTickets": {
-    "buyIn": 30,
-    "serviceFee": 0,
-    "addon": null,
-    "rebuy": null,
-    "addOnLimit": null,
-    "reBuyLimit": null
-   },
-   "tournament_id": 14277
-  },
-  {
-   "referenceTime": "2026-12-30T00:00:27.213",
+   "referenceTime": "2026-12-30T23:59:49.879",
    "name": "King's Prague Mystery Bounty",
    "fullName": "King's Prague Mystery Bounty",
    "tournamentName": "King's Prague Mystery Bounty",
    "notes": "(2x KOK Highroller tkt incl.)",
    "color": "#4a148c",
    "background": "kings_all_in.jpg",
-   "status": "READY_FOR_PUBLICATION",
+   "status": "RUNNING",
    "isPaused": false,
    "currency": "EUR",
    "effectivePrizePool": 10000,
@@ -279,43 +64,109 @@
    "overlay": null,
    "reEntryMaxCount": null,
    "startingStack": 40000,
-   "openRegistration": true,
+   "openRegistration": false,
    "lateRegistrationUntilLevel": 10,
    "expectedLastLevel": null,
-   "start": "2026-12-30T18:00:00",
-   "pausedSeconds": null,
-   "pausedMillis": null,
-   "flightGameTimeDelta": null,
-   "stickerText": null,
-   "totalEntries": 0,
-   "activePlayers": 0,
-   "totalChipCount": 0,
-   "averageStack": 0,
-   "nextBreakStart": null,
-   "nextBreakSeconds": null,
+   "start": "2026-12-30T18:15:01",
+   "pausedSeconds": 0,
+   "pausedMillis": 0,
+   "flightGameTimeDelta": 0,
+   "stickerText": " ♣♠️♦♥️ 2x KoK Prague Highroller ticket incl. 500€ - 9.1.2027 - 50.000€ GTD (one-day tournament) ♣♠️♦♥️ 🍀GOOD LUCK🍀♣♠️♦♥️ 🍀 HODNĚ ŠTĚSTÍ 🍀♣♠️♦♥️",
+   "totalEntries": 68,
+   "activePlayers": 27,
+   "totalChipCount": 2720000,
+   "averageStack": 100741,
+   "nextBreakStart": "2026-12-31T01:10:01.713",
+   "nextBreakSeconds": 600,
    "entryValue": 100,
    "serviceFee": 0,
    "bountyValue": 50,
-   "payoutPositions": null,
-   "currentLevel": null,
-   "nextLevels": [
+   "payoutPositions": [
     {
-     "sb": 100,
-     "bb": 200,
-     "number": 1,
-     "gameSeconds": 1800,
-     "breakSeconds": 0,
-     "limits": "",
-     "ante": 200
+     "from": 1,
+     "to": 1,
+     "amount": 1221,
+     "label": "ticket"
     },
     {
-     "sb": 100,
-     "bb": 300,
-     "number": 2,
-     "gameSeconds": 1800,
+     "from": 2,
+     "to": 2,
+     "amount": 875,
+     "label": "ticket"
+    },
+    {
+     "from": 3,
+     "to": 3,
+     "amount": 569,
+     "label": null
+    },
+    {
+     "from": 4,
+     "to": 4,
+     "amount": 429,
+     "label": null
+    },
+    {
+     "from": 5,
+     "to": 5,
+     "amount": 333,
+     "label": null
+    },
+    {
+     "from": 6,
+     "to": 6,
+     "amount": 258,
+     "label": null
+    },
+    {
+     "from": 7,
+     "to": 7,
+     "amount": 204,
+     "label": null
+    },
+    {
+     "from": 8,
+     "to": 8,
+     "amount": 158,
+     "label": null
+    },
+    {
+     "from": 9,
+     "to": 9,
+     "amount": 121,
+     "label": null
+    }
+   ],
+   "currentLevel": {
+    "start": "2026-12-30T23:50:01.713",
+    "gameEnd": "2026-12-31T00:10:01.713",
+    "levelEnd": "2026-12-31T00:10:01.713",
+    "sb": 1000,
+    "bb": 2500,
+    "number": 11,
+    "gameSeconds": 1200,
+    "breakSeconds": 0,
+    "limits": "",
+    "ante": 2500
+   },
+   "nextLevels": [
+    {
+     "sb": 1500,
+     "bb": 3000,
+     "number": 12,
+     "gameSeconds": 1200,
      "breakSeconds": 0,
      "limits": "",
-     "ante": 300
+     "ante": 3000
+    },
+    {
+     "sb": 2000,
+     "bb": 4000,
+     "number": 13,
+     "gameSeconds": 1200,
+     "breakSeconds": 0,
+     "limits": "",
+     "ante": 4000
     }
    ],
    "softPauseEnd": null,
