@@ -2,14 +2,14 @@
 
 Checks [its website](https://bancocasino.sk/ba/en) together with King's, about every 10 minutes. All times are **Czech time** (same as Poland and Slovakia). Back to [King's](README.md).
 
-**Last check:** 2026-12-30 22:00 — ✅ OK  
-**Checks so far:** 11173 successful out of 11777 (since 2026-10-10)
+**Last check:** 2026-12-30 22:10 — ✅ OK  
+**Checks so far:** 11174 successful out of 11778 (since 2026-10-10)
 
-## Tables running at 2026-12-30 22:00
+## Tables running at 2026-12-30 22:10
 
 No tables were running.
 
-*The whole list (Banco also shows its Košice casino; the numbers above are Bratislava only):* Košice: PLO €5/25 6 players (buy-in €1000), NLH €1/2 4 players (buy-in €50)  
+*The whole list (Banco also shows its Košice casino; the numbers above are Bratislava only):* Košice: PLO €5/25 5 players (buy-in €1000)  
 **Tournaments running:** none
 
 **Note:** Since 13 Oct the tracker reads Banco's cash list and its live tournaments straight from where its page gets them; before that, its page's scripts didn't run in the tracker's browser, so those checks show as errors.
@@ -121,7 +121,7 @@ Seated players at each game's tables. 0 = that game wasn't running.
 | 19:00 | 🟨 34% | 🟥 0% | 🟨 53% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 14% | 308 |
 | 20:00 | 🟨 39% | 🟥 0% | 🟨 52% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 2% | 🟥 13% | 307 |
 | 21:00 | 🟨 48% | 🟥 2% | 🟨 53% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 2% | 🟥 15% | 310 |
-| 22:00 | 🟨 53% | 🟥 2% | 🟨 51% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 2% | 🟥 13% | 299 |
+| 22:00 | 🟨 53% | 🟥 2% | 🟨 51% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 2% | 🟥 13% | 300 |
 | 23:00 | 🟨 54% | 🟥 2% | 🟨 42% | 🟥 0% | 🟥 1% | 🟥 0% | 🟥 2% | 🟥 12% | 300 |
 
 ## Festivals, holidays and normal days
@@ -130,7 +130,7 @@ Average seated players per check on each kind of day, in total and for NLH and O
 
 | Days | Dates | Checks | Players | NLH | Omaha | vs normal, same hour |
 |:--|:--|--:|--:|--:|--:|--:|
-| Normal days | 13 Oct – 30 Dec (52 days) | 7335 | 5.4 | 2.7 | 2.3 | +0.0 |
+| Normal days | 13 Oct – 30 Dec (52 days) | 7336 | 5.4 | 2.7 | 2.3 | -0.0 |
 | 🎪 PPC festival | 4–16 Nov (13 days) | 1846 | 16.1 | 12.0 | 4.0 | +10.7 |
 | 🎪 Masters festival | 1–7 Dec (7 days) | 990 | 16.9 | 9.7 | 7.2 | +11.4 |
 | 📅 Public holidays | 23 Oct – 26 Dec (7 days) | 1002 | 2.4 | 1.2 | 1.1 | -3.0 |
