@@ -2,7 +2,7 @@
 
 Reads [OlyBet's live cash games page](https://olybetpoker.com/lv/en/cash-games/?club=17) every 30 minutes (their site has bot protection, so the tracker checks gently and simply records it when a check is refused). All times are **Czech time** (Riga is one hour ahead). Back to [King's](README.md).
 
-**Last check:** 2026-12-31 23:30 — ⚠️ error: blocked by the site's bot protection — details in `debug/olympic-riga_page.json`  
+**Last check:** 2027-01-01 00:00 — ⚠️ error: blocked by the site's bot protection — details in `debug/olympic-riga_page.json`  
 **Last 24 h:** 0 of 48 checks OK, longest gap 1 h 0 min · **Collecting since:** 2026-10-17 (127 good checks)
 
 **Club:** Olympic Casino Voodoo
@@ -19,7 +19,7 @@ No tables were running.
 
 - No festivals listed for this room in `calendar.csv`.
 
-**Public holidays in the next 30 days** where most players come from (Latvia, Lithuania): Thu 31 Dec: New Year's Eve (Latvia) · Fri 1 Jan: New Year's Day (Latvia, Lithuania).
+**Public holidays in the next 30 days** where most players come from (Latvia, Lithuania): Fri 1 Jan: New Year's Day (Latvia, Lithuania).
 
 ## Busiest times so far
 

@@ -1,5 +1,5 @@
 {
- "saved_on": "2026-12-31",
+ "saved_on": "2027-01-01",
  "records": 1,
  "fields": [
   "activePause",
@@ -49,142 +49,76 @@
  ],
  "sample": [
   {
-   "referenceTime": "2026-12-30T23:59:49.879",
-   "name": "King's Prague Mystery Bounty",
-   "fullName": "King's Prague Mystery Bounty",
-   "tournamentName": "King's Prague Mystery Bounty",
-   "notes": "(2x KOK Highroller tkt incl.)",
+   "referenceTime": "2027-01-01T00:00:20.864",
+   "name": "King's DreamMaker - Day 1A PRAGUE",
+   "fullName": "King's DreamMaker - Day 1A PRAGUE",
+   "tournamentName": "King's DreamMaker",
+   "notes": "15% ITM MC 100€ • played till 10%",
    "color": "#4a148c",
-   "background": "kings_all_in.jpg",
-   "status": "RUNNING",
+   "background": "all_in_kings.jpg",
+   "status": "REGISTRATION_OPEN",
    "isPaused": false,
    "currency": "EUR",
-   "effectivePrizePool": 10000,
+   "effectivePrizePool": 100000,
    "guaranteeInEffect": true,
    "overlay": null,
    "reEntryMaxCount": null,
-   "startingStack": 40000,
-   "openRegistration": false,
-   "lateRegistrationUntilLevel": 10,
-   "expectedLastLevel": null,
-   "start": "2026-12-30T18:15:01",
-   "pausedSeconds": 0,
-   "pausedMillis": 0,
-   "flightGameTimeDelta": 0,
-   "stickerText": " ♣♠️♦♥️ 2x KoK Prague Highroller ticket incl. 500€ - 9.1.2027 - 50.000€ GTD (one-day tournament) ♣♠️♦♥️ 🍀GOOD LUCK🍀♣♠️♦♥️ 🍀 HODNĚ ŠTĚSTÍ 🍀♣♠️♦♥️",
-   "totalEntries": 68,
-   "activePlayers": 27,
-   "totalChipCount": 2720000,
-   "averageStack": 100741,
-   "nextBreakStart": "2026-12-31T01:10:01.713",
-   "nextBreakSeconds": 600,
-   "entryValue": 100,
+   "startingStack": 20000,
+   "openRegistration": true,
+   "lateRegistrationUntilLevel": 9,
+   "expectedLastLevel": 16,
+   "start": "2027-01-01T18:00:00",
+   "pausedSeconds": null,
+   "pausedMillis": null,
+   "flightGameTimeDelta": null,
+   "stickerText": null,
+   "totalEntries": 0,
+   "activePlayers": 0,
+   "totalChipCount": 0,
+   "averageStack": 0,
+   "nextBreakStart": null,
+   "nextBreakSeconds": null,
+   "entryValue": 50,
    "serviceFee": 0,
-   "bountyValue": 50,
-   "payoutPositions": [
-    {
-     "from": 1,
-     "to": 1,
-     "amount": 1221,
-     "label": "ticket"
-    },
-    {
-     "from": 2,
-     "to": 2,
-     "amount": 875,
-     "label": "ticket"
-    },
-    {
-     "from": 3,
-     "to": 3,
-     "amount": 569,
-     "label": null
-    },
-    {
-     "from": 4,
-     "to": 4,
-     "amount": 429,
-     "label": null
-    },
-    {
-     "from": 5,
-     "to": 5,
-     "amount": 333,
-     "label": null
-    },
-    {
-     "from": 6,
-     "to": 6,
-     "amount": 258,
-     "label": null
-    },
-    {
-     "from": 7,
-     "to": 7,
-     "amount": 204,
-     "label": null
-    },
-    {
-     "from": 8,
-     "to": 8,
-     "amount": 158,
-     "label": null
-    },
-    {
-     "from": 9,
-     "to": 9,
-     "amount": 121,
-     "label": null
-    }
-   ],
-   "currentLevel": {
-    "start": "2026-12-30T23:50:01.713",
-    "gameEnd": "2026-12-31T00:10:01.713",
-    "levelEnd": "2026-12-31T00:10:01.713",
-    "sb": 1000,
-    "bb": 2500,
-    "number": 11,
-    "gameSeconds": 1200,
-    "breakSeconds": 0,
-    "limits": "",
-    "ante": 2500
-   },
+   "bountyValue": null,
+   "payoutPositions": null,
+   "currentLevel": null,
    "nextLevels": [
     {
-     "sb": 1500,
-     "bb": 3000,
-     "number": 12,
+     "sb": 100,
+     "bb": 100,
+     "number": 1,
      "gameSeconds": 1200,
-     "breakSeconds": 0,
-     "limits": "",
-     "ante": 3000
+     "breakSeconds": null,
+     "limits": null,
+     "ante": 100
     },
     {
-     "sb": 2000,
-     "bb": 4000,
-     "number": 13,
+     "sb": 100,
+     "bb": 200,
+     "number": 2,
      "gameSeconds": 1200,
-     "breakSeconds": 0,
-     "limits": "",
-     "ante": 4000
+     "breakSeconds": null,
+     "limits": null,
+     "ante": 200
     }
    ],
    "softPauseEnd": null,
    "activePause": null,
    "plannedEnd": null,
    "winningStructureType": "STANDARD",
-   "levelCount": null,
+   "levelCount": 16,
    "reEntryCountLimit": null,
-   "subName": "(2x KOK Highroller tkt incl.)",
+   "subName": "15% ITM MC 100€ • played till 10%",
    "availableTickets": {
-    "buyIn": 100,
+    "buyIn": 50,
     "serviceFee": 0,
     "addon": null,
     "rebuy": null,
     "addOnLimit": null,
     "reBuyLimit": null
    },
-   "tournament_id": 14278
+   "tournament_id": 14959
   }
  ]
 }

@@ -1,0 +1,2 @@
+﻿time,weekday,hour,status,tables,waiting,games,tourneys,tourney_players,tourney_details,raw
+2027-01-01 00:00,Fri,0,error: the 'Current cash game' table wasn't found,,,,0,0,[],
