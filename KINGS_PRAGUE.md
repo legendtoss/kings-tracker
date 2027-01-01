@@ -2,14 +2,14 @@
 
 Prague's tables come in the same King's data feed as Rozvadov's, so they're read at every check (about every 10 minutes) without any extra visits, together with Prague's tournament clocks. All times are **Czech time** (same as Poland). Back to [King's Rozvadov](README.md).
 
-**Last check:** 2027-01-01 21:30 — ✅ OK  
-**Last 24 h:** 145 of 145 checks OK, longest gap 0 h 10 min · **Collecting since:** 2026-10-17 (10701 good checks)
+**Last check:** 2027-01-01 21:40 — ✅ OK  
+**Last 24 h:** 145 of 145 checks OK, longest gap 0 h 10 min · **Collecting since:** 2026-10-17 (10702 good checks)
 
-## Tables running at 2027-01-01 21:30
+## Tables running at 2027-01-01 21:40
 
 No tables were running.
 
-**Tournaments in play:** King's DreamMaker - Day 1A PRAGUE (NLH, €50, 43 of 105 left, late reg open, level 9, blinds 600/1200/1200)
+**Tournaments in play:** King's DreamMaker - Day 1A PRAGUE (NLH, €50, 43 of 106 left, level 10, blinds 1000/1500/1500)
 
 ## Festivals and schedule
 
@@ -21,7 +21,7 @@ No Omaha tournaments on the schedule in the next 14 days.
 
 ## Busiest times so far
 
-*Normal days only: 2535 checks during festivals, cash-game events or public holidays are compared separately in “Festivals, holidays and normal days” below.*
+*Normal days only: 2536 checks during festivals, cash-game events or public holidays are compared separately in “Festivals, holidays and normal days” below.*
 
 Day, hour and average seated players (only day-hour slots seen on at least 2 different dates).
 
@@ -99,7 +99,7 @@ Average seated players per check on each kind of day, in total and for NLH and O
 |:--|:--|--:|--:|--:|--:|--:|
 | Normal days | 17 Oct – 31 Dec (59 days) | 8166 | 0.7 | 0.7 | 0.1 | -0.0 |
 | 🎪 EPT Prague | 2–13 Dec (12 days) | 1726 | 68.5 | 31.4 | 37.2 | +67.8 |
-| 📅 Public holidays | 28 Oct – 1 Jan (6 days) | 809 | 0.1 | 0.1 | 0.0 | -0.6 |
+| 📅 Public holidays | 28 Oct – 1 Jan (6 days) | 810 | 0.1 | 0.1 | 0.0 | -0.6 |
 
 ## All games seen
 
@@ -140,7 +140,7 @@ The most recent ones. The game is read from the tournament's name.
 
 | Tournament | Game | Buy-in | Entries | Seen |
 |:--|:--|--:|--:|:--|
-| King's DreamMaker - Day 1A PRAGUE | NLH | €50 | 105 | 2027-01-01 18:00 → 01-01 21:30 |
+| King's DreamMaker - Day 1A PRAGUE | NLH | €50 | 106 | 2027-01-01 18:00 → 01-01 21:40 |
 | King's Prague Mystery Bounty | NLH | €100 | 68 | 2026-12-30 18:20 → 12-31 05:00 |
 | Satellite to King's Prague Mystery Bounty | NLH | €30 | 66 | 2026-12-30 15:00 → 12-30 18:30 |
 | King's Prague Beginner's Mystery Bounty | NLH | €30 | 77 | 2026-10-20 18:20 → 12-30 02:40 |
