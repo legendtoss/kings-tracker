@@ -2,8 +2,8 @@
 
 Checks [its website](https://bancocasino.sk/ba/en) together with King's, about every 10 minutes. All times are **Czech time** (same as Poland and Slovakia). Back to [King's](README.md).
 
-**Last check:** 2027-01-01 05:50 — ✅ OK  
-**Checks so far:** 11360 successful out of 11967 (since 2026-10-10)
+**Last check:** 2027-01-01 06:00 — ⚠️ error: HTTPError: HTTP Error 429: Too Many Requests  
+**Checks so far:** 11360 successful out of 11968 (since 2026-10-10)
 
 ## Tables running at 2027-01-01 05:50
 
