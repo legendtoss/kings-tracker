@@ -2,10 +2,10 @@
 
 Checks [its website](https://bancocasino.sk/ba/en) together with King's, about every 10 minutes. All times are **Czech time** (same as Poland and Slovakia). Back to [King's](README.md).
 
-**Last check:** 2027-01-01 23:50 — ✅ OK  
-**Checks so far:** 11465 successful out of 12075 (since 2026-10-10)
+**Last check:** 2027-01-02 00:00 — ✅ OK  
+**Checks so far:** 11466 successful out of 12076 (since 2026-10-10)
 
-## Tables running at 2027-01-01 23:50
+## Tables running at 2027-01-02 00:00
 
 No tables were running.
 
@@ -20,7 +20,7 @@ No tables were running.
 
 No Omaha tournaments on the schedule in the next 14 days.
 
-**Public holidays in the next 30 days** where most players come from (Slovakia, Austria, Hungary): Fri 1 Jan: Day of the Establishment of the Slovak Republic (Slovakia); New Year's Day (Austria, Hungary) · Wed 6 Jan: Epiphany (Three Kings' Day and Orthodox Christmas) (Slovakia); Epiphany (Austria).
+**Public holidays in the next 30 days** where most players come from (Slovakia, Austria, Hungary): Wed 6 Jan: Epiphany (Three Kings' Day and Orthodox Christmas) (Slovakia); Epiphany (Austria).
 
 ## Busiest times so far
 
@@ -39,7 +39,7 @@ Seated players at each game's tables. 0 = that game wasn't running.
 
 | Hour | Mon | Tue | Wed | Thu | Fri | Sat | Sun | All days |
 |:--|--:|--:|--:|--:|--:|--:|--:|--:|
-| 00:00 | 4 | 6 | 4 | 6 | 4 | 7 | 10 | 6 |
+| 00:00 | 4 | 6 | 4 | 6 | 4 | 6 | 10 | 6 |
 | 01:00 | 4 | 6 | 3 | 8 | 4 | 8 | 10 | 6 |
 | 02:00 | 3 | 5 | 4 | 8 | 2 | 10 | 11 | 6 |
 | 03:00 | 2 | 3 | 4 | 6 | 2 | 10 | 9 | 5 |
@@ -68,7 +68,7 @@ Seated players at each game's tables. 0 = that game wasn't running.
 
 | Hour | Mon | Tue | Wed | Thu | Fri | Sat | Sun | All days |
 |:--|--:|--:|--:|--:|--:|--:|--:|--:|
-| 00:00 | 2 | 1 | 2 | 3 | 6 | 5 | 3 | 3 |
+| 00:00 | 2 | 1 | 2 | 3 | 6 | 4 | 3 | 3 |
 | 01:00 | 2 | 1 | 2 | 2 | 6 | 3 | 3 | 3 |
 | 02:00 | 2 | 1 | 2 | 2 | 5 | 3 | 3 | 2 |
 | 03:00 | 2 | 1 | 2 | 2 | 4 | 3 | 4 | 3 |
@@ -99,7 +99,7 @@ Seated players at each game's tables. 0 = that game wasn't running.
 
 | Hour | NLH €1/3 | NLH €2/5 | PLO 4/5 €2/2 | PLO 4/5 €5/5 | PLO 5/6 €5/5 | PLO €10/25 | PLO €25/50 | Dealer's Choice €2/2 | Checks |
 |:--|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| 00:00 | 🟨 55% | 🟥 4% | 🟨 36% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 2% | 🟥 9% | 309 |
+| 00:00 | 🟨 55% | 🟥 4% | 🟨 36% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 2% | 🟥 9% | 310 |
 | 01:00 | 🟨 57% | 🟥 4% | 🟨 33% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 2% | 🟥 7% | 311 |
 | 02:00 | 🟨 54% | 🟥 2% | 🟨 32% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 2% | 🟥 7% | 312 |
 | 03:00 | 🟨 49% | 🟥 3% | 🟨 38% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 2% | 🟥 5% | 312 |
@@ -130,7 +130,7 @@ Average seated players per check on each kind of day, in total and for NLH and O
 
 | Days | Dates | Checks | Players | NLH | Omaha | vs normal, same hour |
 |:--|:--|--:|--:|--:|--:|--:|
-| Normal days | 13 Oct – 31 Dec (53 days) | 7487 | 5.3 | 2.6 | 2.2 | -0.0 |
+| Normal days | 13 Oct – 2 Jan (54 days) | 7488 | 5.3 | 2.6 | 2.2 | -0.0 |
 | 🎪 PPC festival | 4–16 Nov (13 days) | 1846 | 16.1 | 12.0 | 4.0 | +10.8 |
 | 🎪 Masters festival | 1–7 Dec (7 days) | 990 | 16.9 | 9.7 | 7.2 | +11.6 |
 | 📅 Public holidays | 23 Oct – 1 Jan (8 days) | 1142 | 2.1 | 1.1 | 1.0 | -3.2 |

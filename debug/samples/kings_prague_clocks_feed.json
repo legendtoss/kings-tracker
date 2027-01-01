@@ -1,5 +1,5 @@
 {
- "saved_on": "2027-01-01",
+ "saved_on": "2027-01-02",
  "records": 1,
  "fields": [
   "activePause",
@@ -49,14 +49,14 @@
  ],
  "sample": [
   {
-   "referenceTime": "2027-01-01T00:00:20.864",
-   "name": "King's DreamMaker - Day 1A PRAGUE",
-   "fullName": "King's DreamMaker - Day 1A PRAGUE",
+   "referenceTime": "2027-01-02T00:00:27.897",
+   "name": "King's DreamMaker - Day 1B PRAGUE",
+   "fullName": "King's DreamMaker - Day 1B PRAGUE",
    "tournamentName": "King's DreamMaker",
    "notes": "15% ITM MC 100€ • played till 10%",
    "color": "#4a148c",
    "background": "all_in_kings.jpg",
-   "status": "REGISTRATION_OPEN",
+   "status": "READY_FOR_PUBLICATION",
    "isPaused": false,
    "currency": "EUR",
    "effectivePrizePool": 100000,
@@ -67,11 +67,11 @@
    "openRegistration": true,
    "lateRegistrationUntilLevel": 9,
    "expectedLastLevel": 16,
-   "start": "2027-01-01T18:00:00",
+   "start": "2027-01-02T15:00:00",
    "pausedSeconds": null,
    "pausedMillis": null,
    "flightGameTimeDelta": null,
-   "stickerText": null,
+   "stickerText": "♠♥♦♣ 1x KM EPC package (3.500€) for winner, 2nd- 3rd KM EPC ticket (1.150€) ♠♥♦♣\n\n15% of players ITM (min. cash 100€) ♠♥♦♣\n\nDay 1 is played down to the last 10% of the field ♠♥♦♣\n\nChipleader of the flight will receive a bonus King's Million European Poker Championship Super Main Event ticket (1.150€) ♦♣♠♥\n\nThe tournament is played as a multi-stack format – if you play multiple flights, only your biggest stack advances to Final day ♠♥♦♣ ",
    "totalEntries": 0,
    "activePlayers": 0,
    "totalChipCount": 0,
@@ -88,8 +88,8 @@
      "sb": 100,
      "bb": 100,
      "number": 1,
-     "gameSeconds": 1200,
-     "breakSeconds": null,
+     "gameSeconds": 1800,
+     "breakSeconds": 0,
      "limits": null,
      "ante": 100
     },
@@ -97,8 +97,8 @@
      "sb": 100,
      "bb": 200,
      "number": 2,
-     "gameSeconds": 1200,
-     "breakSeconds": null,
+     "gameSeconds": 1800,
+     "breakSeconds": 0,
      "limits": null,
      "ante": 200
     }
@@ -118,7 +118,7 @@
     "addOnLimit": null,
     "reBuyLimit": null
    },
-   "tournament_id": 14959
+   "tournament_id": 14960
   }
  ]
 }
