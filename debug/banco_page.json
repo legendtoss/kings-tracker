@@ -1,9 +1,9 @@
 {
- "saved_at": "2026-12-31T23:40:21+01:00",
+ "saved_at": "2027-01-01T23:50:19+01:00",
  "status": "ok",
  "url": "https://bancocasino.sk/ba/en",
  "source": "direct",
- "now_playing_html": "    <div class=\"views-field-body empty-view\">Momentálne sa nehrajú žiadne cash games.</div>\n",
+ "now_playing_html": "        <div class='title'>Košice</div>            <div class=\"game-info\">\n                <div class=\"game-type info-item\">DCH 1/2&euro;</div><!--\n                                --><div class=\"buy-in info-item\">50&euro;</div>\n                <div class=\"players info-item\">\n                    6                    <i class=\"fa fa-users\"></i>\n                </div>\n                <a href=\"tel:+421918100100\" class=\"phone info-item\">\n                    <i class=\"fa fa-phone\"></i>\n                </a>\n            </div>\n                        <div class=\"title\">&nbsp;</div>\n                <div class=\"game-info\"></div>\n            <div class=\"game-info\"></div>\n        <div class=\"updated\">\n        <span>Aktualizované: </span>\n        01.01.2027 23:50            </div>\n",
  "tournaments": {
   "running": 0,
   "first": ""

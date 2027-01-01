@@ -2,17 +2,17 @@
 
 Prague's tables come in the same King's data feed as Rozvadov's, so they're read at every check (about every 10 minutes) without any extra visits, together with Prague's tournament clocks. All times are **Czech time** (same as Poland). Back to [King's Rozvadov](README.md).
 
-**Last check:** 2027-01-01 23:40 — ✅ OK  
-**Last 24 h:** 145 of 145 checks OK, longest gap 0 h 10 min · **Collecting since:** 2026-10-17 (10714 good checks)
+**Last check:** 2027-01-01 23:50 — ✅ OK  
+**Last 24 h:** 145 of 145 checks OK, longest gap 0 h 10 min · **Collecting since:** 2026-10-17 (10715 good checks)
 
-## Tables running at 2027-01-01 23:40
+## Tables running at 2027-01-01 23:50
 
 ```
-NLH  €2/4     1/8 players
+NLH  €2/4     2/8 players
 ```
-**NLH:** 1 players at 1 table
+**NLH:** 2 players at 1 table
 
-**Tournaments in play:** King's DreamMaker - Day 1A PRAGUE (NLH, €50, 11 of 106 left, level 15, blinds 3000/6000/6000)
+**Tournaments in play:** none
 
 ## Festivals and schedule
 
@@ -24,7 +24,7 @@ No Omaha tournaments on the schedule in the next 14 days.
 
 ## Busiest times so far
 
-*Normal days only: 2548 checks during festivals, cash-game events or public holidays are compared separately in “Festivals, holidays and normal days” below.*
+*Normal days only: 2549 checks during festivals, cash-game events or public holidays are compared separately in “Festivals, holidays and normal days” below.*
 
 Day, hour and average seated players (only day-hour slots seen on at least 2 different dates).
 
@@ -102,14 +102,14 @@ Average seated players per check on each kind of day, in total and for NLH and O
 |:--|:--|--:|--:|--:|--:|--:|
 | Normal days | 17 Oct – 31 Dec (59 days) | 8166 | 0.7 | 0.7 | 0.1 | -0.0 |
 | 🎪 EPT Prague | 2–13 Dec (12 days) | 1726 | 68.5 | 31.4 | 37.2 | +67.8 |
-| 📅 Public holidays | 28 Oct – 1 Jan (6 days) | 822 | 0.2 | 0.2 | 0.0 | -0.6 |
+| 📅 Public holidays | 28 Oct – 1 Jan (6 days) | 823 | 0.2 | 0.2 | 0.0 | -0.6 |
 
 ## All games seen
 
 | Game | Running in | Most often | Last seen |
 |:--|--:|:--|:--|
 | NLH €1/2 | 0% of checks | Wed around 23:00 | 2026-12-09 23:40 |
-| NLH €2/4 | 9% of checks | Sat around 22:00 | 2027-01-01 23:40 |
+| NLH €2/4 | 9% of checks | Sat around 22:00 | 2027-01-01 23:50 |
 | NLH €2/5 | 12% of checks | Wed around 15:00 | 2026-12-13 06:10 |
 | NLH €5/10 | 8% of checks | Sat around 02:00 | 2026-12-14 00:10 |
 | NLH €10/25 | 2% of checks | Thu around 06:00 | 2026-12-11 23:10 |
