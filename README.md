@@ -6,14 +6,14 @@ Checks King's live cash games and tournaments about every 10 minutes and updates
 
 **🎯 Omaha right now:** no Omaha tables running at any room
 
-**Last check:** 2027-01-01 12:40 — ✅ OK (data feed)  
-**Last 24 h:** 145 of 145 checks OK, longest gap 0 h 10 min · **Collecting since:** 2026-10-06 (11984 good checks)
+**Last check:** 2027-01-01 12:50 — ✅ OK (data feed)  
+**Last 24 h:** 145 of 145 checks OK, longest gap 0 h 10 min · **Collecting since:** 2026-10-06 (11985 good checks)
 
-## Tables running at 2027-01-01 12:40
+## Tables running at 2027-01-01 12:50
 
 No tables were running.
 
-**Tournaments in play:** Satellite to EPM ME Day 1A Part 1 (NLH, €90, 27 of 56 left, late reg open, level 6, blinds 300/600/600) · King's DreamMaker - Day 1A (NLH, €50, 64 of 73 left, late reg open, level 2, blinds 100/200/200)
+**Tournaments in play:** Satellite to EPM ME Day 1A Part 1 (NLH, €90, 26 of 59 left, late reg open, level 6, blinds 300/600/600) · King's DreamMaker - Day 1A (NLH, €50, 64 of 79 left, late reg open, level 2, blinds 100/200/200)
 
 ## Festivals and schedule
 
@@ -42,7 +42,7 @@ Average Omaha tables running per check on each **evening, 18:00–02:00** (after
 
 ## Busiest times so far
 
-*Normal days only: 2762 checks during festivals, cash-game events or public holidays are compared separately in “Festivals, holidays and normal days” below.*
+*Normal days only: 2763 checks during festivals, cash-game events or public holidays are compared separately in “Festivals, holidays and normal days” below.*
 
 Day, hour and average seated players (only day-hour slots seen on at least 2 different dates).
 
@@ -182,7 +182,7 @@ Average seated players per check on each kind of day, in total and for NLH and O
 | ↳ with an Omaha tournament on the schedule | 10–23 Oct (3 days) | 428 | 50.5 | 36.7 | 13.8 | +20.0 |
 | ↳ without one | 7 Oct – 31 Dec (64 days) | 8737 | 30.0 | 21.7 | 8.3 | -1.0 |
 | 🎪 WSOP Super Circuit | 28 Oct – 11 Nov (15 days) | 2150 | 30.4 | 17.6 | 12.7 | -0.1 |
-| 📅 Public holidays | 17 Nov – 1 Jan (5 days) | 612 | 30.6 | 22.1 | 8.5 | -0.0 |
+| 📅 Public holidays | 17 Nov – 1 Jan (5 days) | 613 | 30.5 | 22.1 | 8.5 | -0.0 |
 
 ## Cash games vs tournaments
 
@@ -192,7 +192,7 @@ Cash players grouped by how many players were still in tournaments at the time. 
 |:--|--:|--:|--:|
 | none | 5782 | 18 | -2 |
 | 1–49 | 2359 | 23 | -19 |
-| 50–149 | 1969 | 43 | +1 |
+| 50–149 | 1970 | 43 | +1 |
 | 150 or more | 1716 | 71 | +32 |
 
 ### Cash games by tournament type
@@ -202,7 +202,7 @@ NLH and PLO cash players depending on which tournament games were running. The g
 | Tournaments in play | Checks | NLH cash players | vs usual | PLO cash players | vs usual |
 |:--|--:|--:|--:|--:|--:|
 | none | 5782 | 12 | -2 | 6 | +0 |
-| only NLH tournaments | 5484 | 29 | +0 | 12 | -1 |
+| only NLH tournaments | 5485 | 29 | +0 | 12 | -1 |
 | a PLO tournament | 408 | 50 | +22 | 17 | +5 |
 | other tournament games | 152 | 42 | +24 | 17 | +9 |
 
@@ -236,8 +236,8 @@ The most recent ones. The game is read from the tournament's name.
 
 | Tournament | Game | Buy-in | Entries | Seen |
 |:--|:--|--:|--:|:--|
-| Satellite to EPM ME Day 1A Part 1 | NLH | €90 | 56 | 2027-01-01 11:00 → 01-01 12:40 |
-| King's DreamMaker - Day 1A | NLH | €50 | 73 | 2027-01-01 12:00 |
+| Satellite to EPM ME Day 1A Part 1 | NLH | €90 | 59 | 2027-01-01 11:00 → 01-01 12:50 |
+| King's DreamMaker - Day 1A | NLH | €50 | 79 | 2027-01-01 12:00 |
 | King's 2026 Farewell Wednesday | NLH | €100 | 214 | 2026-12-30 16:00 → 12-31 00:50 |
 | King's 2026 Farewell Tuesday | NLH | €100 | 214 | 2026-12-29 16:00 → 12-30 01:50 |
 | CPM Closer | NLH | €100 | 313 | 2026-12-28 18:00 → 12-29 04:10 |
@@ -256,11 +256,11 @@ The most recent ones. The game is read from the tournament's name.
 
 | Room | Last check | OK in the last 24 h | Most common problem |
 |:--|:--|--:|:--|
-| King's Rozvadov | ✅ 01-01 12:40 | 145 of 145 | · |
-| [King's Prague](KINGS_PRAGUE.md) | ✅ 01-01 12:40 | 145 of 145 | · |
-| [Grand Casino Aš](GRAND_CASINO_AS.md) | ⚠️ 01-01 12:40 | 0 of 145 | the 'Current cash game' table wasn't found |
-| [Card Casino Šamorín](CARD_CASINO.md) | ✅ 01-01 12:40 | 145 of 145 | · |
-| [Banco Casino Bratislava](BANCO.md) | ✅ 01-01 12:40 | 141 of 145 | HTTPError: HTTP Error 429: Too Many Requests |
+| King's Rozvadov | ✅ 01-01 12:50 | 145 of 145 | · |
+| [King's Prague](KINGS_PRAGUE.md) | ✅ 01-01 12:50 | 145 of 145 | · |
+| [Grand Casino Aš](GRAND_CASINO_AS.md) | ⚠️ 01-01 12:50 | 0 of 145 | the 'Current cash game' table wasn't found |
+| [Card Casino Šamorín](CARD_CASINO.md) | ✅ 01-01 12:50 | 145 of 145 | · |
+| [Banco Casino Bratislava](BANCO.md) | ✅ 01-01 12:50 | 141 of 145 | HTTPError: HTTP Error 429: Too Many Requests |
 | [Olympic Park Tallinn](OLYMPIC_TALLINN.md) | ⚠️ 01-01 12:30 | 0 of 48 | blocked by the site's bot protection |
 | [Olympic Voodoo Riga](OLYMPIC_RIGA.md) | ⚠️ 01-01 12:30 | 0 of 48 | blocked by the site's bot protection |
 | [Olympic Casino Vilnius](OLYMPIC_VILNIUS.md) | ⚠️ 01-01 12:30 | 0 of 48 | blocked by the site's bot protection |
