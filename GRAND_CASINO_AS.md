@@ -2,14 +2,14 @@
 
 Reads [Grand Casino Aš's live cash games](https://www.grandcasinoas.eu/en/poker/poker-live) every 10 minutes and its [current tournaments](https://www.grandcasinoas.eu/en/poker) every 30 minutes. All times are **Czech time** (same as Poland). Back to [King's](README.md).
 
-**Last check:** 2027-01-02 02:20 — ⚠️ error: the 'Current cash game' table wasn't found — details in `debug/grandcasinoas_page.json`  
+**Last check:** 2027-01-02 02:30 — ⚠️ error: the 'Current cash game' table wasn't found — details in `debug/grandcasinoas_page.json`  
 **Last 24 h:** 0 of 145 checks OK, longest gap 0 h 10 min · **Collecting since:** 2026-10-10 (11555 good checks)
 
 ## Cash games at 2026-12-29 11:10
 
 No cash games listed.
 
-**Tournaments in play at 2027-01-02 02:00:** none
+**Tournaments in play at 2027-01-02 02:30:** none
 
 ## Festivals and schedule
 
