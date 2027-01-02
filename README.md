@@ -6,17 +6,17 @@ Checks King's live cash games and tournaments about every 10 minutes and updates
 
 **🎯 Omaha right now:** no Omaha tables running at any room
 
-**Last check:** 2027-01-02 12:10 — ✅ OK (data feed)  
-**Last 24 h:** 145 of 145 checks OK, longest gap 0 h 10 min · **Collecting since:** 2026-10-06 (12125 good checks)
+**Last check:** 2027-01-02 12:20 — ✅ OK (data feed)  
+**Last 24 h:** 145 of 145 checks OK, longest gap 0 h 10 min · **Collecting since:** 2026-10-06 (12126 good checks)
 
-## Tables running at 2027-01-02 12:10
+## Tables running at 2027-01-02 12:20
 
 ```
 NLH  €2/4     8/8 players
 ```
 **NLH:** 8 players at 1 table
 
-**Tournaments in play:** Satellite to EPM ME Day 1B Part 1 (NLH, €90, 52 of 105 left, level 9, blinds 500/1000/1000) · King's DreamMaker - Day 1C (NLH, €50, 135 of 154 left, late reg open, level 3, blinds 100/300/300) · EPM 3Million ME - 1B/P1 (NLH, €590, 48 of 49 left, late reg open, level 1, blinds 100/200/200)
+**Tournaments in play:** Satellite to EPM ME Day 1B Part 1 (NLH, €90, 44 of 105 left, level 10, blinds 600/1200/1200) · King's DreamMaker - Day 1C (NLH, €50, 146 of 168 left, late reg open, level 4, blinds 200/400/400) · EPM 3Million ME - 1B/P1 (NLH, €590, 56 of 57 left, late reg open, level 1, blinds 100/200/200)
 
 ## Festivals and schedule
 
@@ -102,7 +102,7 @@ Seated players at each game's tables. 0 = that game wasn't running.
 | 09:00 | 2 | 1 | 0 | 0 | 1 | 2 | 2 | 1 |
 | 10:00 | 1 | 1 | 0 | 0 | 1 | 2 | 3 | 1 |
 | 11:00 | 1 | 0 | 0 | 1 | 1 | 3 | 4 | 2 |
-| 12:00 | 1 | 0 | 0 | 1 | 3 | 5 | 6 | 2 |
+| 12:00 | 1 | 0 | 0 | 1 | 3 | 4 | 6 | 2 |
 | 13:00 | 3 | 0 | 0 | 2 | 4 | 7 | 8 | 3 |
 | 14:00 | 4 | 1 | 0 | 2 | 2 | 9 | 10 | 4 |
 | 15:00 | 5 | 2 | 0 | 3 | 4 | 10 | 13 | 5 |
@@ -162,7 +162,7 @@ Seated players at each game's tables. 0 = that game wasn't running.
 | 09:00 | 🟨 43% | 🟥 10% | 🟥 1% | 🟥 16% | 🟥 10% | 🟥 2% | 🟥 0% | 🟥 5% | 370 |
 | 10:00 | 🟨 46% | 🟥 9% | 🟥 0% | 🟥 17% | 🟥 9% | 🟥 2% | 🟥 0% | 🟥 6% | 364 |
 | 11:00 | 🟨 49% | 🟥 9% | 🟥 0% | 🟥 19% | 🟥 8% | 🟥 0% | 🟥 0% | 🟥 6% | 370 |
-| 12:00 | 🟨 62% | 🟥 12% | 🟥 0% | 🟨 26% | 🟥 11% | 🟥 0% | 🟥 0% | 🟥 4% | 372 |
+| 12:00 | 🟨 61% | 🟥 13% | 🟥 0% | 🟨 26% | 🟥 11% | 🟥 0% | 🟥 0% | 🟥 4% | 373 |
 | 13:00 | 🟨 74% | 🟥 17% | 🟥 0% | 🟨 36% | 🟥 15% | 🟥 0% | 🟥 0% | 🟥 4% | 380 |
 | 14:00 | 🟩 81% | 🟥 20% | 🟥 2% | 🟨 40% | 🟥 21% | 🟥 0% | 🟥 0% | 🟥 3% | 386 |
 | 15:00 | 🟩 86% | 🟨 25% | 🟥 2% | 🟨 47% | 🟨 32% | 🟥 0% | 🟥 0% | 🟥 3% | 387 |
@@ -181,9 +181,9 @@ Average seated players per check on each kind of day, in total and for NLH and O
 
 | Days | Dates | Checks | Players | NLH | Omaha | vs normal, same hour |
 |:--|:--|--:|--:|--:|--:|--:|
-| Normal days | 6 Oct – 2 Jan (69 days) | 9296 | 30.9 | 22.4 | 8.6 | +0.0 |
+| Normal days | 6 Oct – 2 Jan (69 days) | 9297 | 30.9 | 22.4 | 8.6 | +0.0 |
 | ↳ with an Omaha tournament on the schedule | 10–23 Oct (3 days) | 428 | 50.5 | 36.7 | 13.8 | +19.9 |
-| ↳ without one | 7 Oct – 2 Jan (65 days) | 8811 | 30.0 | 21.7 | 8.3 | -1.0 |
+| ↳ without one | 7 Oct – 2 Jan (65 days) | 8812 | 30.0 | 21.7 | 8.3 | -1.0 |
 | 🎪 WSOP Super Circuit | 28 Oct – 11 Nov (15 days) | 2150 | 30.4 | 17.6 | 12.7 | -0.2 |
 | 📅 Public holidays | 17 Nov – 1 Jan (5 days) | 679 | 30.9 | 22.8 | 8.0 | -0.7 |
 
@@ -196,7 +196,7 @@ Cash players grouped by how many players were still in tournaments at the time. 
 | none | 5823 | 18 | -2 |
 | 1–49 | 2367 | 23 | -19 |
 | 50–149 | 2018 | 42 | +1 |
-| 150 or more | 1759 | 71 | +31 |
+| 150 or more | 1760 | 71 | +31 |
 
 ### Cash games by tournament type
 
@@ -205,7 +205,7 @@ NLH and PLO cash players depending on which tournament games were running. The g
 | Tournaments in play | Checks | NLH cash players | vs usual | PLO cash players | vs usual |
 |:--|--:|--:|--:|--:|--:|
 | none | 5823 | 12 | -2 | 7 | +0 |
-| only NLH tournaments | 5519 | 29 | +0 | 11 | -1 |
+| only NLH tournaments | 5520 | 29 | +0 | 11 | -1 |
 | a PLO tournament | 473 | 49 | +20 | 16 | +3 |
 | other tournament games | 152 | 42 | +24 | 17 | +9 |
 
@@ -214,7 +214,7 @@ NLH and PLO cash players depending on which tournament games were running. The g
 | Game | Running in | Most often | Last seen |
 |:--|--:|:--|:--|
 | NLH €1/2 | 79% of checks | Sun around 02:00 | 2027-01-01 07:20 |
-| NLH €2/4 | 32% of checks | Sat around 01:00 | 2027-01-02 12:10 |
+| NLH €2/4 | 32% of checks | Sat around 01:00 | 2027-01-02 12:20 |
 | NLH €5/5 | 0% of checks | Mon around 06:00 | 2026-12-14 06:50 |
 | NLH €5/10 | 7% of checks | Sat around 23:00 | 2027-01-01 23:40 |
 | NLH €10/25 | 2% of checks | Thu around 01:00 | 2026-11-08 08:30 |
@@ -239,9 +239,9 @@ The most recent ones. The game is read from the tournament's name.
 
 | Tournament | Game | Buy-in | Entries | Seen |
 |:--|:--|--:|--:|:--|
-| Satellite to EPM ME Day 1B Part 1 | NLH | €90 | 105 | 2027-01-01 21:00 → 01-02 12:10 |
-| King's DreamMaker - Day 1C | NLH | €50 | 154 | 2027-01-02 11:00 → 01-02 12:10 |
-| EPM 3Million ME - 1B/P1 | NLH | €590 | 49 | 2027-01-02 12:00 |
+| Satellite to EPM ME Day 1B Part 1 | NLH | €90 | 105 | 2027-01-01 21:00 → 01-02 12:20 |
+| King's DreamMaker - Day 1C | NLH | €50 | 168 | 2027-01-02 11:00 → 01-02 12:20 |
+| EPM 3Million ME - 1B/P1 | NLH | €590 | 57 | 2027-01-02 12:00 |
 | EPM 3Million Friday Night Turbo | NLH | €130 | 120 | 2027-01-01 20:00 → 01-02 03:00 |
 | EPM 3Million ME - 1A/P1 | NLH | €590 | 111 | 2027-01-01 14:00 → 01-02 02:10 |
 | EPM 3M PLO 8-max - Day 1 | PLO | €300 | 53 | 2027-01-01 15:30 → 01-02 02:10 |
@@ -259,11 +259,11 @@ The most recent ones. The game is read from the tournament's name.
 
 | Room | Last check | OK in the last 24 h | Most common problem |
 |:--|:--|--:|:--|
-| King's Rozvadov | ✅ 01-02 12:10 | 145 of 145 | · |
-| [King's Prague](KINGS_PRAGUE.md) | ✅ 01-02 12:10 | 145 of 145 | · |
-| [Grand Casino Aš](GRAND_CASINO_AS.md) | ⚠️ 01-02 12:10 | 0 of 145 | the 'Current cash game' table wasn't found |
-| [Card Casino Šamorín](CARD_CASINO.md) | ✅ 01-02 12:10 | 145 of 145 | · |
-| [Banco Casino Bratislava](BANCO.md) | ✅ 01-02 12:10 | 143 of 145 | HTTPError: HTTP Error 429: Too Many Requests |
+| King's Rozvadov | ✅ 01-02 12:20 | 145 of 145 | · |
+| [King's Prague](KINGS_PRAGUE.md) | ✅ 01-02 12:20 | 145 of 145 | · |
+| [Grand Casino Aš](GRAND_CASINO_AS.md) | ⚠️ 01-02 12:20 | 0 of 145 | the 'Current cash game' table wasn't found |
+| [Card Casino Šamorín](CARD_CASINO.md) | ✅ 01-02 12:20 | 145 of 145 | · |
+| [Banco Casino Bratislava](BANCO.md) | ✅ 01-02 12:20 | 143 of 145 | HTTPError: HTTP Error 429: Too Many Requests |
 | [Olympic Park Tallinn](OLYMPIC_TALLINN.md) | ⚠️ 01-02 12:00 | 0 of 48 | blocked by the site's bot protection |
 | [Olympic Voodoo Riga](OLYMPIC_RIGA.md) | ⚠️ 01-02 12:00 | 0 of 48 | blocked by the site's bot protection |
 | [Olympic Casino Vilnius](OLYMPIC_VILNIUS.md) | ⚠️ 01-02 12:00 | 0 of 48 | blocked by the site's bot protection |
