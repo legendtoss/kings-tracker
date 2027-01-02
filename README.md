@@ -6,10 +6,10 @@ Checks King's live cash games and tournaments about every 10 minutes and updates
 
 **🎯 Omaha right now:** no Omaha tables running at any room
 
-**Last check:** 2027-01-02 13:30 — ✅ OK (data feed)  
-**Last 24 h:** 145 of 145 checks OK, longest gap 0 h 10 min · **Collecting since:** 2026-10-06 (12133 good checks)
+**Last check:** 2027-01-02 13:40 — ✅ OK (data feed)  
+**Last 24 h:** 145 of 145 checks OK, longest gap 0 h 10 min · **Collecting since:** 2026-10-06 (12134 good checks)
 
-## Tables running at 2027-01-02 13:30
+## Tables running at 2027-01-02 13:40
 
 ```
 NLH  €2/4     7/8 players
@@ -17,7 +17,7 @@ NLH  €2/4     8/8 players
 ```
 **NLH:** 15 players at 2 tables
 
-**Tournaments in play:** Satellite to EPM ME Day 1B Part 1 (NLH, €90, 17 of 105 left, level 15, blinds 2000/5000/5000) · King's DreamMaker - Day 1C (NLH, €50, 160 of 239 left, late reg open, level 6, blinds 300/600/600) · EPM 3Million ME - 1B/P1 (NLH, €590, 104 of 109 left, late reg open, level 2, blinds 100/300/300) · EPM 3Million Pot Limit Omaha 8-max - Final Day (PLO, €300, 6 of 53 left, level 15, blinds 4000/8000/8000)
+**Tournaments in play:** Satellite to EPM ME Day 1B Part 1 (NLH, €90, 16 of 105 left, level 16, blinds 3000/6000/6000) · King's DreamMaker - Day 1C (NLH, €50, 156 of 242 left, late reg open, level 6, blinds 300/600/600) · EPM 3Million ME - 1B/P1 (NLH, €590, 113 of 118 left, late reg open, level 2, blinds 100/300/300) · EPM 3Million Pot Limit Omaha 8-max - Final Day (PLO, €300, 6 of 53 left, level 15, blinds 4000/8000/8000)
 
 ## Festivals and schedule
 
@@ -164,7 +164,7 @@ Seated players at each game's tables. 0 = that game wasn't running.
 | 10:00 | 🟨 46% | 🟥 9% | 🟥 0% | 🟥 17% | 🟥 9% | 🟥 2% | 🟥 0% | 🟥 6% | 364 |
 | 11:00 | 🟨 49% | 🟥 9% | 🟥 0% | 🟥 19% | 🟥 8% | 🟥 0% | 🟥 0% | 🟥 6% | 370 |
 | 12:00 | 🟨 61% | 🟥 13% | 🟥 0% | 🟨 26% | 🟥 11% | 🟥 0% | 🟥 0% | 🟥 4% | 376 |
-| 13:00 | 🟨 73% | 🟥 17% | 🟥 0% | 🟨 36% | 🟥 15% | 🟥 0% | 🟥 0% | 🟥 4% | 384 |
+| 13:00 | 🟨 73% | 🟥 18% | 🟥 0% | 🟨 36% | 🟥 15% | 🟥 0% | 🟥 0% | 🟥 4% | 385 |
 | 14:00 | 🟩 81% | 🟥 20% | 🟥 2% | 🟨 40% | 🟥 21% | 🟥 0% | 🟥 0% | 🟥 3% | 386 |
 | 15:00 | 🟩 86% | 🟨 25% | 🟥 2% | 🟨 47% | 🟨 32% | 🟥 0% | 🟥 0% | 🟥 3% | 387 |
 | 16:00 | 🟩 91% | 🟨 27% | 🟥 3% | 🟨 52% | 🟨 38% | 🟥 0% | 🟥 2% | 🟥 3% | 391 |
@@ -182,9 +182,9 @@ Average seated players per check on each kind of day, in total and for NLH and O
 
 | Days | Dates | Checks | Players | NLH | Omaha | vs normal, same hour |
 |:--|:--|--:|--:|--:|--:|--:|
-| Normal days | 6 Oct – 2 Jan (69 days) | 9304 | 30.9 | 22.4 | 8.5 | +0.0 |
+| Normal days | 6 Oct – 2 Jan (69 days) | 9305 | 30.9 | 22.4 | 8.5 | +0.0 |
 | ↳ with an Omaha tournament on the schedule | 10–23 Oct (3 days) | 428 | 50.5 | 36.7 | 13.8 | +19.9 |
-| ↳ without one | 7 Oct – 2 Jan (65 days) | 8819 | 30.0 | 21.7 | 8.3 | -1.0 |
+| ↳ without one | 7 Oct – 2 Jan (65 days) | 8820 | 30.0 | 21.7 | 8.3 | -1.0 |
 | 🎪 WSOP Super Circuit | 28 Oct – 11 Nov (15 days) | 2150 | 30.4 | 17.6 | 12.7 | -0.2 |
 | 📅 Public holidays | 17 Nov – 1 Jan (5 days) | 679 | 30.9 | 22.8 | 8.0 | -0.7 |
 
@@ -197,7 +197,7 @@ Cash players grouped by how many players were still in tournaments at the time. 
 | none | 5823 | 18 | -2 |
 | 1–49 | 2367 | 23 | -19 |
 | 50–149 | 2018 | 42 | +1 |
-| 150 or more | 1767 | 70 | +31 |
+| 150 or more | 1768 | 70 | +31 |
 
 ### Cash games by tournament type
 
@@ -207,7 +207,7 @@ NLH and PLO cash players depending on which tournament games were running. The g
 |:--|--:|--:|--:|--:|--:|
 | none | 5823 | 12 | -2 | 7 | +0 |
 | only NLH tournaments | 5523 | 29 | +0 | 11 | -1 |
-| a PLO tournament | 477 | 49 | +19 | 15 | +3 |
+| a PLO tournament | 478 | 48 | +19 | 15 | +3 |
 | other tournament games | 152 | 42 | +24 | 17 | +9 |
 
 ## All games seen
@@ -215,7 +215,7 @@ NLH and PLO cash players depending on which tournament games were running. The g
 | Game | Running in | Most often | Last seen |
 |:--|--:|:--|:--|
 | NLH €1/2 | 79% of checks | Sun around 02:00 | 2027-01-01 07:20 |
-| NLH €2/4 | 32% of checks | Sat around 01:00 | 2027-01-02 13:30 |
+| NLH €2/4 | 32% of checks | Sat around 01:00 | 2027-01-02 13:40 |
 | NLH €5/5 | 0% of checks | Mon around 06:00 | 2026-12-14 06:50 |
 | NLH €5/10 | 7% of checks | Sat around 23:00 | 2027-01-01 23:40 |
 | NLH €10/25 | 2% of checks | Thu around 01:00 | 2026-11-08 08:30 |
@@ -240,9 +240,9 @@ The most recent ones. The game is read from the tournament's name.
 
 | Tournament | Game | Buy-in | Entries | Seen |
 |:--|:--|--:|--:|:--|
-| Satellite to EPM ME Day 1B Part 1 | NLH | €90 | 105 | 2027-01-01 21:00 → 01-02 13:30 |
-| King's DreamMaker - Day 1C | NLH | €50 | 239 | 2027-01-02 11:00 → 01-02 13:30 |
-| EPM 3Million ME - 1B/P1 | NLH | €590 | 109 | 2027-01-02 12:00 → 01-02 13:30 |
+| Satellite to EPM ME Day 1B Part 1 | NLH | €90 | 105 | 2027-01-01 21:00 → 01-02 13:40 |
+| King's DreamMaker - Day 1C | NLH | €50 | 242 | 2027-01-02 11:00 → 01-02 13:40 |
+| EPM 3Million ME - 1B/P1 | NLH | €590 | 118 | 2027-01-02 12:00 → 01-02 13:40 |
 | EPM 3Million Pot Limit Omaha 8-max - Final Day | PLO | €300 | 53 | 2027-01-02 13:00 |
 | EPM 3Million Friday Night Turbo | NLH | €130 | 120 | 2027-01-01 20:00 → 01-02 03:00 |
 | EPM 3Million ME - 1A/P1 | NLH | €590 | 111 | 2027-01-01 14:00 → 01-02 02:10 |
@@ -260,14 +260,14 @@ The most recent ones. The game is read from the tournament's name.
 
 | Room | Last check | OK in the last 24 h | Most common problem |
 |:--|:--|--:|:--|
-| King's Rozvadov | ✅ 01-02 13:30 | 145 of 145 | · |
-| [King's Prague](KINGS_PRAGUE.md) | ✅ 01-02 13:30 | 145 of 145 | · |
-| [Grand Casino Aš](GRAND_CASINO_AS.md) | ⚠️ 01-02 13:30 | 0 of 145 | the 'Current cash game' table wasn't found |
-| [Card Casino Šamorín](CARD_CASINO.md) | ✅ 01-02 13:30 | 145 of 145 | · |
-| [Banco Casino Bratislava](BANCO.md) | ✅ 01-02 13:30 | 143 of 145 | HTTPError: HTTP Error 429: Too Many Requests |
-| [Olympic Park Tallinn](OLYMPIC_TALLINN.md) | ⚠️ 01-02 13:30 | 0 of 49 | blocked by the site's bot protection |
-| [Olympic Voodoo Riga](OLYMPIC_RIGA.md) | ⚠️ 01-02 13:30 | 0 of 49 | blocked by the site's bot protection |
-| [Olympic Casino Vilnius](OLYMPIC_VILNIUS.md) | ⚠️ 01-02 13:30 | 0 of 49 | blocked by the site's bot protection |
+| King's Rozvadov | ✅ 01-02 13:40 | 145 of 145 | · |
+| [King's Prague](KINGS_PRAGUE.md) | ✅ 01-02 13:40 | 145 of 145 | · |
+| [Grand Casino Aš](GRAND_CASINO_AS.md) | ⚠️ 01-02 13:40 | 0 of 145 | the 'Current cash game' table wasn't found |
+| [Card Casino Šamorín](CARD_CASINO.md) | ✅ 01-02 13:40 | 145 of 145 | · |
+| [Banco Casino Bratislava](BANCO.md) | ✅ 01-02 13:40 | 143 of 145 | HTTPError: HTTP Error 429: Too Many Requests |
+| [Olympic Park Tallinn](OLYMPIC_TALLINN.md) | ⚠️ 01-02 13:30 | 0 of 48 | blocked by the site's bot protection |
+| [Olympic Voodoo Riga](OLYMPIC_RIGA.md) | ⚠️ 01-02 13:30 | 0 of 48 | blocked by the site's bot protection |
+| [Olympic Casino Vilnius](OLYMPIC_VILNIUS.md) | ⚠️ 01-02 13:30 | 0 of 48 | blocked by the site's bot protection |
 
 ---
 Raw data: the `data` folder, one CSV file per month. To open one in Excel, use Data → From Text/CSV (double-clicking puts everything in one column in Polish Excel). The tracker is `tracker.py`; its schedule is in `.github/workflows/track.yml`.  
