@@ -2,10 +2,10 @@
 
 Checks [its website](https://bancocasino.sk/ba/en) together with King's, about every 10 minutes. All times are **Czech time** (same as Poland and Slovakia). Back to [King's](README.md).
 
-**Last check:** 2027-01-02 01:50 — ✅ OK  
-**Checks so far:** 11477 successful out of 12087 (since 2026-10-10)
+**Last check:** 2027-01-02 02:00 — ✅ OK  
+**Checks so far:** 11478 successful out of 12088 (since 2026-10-10)
 
-## Tables running at 2027-01-02 01:50
+## Tables running at 2027-01-02 02:00
 
 No tables were running.
 
@@ -28,7 +28,7 @@ No Omaha tournaments on the schedule in the next 14 days.
 
 Day, hour and average seated players (only day-hour slots seen on at least 2 different dates).
 
-- **NLH:** Sun 02:00 (11) · Sun 00:00 (10) · Sat 02:00 (10)
+- **NLH:** Sun 02:00 (11) · Sun 00:00 (10) · Sun 01:00 (10)
 - **PLO 4/5:** Fri 22:00 (7) · Fri 00:00 (6) · Thu 18:00 (6)
 
 ## Average players by hour
@@ -41,7 +41,7 @@ Seated players at each game's tables. 0 = that game wasn't running.
 |:--|--:|--:|--:|--:|--:|--:|--:|--:|
 | 00:00 | 4 | 6 | 4 | 6 | 4 | 6 | 10 | 6 |
 | 01:00 | 4 | 6 | 3 | 8 | 4 | 7 | 10 | 6 |
-| 02:00 | 3 | 5 | 4 | 8 | 2 | 10 | 11 | 6 |
+| 02:00 | 3 | 5 | 4 | 8 | 2 | 9 | 11 | 6 |
 | 03:00 | 2 | 3 | 4 | 6 | 2 | 10 | 9 | 5 |
 | 04:00 | 1 | 2 | 3 | 4 | 2 | 7 | 7 | 4 |
 | 05:00 | 1 | 0 | 2 | 3 | 1 | 5 | 6 | 3 |
@@ -101,7 +101,7 @@ Seated players at each game's tables. 0 = that game wasn't running.
 |:--|--:|--:|--:|--:|--:|--:|--:|--:|--:|
 | 00:00 | 🟨 54% | 🟥 4% | 🟨 35% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 2% | 🟥 9% | 315 |
 | 01:00 | 🟨 56% | 🟥 4% | 🟨 32% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 2% | 🟥 7% | 317 |
-| 02:00 | 🟨 54% | 🟥 2% | 🟨 32% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 2% | 🟥 7% | 312 |
+| 02:00 | 🟨 54% | 🟥 2% | 🟨 32% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 2% | 🟥 7% | 313 |
 | 03:00 | 🟨 49% | 🟥 3% | 🟨 38% | 🟥 0% | 🟥 0% | 🟥 0% | 🟥 2% | 🟥 5% | 312 |
 | 04:00 | 🟨 43% | 🟥 2% | 🟨 33% | 🟥 3% | 🟥 0% | 🟥 0% | 🟥 2% | 🟥 3% | 307 |
 | 05:00 | 🟨 34% | 🟥 2% | 🟥 22% | 🟥 4% | 🟥 0% | 🟥 2% | 🟥 2% | 🟥 1% | 310 |
@@ -130,7 +130,7 @@ Average seated players per check on each kind of day, in total and for NLH and O
 
 | Days | Dates | Checks | Players | NLH | Omaha | vs normal, same hour |
 |:--|:--|--:|--:|--:|--:|--:|
-| Normal days | 13 Oct – 2 Jan (54 days) | 7499 | 5.3 | 2.6 | 2.2 | -0.0 |
+| Normal days | 13 Oct – 2 Jan (54 days) | 7500 | 5.3 | 2.6 | 2.2 | -0.0 |
 | 🎪 PPC festival | 4–16 Nov (13 days) | 1846 | 16.1 | 12.0 | 4.0 | +10.8 |
 | 🎪 Masters festival | 1–7 Dec (7 days) | 990 | 16.9 | 9.7 | 7.2 | +11.6 |
 | 📅 Public holidays | 23 Oct – 1 Jan (8 days) | 1142 | 2.1 | 1.1 | 1.0 | -3.2 |
